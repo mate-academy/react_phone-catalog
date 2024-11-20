@@ -1,5 +1,4 @@
 .idea
-.vscode
 build
 dist
 node_modules
@@ -13,3 +12,4 @@ raw_reports
 reports
 cypress/screenshots
 cypress/videos
+config.bat
