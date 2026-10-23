@@ -9,7 +9,7 @@ type Props = {
 
 export const CartItemCard: React.FC<Props> = ({
   item: { product, quantity },
-  onRemove,
+  // onRemove,
 }) => {
   const { category, itemId, image, name, price } = product;
 
