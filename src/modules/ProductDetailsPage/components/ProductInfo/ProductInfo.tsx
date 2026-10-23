@@ -3,16 +3,17 @@ import { ProductButtons } from '../../../shared/components/ProductButtons';
 import styles from './ProductInfo.module.scss';
 import { ProductGallery } from '../ProductGallery';
 import { ProductOptions } from '../ProductOptions';
+import { Good } from '../../../../utils/types/Good';
 
 type Props = {
   productDetails: ProductDetails;
-  numberId: number | undefined;
+  good: Good;
   onOptionChange: (color: string, capacity: string) => Promise<void>;
 };
 
 export const ProductInfo: React.FC<Props> = ({
   productDetails,
-  numberId,
+  good,
   onOptionChange,
 }) => {
   const {
@@ -41,7 +42,7 @@ export const ProductInfo: React.FC<Props> = ({
           <div className={styles.text_container}>
             <p className={styles.small_text}>Available colors</p>
 
-            <p className={styles.small_text}>ID: {numberId}</p>
+            <p className={styles.small_text}>ID: {good.id}</p>
           </div>
 
           <div className={styles.options_wrapper}>
@@ -51,13 +52,13 @@ export const ProductInfo: React.FC<Props> = ({
             />
 
             <div className={styles.price_container}>
-              <p className={styles.price}>{priceDiscount}</p>
+              <p className={styles.price}>{`$${priceDiscount}`}</p>
 
-              <p className={styles.price_old}>{priceRegular}</p>
+              <p className={styles.price_old}>{`$${priceRegular}`}</p>
             </div>
 
             <div className={styles.product_buttons}>
-              <ProductButtons />
+              <ProductButtons good={good} />
             </div>
 
             <div className={`${styles.specs_container} ${styles.small_text}`}>

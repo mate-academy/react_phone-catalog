@@ -12,11 +12,17 @@
     height: 40px;
   }
 
-  // &_selected {
-  //   border: 1px solid $gray-elements;
-  //   background-color: inherit;
-  //   color: $blue-buttons;
-  // }
+  &_added {
+    transition: none;
+    border: 1px solid $gray-elements;
+    background-color: inherit;
+    color: $blue-buttons;
+    cursor: default;
+
+    &:hover {
+      box-shadow: none;
+    }
+  }
 }
 
 .add_to_favourites {
@@ -36,7 +42,7 @@
     background-image: url(/public/img/buttons/button_heart-hover.svg);
   }
 
-  // &_selected {
-  //   background-image: url(/public/img/buttons/button_heart-red.svg);
-  // }
+  &_added {
+    background-image: url(/public/img/buttons/button_heart-red.svg);
+  }
 }

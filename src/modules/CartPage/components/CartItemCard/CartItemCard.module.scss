@@ -1,0 +1,113 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 23px;
+  background-color: white;
+  padding: 16px;
+  border: 1px solid $gray-elements;
+  border-radius: 16px;
+
+  @include on-tablet {
+    flex-direction: row;
+    padding: 24px;
+  }
+}
+
+.wrapper_first {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  @include on-tablet {
+    gap: 38px;
+  }
+}
+
+.button_delete {
+  @include icon-properties;
+
+  flex-shrink: 0;
+  background-image: url(/public/img/icons/close-gray.svg);
+}
+
+.image_link {
+  display: flex;
+  transition: 0.3s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.image {
+  height: 66px;
+}
+
+.name {
+  text-decoration: none;
+  color: $black-color;
+}
+
+.wrapper_second {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @include on-tablet {
+    gap: 53px;
+  }
+}
+
+.quantity_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 96px;
+}
+
+.quantity_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid $gray-icons;
+  border-radius: 50%;
+  transition: 0.3s;
+
+  &:hover {
+    border-color: $black-color;
+  }
+
+  &_disabled {
+    border-color: $gray-elements;
+  }
+}
+
+.icon_minus {
+  @include icon-properties;
+
+  background-image: url(/public/img/icons/minus.svg);
+
+  &_disabled {
+  background-image: url(/public/img/icons/minus-gray.svg);
+  }
+}
+
+.quantity {
+  color: $black-color;
+}
+
+.icon_plus {
+  @include icon-properties;
+
+  background-image: url(/public/img/icons/plus.svg);
+}
+
+.price {
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 31px;
+  color: $black-color;
+}

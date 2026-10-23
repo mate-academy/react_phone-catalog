@@ -9,8 +9,8 @@ type Props = {
   catalog?: boolean;
 };
 
-export const ProductCard: React.FC<Props> = ({
-  good: {
+export const ProductCard: React.FC<Props> = ({ good, catalog }) => {
+  const {
     name,
     fullPrice,
     price,
@@ -20,48 +20,49 @@ export const ProductCard: React.FC<Props> = ({
     image,
     itemId,
     category,
-  },
-  catalog,
-}) => (
-  <article
-    className={classNames(styles.container, {
-      [styles.container_catalog]: catalog,
-    })}
-  >
-    <Link to={`/${category}/${itemId}`} className={styles.image_container}>
-      <img src={image} alt={name} className={styles.image} />
-    </Link>
+  } = good;
 
-    <Link to={`/${category}/${itemId}`} className={styles.name}>
-      {name}
-    </Link>
-
-    <div className={styles.price_container}>
-      <p className={styles.price}>{`$${price}`}</p>
-
-      <p className={styles.price_old}>{`$${fullPrice}`}</p>
-    </div>
-
-    <div className={styles.specs_container}>
-      <p className={styles.specs_name}>Screen</p>
-
-      <p className={styles.specs_inf}>{screen}</p>
-    </div>
-
-    <div className={styles.specs_container}>
-      <p className={styles.specs_name}>Capacity</p>
-
-      <p className={styles.specs_inf}>{capacity}</p>
-    </div>
-
-    <div
-      className={`${styles.specs_container} ${styles.specs_container_bottom}`}
+  return (
+    <article
+      className={classNames(styles.container, {
+        [styles.container_catalog]: catalog,
+      })}
     >
-      <p className={styles.specs_name}>RAM</p>
+      <Link to={`/${category}/${itemId}`} className={styles.image_container}>
+        <img src={image} alt={name} className={styles.image} />
+      </Link>
 
-      <p className={styles.specs_inf}>{ram}</p>
-    </div>
+      <Link to={`/${category}/${itemId}`} className={styles.name}>
+        {name}
+      </Link>
 
-    <ProductButtons />
-  </article>
-);
+      <div className={styles.price_container}>
+        <p className={styles.price}>{`$${price}`}</p>
+
+        <p className={styles.price_old}>{`$${fullPrice}`}</p>
+      </div>
+
+      <div className={styles.specs_container}>
+        <p className={styles.specs_name}>Screen</p>
+
+        <p className={styles.specs_inf}>{screen}</p>
+      </div>
+
+      <div className={styles.specs_container}>
+        <p className={styles.specs_name}>Capacity</p>
+
+        <p className={styles.specs_inf}>{capacity}</p>
+      </div>
+
+      <div
+        className={`${styles.specs_container} ${styles.specs_container_bottom}`}
+      >
+        <p className={styles.specs_name}>RAM</p>
+
+        <p className={styles.specs_inf}>{ram}</p>
+      </div>
+
+      <ProductButtons good={good} productCard />
+    </article>
+  );
+};

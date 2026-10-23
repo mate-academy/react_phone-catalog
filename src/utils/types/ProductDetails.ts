@@ -1,11 +1,11 @@
 import { Category } from './Category';
 
-interface ProductDescription {
+type ProductDescription = {
   title: string;
   text: string[];
-}
+};
 
-export interface ProductDetails {
+export type ProductDetails = {
   id: string;
   category: Category;
   namespaceId: string;
@@ -25,4 +25,4 @@ export interface ProductDetails {
   camera?: string;
   zoom?: string;
   cell: string[];
-}
+};

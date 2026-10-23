@@ -1,4 +1,4 @@
-export interface Good {
+export type Good = {
   id: number;
   category: string;
   itemId: string;
@@ -11,4 +11,4 @@ export interface Good {
   ram: string;
   year: number;
   image: string;
-}
+};

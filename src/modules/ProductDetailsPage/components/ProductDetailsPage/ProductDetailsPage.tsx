@@ -144,11 +144,11 @@ export const ProductDetailsPage = () => {
         <div className={styles.loader}>
           <Loader />
         </div>
-      ) : productDetails ? (
+      ) : productDetails && currentProduct ? (
         <>
           <ProductInfo
             productDetails={productDetails}
-            numberId={currentProduct?.id}
+            good={currentProduct}
             onOptionChange={loadProductByOptions}
           />
 
