@@ -1,0 +1,75 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.main {
+  display: flex;
+  gap: 16px;
+}
+
+// mobile: square banner, no arrows (swipe); from tablet: wide banner + arrows
+.viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+
+  @include tablet {
+    aspect-ratio: 13 / 5;
+  }
+}
+
+.track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.arrow {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  background-color: $color-surface-2;
+  color: $color-white;
+  font-size: 10px;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-elements;
+  }
+
+  @include tablet {
+    display: flex;
+  }
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.dot {
+  width: 28px;
+  height: 4px;
+  background-color: $color-elements;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-icons;
+  }
+}
+
+.dotActive,
+.dotActive:hover {
+  background-color: $color-white;
+}
