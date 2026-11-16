@@ -4,7 +4,10 @@ import styles from './HomePage.module.scss';
 import { ProductsSlider } from '../ProductsSlider';
 import { Product } from '../../types/Product';
 import { ShopByCategory } from '../ShopByCategory';
-import { getBrandNewProducts } from '../../utils/productsHelper';
+import {
+  getBrandNewProducts,
+  getHotPriceProducts,
+} from '../../utils/productsHelper';
 
 type Props = {
   products: Product[];
@@ -26,6 +29,10 @@ export const HomePage: React.FC<Props> = ({ products }) => {
         showFullPrice={false}
       />
       <ShopByCategory products={products} />
+      <ProductsSlider
+        title="Hot prices"
+        products={getHotPriceProducts(products)}
+      />
     </div>
   );
 };
