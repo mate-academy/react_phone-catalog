@@ -3,6 +3,7 @@ import { PicturesSlider } from '../PicturesSlider';
 import styles from './HomePage.module.scss';
 import { ProductsSlider } from '../ProductsSlider';
 import { Product } from '../../types/Product';
+import { ShopByCategory } from '../ShopByCategory';
 import { getBrandNewProducts } from '../../utils/productsHelper';
 
 type Props = {
@@ -24,6 +25,7 @@ export const HomePage: React.FC<Props> = ({ products }) => {
         products={getBrandNewProducts(products)}
         showFullPrice={false}
       />
+      <ShopByCategory products={products} />
     </div>
   );
 };
