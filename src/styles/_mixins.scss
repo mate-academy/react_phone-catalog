@@ -11,3 +11,16 @@
     @content;
   }
 }
+
+// Space above every page block (margin-top): 56px / 64px / 80px
+@mixin block-spacing {
+  margin-top: 56px;
+
+  @include tablet {
+    margin-top: 64px;
+  }
+
+  @include desktop {
+    margin-top: 80px;
+  }
+}

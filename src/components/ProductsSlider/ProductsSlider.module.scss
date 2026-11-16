@@ -1,0 +1,75 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.slider {
+  @include block-spacing;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+}
+
+.buttons {
+  display: flex;
+  flex-shrink: 0;
+  gap: 16px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: $color-elements;
+  color: $color-white;
+  font-size: 10px;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-icons;
+  }
+
+  &:disabled {
+    border: 1px solid $color-elements;
+    background-color: transparent;
+    color: $color-icons;
+    cursor: default;
+  }
+}
+
+// Cards are laid out on the grid: mobile 212px (3 of 4 columns),
+// tablet 5 of 12 columns, desktop 6 of 24 columns (4 cards in a row)
+.list {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.item {
+  flex: 0 0 212px;
+  scroll-snap-align: start;
+
+  @include tablet {
+    // 5 columns + 4 gutters of a 12 column grid (12 columns, 11 gutters)
+    flex-basis: calc((100% - 176px) / 12 * 5 + 64px);
+  }
+
+  @include desktop {
+    flex-basis: calc((100% - 48px) / 4);
+  }
+}

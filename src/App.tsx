@@ -4,15 +4,31 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { CategoryPage } from './components/CategoryPage';
 import { HomePage } from './components/HomePage';
+import { getProducts } from './services/products';
+import { useEffect, useState } from 'react';
+import { Product } from './types/Product';
 
 export const App = () => {
+  const [productsList, setProductsList] = useState<Product[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [hasError, setHasError] = useState(false);
+
+  useEffect(() => {
+    getProducts()
+      .then(setProductsList)
+      .catch(() => setHasError(true))
+      .finally(() => setIsLoading(false));
+  }, []);
+
   return (
     <div className="App">
       <Header />
       <main className="section">
         <div className="container">
+          {isLoading && <p>Loading...</p>}
+          {hasError && <p>Something went wrong</p>}
           <Routes>
-            <Route path="/" element={<HomePage />} />
+            <Route path="/" element={<HomePage products={productsList} />} />
 
             <Route path=":category" element={<CategoryPage />} />
             <Route path="/:category/:productId" element={<h1>Element </h1>} />
