@@ -1,0 +1,37 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  padding-block: 24px 56px;
+
+  @include tablet {
+    padding-block: 24px 64px;
+  }
+
+  @include desktop {
+    padding-block: 24px 80px;
+  }
+}
+
+.title {
+  margin-top: 16px;
+}
+
+.count {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-secondary;
+}
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-block: 24px;
+
+  @include tablet {
+    flex-direction: row;
+  }
+}

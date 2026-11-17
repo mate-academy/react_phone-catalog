@@ -1,0 +1,91 @@
+@use '../../styles/variables' as *;
+
+// UI kit: 176x40, text 14/21 600, option height 32
+.select {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+
+  @media (min-width: 640px) {
+    width: 176px;
+  }
+}
+
+.label {
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+  color: $color-secondary;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid $color-elements;
+  background-color: $color-surface-2;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s;
+
+  &:hover {
+    border-color: $color-secondary;
+  }
+}
+
+.triggerOpen,
+.triggerOpen:hover {
+  border-color: $color-accent;
+}
+
+.arrow {
+  font-size: 10px;
+  color: $color-secondary;
+}
+
+.list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  margin: 0;
+  padding: 8px 0;
+  border: 1px solid $color-elements;
+  background-color: $color-surface-1;
+  list-style: none;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  height: 32px;
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-secondary;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $color-surface-2;
+    color: $color-white;
+  }
+}
+
+.optionSelected {
+  color: $color-white;
+}

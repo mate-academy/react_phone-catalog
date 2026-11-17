@@ -1,0 +1,45 @@
+@use '../../styles/variables' as *;
+
+// UI kit: buttons 32x32, gap 16
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid $color-elements;
+  background: none;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+
+  &:disabled {
+    color: $color-icons;
+    cursor: default;
+  }
+
+  &:hover:not(:disabled) {
+    border-color: $color-white;
+  }
+}
+
+.buttonActive,
+.buttonActive:hover:not(:disabled) {
+  border-color: $color-accent;
+  background-color: $color-accent;
+}

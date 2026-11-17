@@ -1,0 +1,23 @@
+@use '../../styles/variables' as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+}
+
+.home {
+  color: $color-white;
+}
+
+.arrow {
+  font-size: 8px;
+  color: $color-icons;
+}
+
+.current {
+  color: $color-secondary;
+}

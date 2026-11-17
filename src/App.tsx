@@ -30,7 +30,10 @@ export const App = () => {
           <Routes>
             <Route path="/" element={<HomePage products={productsList} />} />
 
-            <Route path=":category" element={<CategoryPage />} />
+            <Route
+              path=":category"
+              element={<CategoryPage products={productsList} />}
+            />
             <Route path="/:category/:productId" element={<h1>Element </h1>} />
 
             <Route path="favorites" element={<h1>Favorites</h1>} />
