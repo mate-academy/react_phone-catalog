@@ -103,29 +103,36 @@ export const CategoryPage: React.FC<Props> = ({ products }) => {
         {CATEGORY_TITLES[category]}
       </h1>
       <p className={styles.count}>{modelsCount} models</p>
-      <div className={styles.filters}>
-        <Select
-          label="Sort by"
-          options={SORT_OPTIONS}
-          value={sort}
-          onChange={handleSortChange}
-        />
-        <Select
-          label="Items on page"
-          options={PER_PAGE_OPTIONS}
-          value={perPage}
-          onChange={handlePerPageChange}
-        />
-      </div>
-      <ProductsList products={visibleProducts} />
 
-      {pagesCount > 1 && (
-        <Pagination
-          pages={pages}
-          currentPage={currentPage}
-          pagesCount={pagesCount}
-          onPageChange={handlePageChange}
-        />
+      {modelsCount === 0 ? (
+        <p className={styles.empty}>There are no {category} yet</p>
+      ) : (
+        <>
+          <div className={styles.filters}>
+            <Select
+              label="Sort by"
+              options={SORT_OPTIONS}
+              value={sort}
+              onChange={handleSortChange}
+            />
+            <Select
+              label="Items on page"
+              options={PER_PAGE_OPTIONS}
+              value={perPage}
+              onChange={handlePerPageChange}
+            />
+          </div>
+          <ProductsList products={visibleProducts} />
+
+          {pagesCount > 1 && (
+            <Pagination
+              pages={pages}
+              currentPage={currentPage}
+              pagesCount={pagesCount}
+              onPageChange={handlePageChange}
+            />
+          )}
+        </>
       )}
     </section>
   );

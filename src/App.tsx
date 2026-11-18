@@ -7,17 +7,26 @@ import { HomePage } from './components/HomePage';
 import { getProducts } from './services/products';
 import { useEffect, useState } from 'react';
 import { Product } from './types/Product';
+import { Loader } from './components/Loader';
+import { ErrorMessage } from './components/ErrorMessage';
 
 export const App = () => {
   const [productsList, setProductsList] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
 
-  useEffect(() => {
+  const loadProducts = () => {
+    setIsLoading(true);
+    setHasError(false);
+
     getProducts()
       .then(setProductsList)
       .catch(() => setHasError(true))
       .finally(() => setIsLoading(false));
+  };
+
+  useEffect(() => {
+    loadProducts();
   }, []);
 
   return (
@@ -25,22 +34,24 @@ export const App = () => {
       <Header />
       <main className="section">
         <div className="container">
-          {isLoading && <p>Loading...</p>}
-          {hasError && <p>Something went wrong</p>}
-          <Routes>
-            <Route path="/" element={<HomePage products={productsList} />} />
+          {isLoading && <Loader />}
+          {hasError && <ErrorMessage onReload={loadProducts} />}
+          {!isLoading && !hasError && (
+            <Routes>
+              <Route path="/" element={<HomePage products={productsList} />} />
 
-            <Route
-              path=":category"
-              element={<CategoryPage products={productsList} />}
-            />
-            <Route path="/:category/:productId" element={<h1>Element </h1>} />
+              <Route
+                path=":category"
+                element={<CategoryPage products={productsList} />}
+              />
+              <Route path="/:category/:productId" element={<h1>Element </h1>} />
 
-            <Route path="favorites" element={<h1>Favorites</h1>} />
-            <Route path="cart" element={<h1>Cart</h1>} />
+              <Route path="favorites" element={<h1>Favorites</h1>} />
+              <Route path="cart" element={<h1>Cart</h1>} />
 
-            <Route path="*" element={<h1>Page not found</h1>} />
-          </Routes>
+              <Route path="*" element={<h1>Page not found</h1>} />
+            </Routes>
+          )}
         </div>
       </main>
       <Footer />
