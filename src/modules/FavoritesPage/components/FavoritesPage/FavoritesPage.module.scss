@@ -19,3 +19,19 @@
 .cards {
   @include cards-container;
 }
+
+.empty_favourites_message {
+  @include page-title-second;
+
+  margin-top: 100px;
+  text-align: center;
+  font-weight: 700;
+
+  @include on-tablet {
+    margin-top: 160px;
+  }
+
+  @include on-desktop {
+   margin-top: 110px;
+  }
+}

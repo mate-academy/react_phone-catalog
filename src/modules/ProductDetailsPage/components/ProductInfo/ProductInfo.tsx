@@ -32,7 +32,7 @@ export const ProductInfo: React.FC<Props> = ({
   } = productDetails;
 
   return (
-    <>
+    <div className={styles.container}>
       <h1 className={styles.title}>{name}</h1>
 
       <div className={styles.wrapper}>
@@ -159,6 +159,6 @@ export const ProductInfo: React.FC<Props> = ({
           </div>
         </section>
       </div>
-    </>
+    </div>
   );
 };

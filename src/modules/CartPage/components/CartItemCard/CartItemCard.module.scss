@@ -12,6 +12,11 @@
     flex-direction: row;
     padding: 24px;
   }
+
+  &_removing {
+    pointer-events: none;
+    opacity: 0.5;
+  }
 }
 
 .wrapper_first {
@@ -27,8 +32,14 @@
 .button_delete {
   @include icon-properties;
 
+  transition: 0.3s;
+
   flex-shrink: 0;
   background-image: url(/public/img/icons/close-gray.svg);
+
+  &:hover {
+    background-image: url(/public/img/icons/close.svg);
+  }
 }
 
 .image_link {
@@ -55,7 +66,8 @@
   align-items: center;
 
   @include on-tablet {
-    gap: 53px;
+    width: 195px;
+    flex-shrink: 0;
   }
 }
 
@@ -82,6 +94,7 @@
 
   &_disabled {
     border-color: $gray-elements;
+    pointer-events: none;
   }
 }
 

@@ -2,7 +2,7 @@
   @include content-padding-inline;
   @include page-grid;
 
-  align-items: start;
+  width: 100%;
 }
 
 .back_button {
@@ -73,4 +73,16 @@
   @include blue-buttons;
 
   width: 100%;
+}
+
+.empty_cart_message {
+  @include page-title-second;
+
+  grid-column: 1 / -1;
+  justify-self: center;
+  font-weight: 700;
+
+  @include on-tablet {
+    margin-top: 70px;
+  }
 }

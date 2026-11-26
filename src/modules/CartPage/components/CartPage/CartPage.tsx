@@ -1,16 +1,69 @@
 import { BackButton } from '../../../shared/components/BackButton';
 import styles from './CartPage.module.scss';
 import { CartList } from '../CartList';
-import { useContext } from 'react';
+import { useContext, useRef, useState } from 'react';
 import { CartContext } from '../../../../contexts/CartContext';
+import { getTotalItems } from '../../../../utils/getTotalItems';
 
 export const CartPage = () => {
+  const [removingItemId, setRemovingItemId] = useState<number | null>(null);
+
+  const timerLoaderRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
   const { cartItems, setCartItems } = useContext(CartContext);
 
   const removeCartItem = (currentItemId: number) => {
-    const updatedItems = cartItems.filter(item => item.id !== currentItemId);
+    if (timerLoaderRef.current) {
+      clearTimeout(timerLoaderRef.current);
+    }
 
-    setCartItems(updatedItems);
+    setRemovingItemId(currentItemId);
+
+    timerLoaderRef.current = setTimeout(() => {
+      setRemovingItemId(null);
+      timerLoaderRef.current = null;
+
+      setCartItems(prevItems => {
+        const updatedItems = prevItems.filter(
+          item => item.id !== currentItemId,
+        );
+
+        localStorage.setItem('cartItems', JSON.stringify(updatedItems));
+
+        return updatedItems;
+      });
+    }, 500);
+  };
+
+  const changeQuantity = (currentItemId: number, change: number) => {
+    setCartItems(prevItems => {
+      const updatedItems = prevItems.map(item =>
+        item.id === currentItemId
+          ? { ...item, quantity: item.quantity + change }
+          : item,
+      );
+
+      localStorage.setItem('cartItems', JSON.stringify(updatedItems));
+
+      return updatedItems;
+    });
+  };
+
+  const totalPrice = cartItems.reduce(
+    (sum, item) => sum + item.product.price * item.quantity,
+    0,
+  );
+
+  const handleCheckout = () => {
+    const isConfirmed = confirm(
+      'Checkout is not implemented yet. Do you want to clear the Cart?',
+    );
+
+    if (isConfirmed) {
+      setCartItems([]);
+
+      localStorage.setItem('cartItems', JSON.stringify([]));
+    }
   };
 
   return (
@@ -21,95 +74,32 @@ export const CartPage = () => {
 
       <h1 className={styles.title}>Cart</h1>
 
-      <div className={styles.products_wrapper}>
-        <CartList items={cartItems} onRemove={removeCartItem} />
-
-        {/* <article className={styles.product}>
-          <div className={styles.product_container_first}>
-            <Link to="#" className={styles.button_delete}></Link>
-
-            <Link to="#" className={styles.image_link}>
-              <img
-                src="./img/phones/apple-iphone-14/midnight/00.webp"
-                alt="Apple iPhone 14 Midnight"
-                className={styles.image}
-              />
-            </Link>
-
-            <Link to="#" className={styles.product_name}>
-              Apple iPhone 14 Pro 128GB Silver (MQ023)
-            </Link>
+      {!!cartItems.length ? (
+        <>
+          <div className={styles.products_wrapper}>
+            <CartList
+              items={cartItems}
+              onRemove={removeCartItem}
+              onChangeQuantity={changeQuantity}
+              removingItemId={removingItemId}
+            />
           </div>
 
-          <div className={styles.product_container_second}>
-            <div className={styles.quantity_container}>
-              <Link
-                to="#"
-                className={`${styles.quantity_button} ${styles.quantity_button_disabled}`}
-              >
-                <div
-                  className={`${styles.icon_minus} ${styles.icon_minus_disabled}`}
-                ></div>
-              </Link>
+          <div className={styles.checkout_container}>
+            <p className={styles.total_price}>{`$${totalPrice}`}</p>
 
-              <p className={styles.quantity}>1</p>
+            <p
+              className={styles.checkout_text}
+            >{`Total for ${getTotalItems(cartItems)} items`}</p>
 
-              <Link to="#" className={styles.quantity_button}>
-                <div className={styles.icon_plus}></div>
-              </Link>
-            </div>
-
-            <p className={styles.product_price}>$999</p>
+            <button className={styles.checkout_button} onClick={handleCheckout}>
+              Checkout
+            </button>
           </div>
-        </article>
-
-        <article className={styles.product}>
-          <div className={styles.product_container_first}>
-            <Link to="#" className={styles.button_delete}></Link>
-
-            <Link to="#" className={styles.image_link}>
-              <img
-                src="./img/phones/apple-iphone-14/midnight/00.webp"
-                alt="Apple iPhone 14 Midnight"
-                className={styles.image}
-              />
-            </Link>
-
-            <Link to="#" className={styles.product_name}>
-              Apple iPhone 14 Pro 128GB Silver (MQ023)
-            </Link>
-          </div>
-
-          <div className={styles.product_container_second}>
-            <div className={styles.quantity_container}>
-              <Link
-                to="#"
-                className={`${styles.quantity_button} ${styles.quantity_button_disabled}`}
-              >
-                <div
-                  className={`${styles.icon_minus} ${styles.icon_minus_disabled}`}
-                ></div>
-              </Link>
-
-              <p className={styles.quantity}>1</p>
-
-              <Link to="#" className={styles.quantity_button}>
-                <div className={styles.icon_plus}></div>
-              </Link>
-            </div>
-
-            <p className={styles.product_price}>$999</p>
-          </div>
-        </article> */}
-      </div>
-
-      <div className={styles.checkout_container}>
-        <p className={styles.total_price}>$2657</p>
-
-        <p className={styles.checkout_text}>Total for 3 items</p>
-
-        <button className={styles.checkout_button}>Checkout</button>
-      </div>
+        </>
+      ) : (
+        <div className={styles.empty_cart_message}>Your cart is empty</div>
+      )}
     </div>
   );
 };

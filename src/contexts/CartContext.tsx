@@ -12,7 +12,15 @@ export const CartContext = createContext<CartContextType>({
 });
 
 export const CartProvider = ({ children }: PropsWithChildren) => {
-  const [cartItems, setCartItems] = useState<CartItem[]>([]);
+  const [cartItems, setCartItems] = useState<CartItem[]>(() => {
+    const data = localStorage.getItem('cartItems');
+
+    if (!data) {
+      return [];
+    }
+
+    return JSON.parse(data);
+  });
 
   const value = useMemo(() => {
     return {

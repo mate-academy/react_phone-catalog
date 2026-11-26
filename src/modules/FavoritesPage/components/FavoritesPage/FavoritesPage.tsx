@@ -1,22 +1,31 @@
+import { useContext } from 'react';
 import { Breadcrumbs } from '../../../shared/components/Breadcrumbs';
-import { ProductCard } from '../../../shared/components/ProductCard';
+import { ProductList } from '../../../shared/components/ProductList';
 import styles from './FavoritesPage.module.scss';
+import { FavouritesContext } from '../../../../contexts/FavouritesContext';
 
-export const FavoritesPage = () => (
-  <div className={styles.container}>
-    <Breadcrumbs />
+export const FavoritesPage = () => {
+  const { favouritesGoods } = useContext(FavouritesContext);
 
-    <h1 className={styles.title}>Favourites</h1>
+  return (
+    <div className={styles.container}>
+      <Breadcrumbs />
 
-    <p className={styles.items_quantity}>5 items</p>
+      <h1 className={styles.title}>Favourites</h1>
 
-    <div className={styles.cards}>
-      <ProductCard />
-      <ProductCard />
-      <ProductCard />
-      <ProductCard />
-      <ProductCard />
-      <ProductCard />
+      {!!favouritesGoods.length ? (
+        <p
+          className={styles.items_quantity}
+        >{`${favouritesGoods.length} items`}</p>
+      ) : (
+        <div className={styles.empty_favourites_message}>
+          Your favourites are empty
+        </div>
+      )}
+
+      <div className={styles.cards}>
+        <ProductList goods={favouritesGoods} catalog />
+      </div>
     </div>
-  </div>
-);
+  );
+};

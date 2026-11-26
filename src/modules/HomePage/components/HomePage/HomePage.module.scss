@@ -49,6 +49,7 @@
   @include content-padding-inline;
 
   margin-bottom: 56px;
+  scroll-margin-top: $header-height + 20px;
 
   @include on-tablet {
     margin-bottom: 64px;

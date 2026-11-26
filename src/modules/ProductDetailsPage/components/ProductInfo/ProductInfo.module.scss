@@ -1,22 +1,19 @@
+.container {
+  @include content-padding-inline;
+}
+
 .title {
-  font-weight: 800;
-  font-size: 22px;
-  line-height: 31px;
-  color: $black-color;
+  @include page-title-second;
+
   margin-bottom: 32px;
 
-  @include content-padding-inline;
-
   @include on-tablet {
-    font-size: 32px;
-    line-height: 41px;
     margin-bottom: 40px;
   }
 }
 
 .wrapper {
   @include page-grid;
-  @include content-padding-inline;
 
   margin-bottom: 56px;
 

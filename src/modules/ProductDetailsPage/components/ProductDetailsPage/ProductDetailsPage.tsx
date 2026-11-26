@@ -131,19 +131,15 @@ export const ProductDetailsPage = () => {
   const suggestedProducts = getSuggestedProducts(goods, currentProduct?.id);
 
   return (
-    <>
-      <div className={styles.breadcrumbs}>
+    <div className={styles.container}>
+      <div className={styles.top_container}>
         <Breadcrumbs productName={productDetails?.name} />
-      </div>
 
-      <div className={styles.back_button}>
         <BackButton />
       </div>
 
       {isLoading || isWaitingForCurrentProduct ? (
-        <div className={styles.loader}>
-          <Loader />
-        </div>
+        <Loader />
       ) : productDetails && currentProduct ? (
         <>
           <ProductInfo
@@ -157,6 +153,6 @@ export const ProductDetailsPage = () => {
       ) : (
         <div className={styles.error}>Product was not found</div>
       )}
-    </>
+    </div>
   );
 };

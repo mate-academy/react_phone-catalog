@@ -1,27 +1,13 @@
 import styles from './Slider.module.scss';
 import { useCallback, useEffect, useState } from 'react';
 import classNames from 'classnames';
+import { Link } from 'react-router-dom';
+import { slides } from './slides';
 
 export const Slider = () => {
-  const slides = [
-    {
-      image: './img/slider/mobile/iPhone-14-pro.png',
-      alt: 'iPhone 14 Pro',
-      id: 1,
-    },
-    {
-      image: './img/banner-phones.png',
-      alt: 'iPhone 15 Pro',
-      id: 2,
-    },
-    {
-      image: './img/banner-tablets.png',
-      alt: 'iPhone 16 Pro',
-      id: 3,
-    },
-  ];
-
   const [currentSlide, setCurrentSlide] = useState(0);
+
+  const slide = slides[currentSlide];
 
   const nextSlide = useCallback(() => {
     setCurrentSlide(prev => {
@@ -51,30 +37,78 @@ export const Slider = () => {
     return () => clearInterval(intervalId);
   }, [currentSlide, nextSlide]);
 
+  const scrollToCategories = () => {
+    document.getElementById('categories')?.scrollIntoView({
+      behavior: 'smooth',
+    });
+  };
+
   return (
-    <div className={styles.container}>
-      <button className={styles.button} onClick={previousSlide}>
-        <div className={styles.icon_arrow}></div>
-      </button>
+    <>
+      <div className={styles.container}>
+        <button className={styles.button} onClick={previousSlide}>
+          <div className={styles.icon_arrow}></div>
+        </button>
 
-      <img
-        src={slides[currentSlide].image}
-        alt={slides[currentSlide].alt}
-        className={styles.image}
-      />
+        <Link
+          className={classNames(
+            styles.banner_link,
+            styles[`banner_${slide.classKey}`],
+          )}
+          to={slide.path}
+          onClick={event => {
+            if (currentSlide !== 0) {
+              return;
+            }
 
-      <button
-        className={`${styles.button} ${styles.button_r}`}
-        onClick={nextSlide}
-      >
-        <div className={`${styles.icon_arrow} ${styles.icon_arrow_r}`}></div>
-      </button>
+            event.preventDefault();
+            scrollToCategories();
+          }}
+        >
+          <div className={styles[`banner_${slide.textContainerClassKey}`]}>
+            <div className={styles[`banner_${slide.title.classKey}`]}>
+              {slide.title.text}
+            </div>
+
+            <div className={styles[`banner_${slide.subtitle.classKey}`]}>
+              {slide.subtitle.text}
+            </div>
+
+            <div className={styles[`banner_${slide.button.classKey}`]}>
+              {slide.button.text}
+            </div>
+          </div>
+
+          <picture className={styles[`banner_${slide.imageContainerClassKey}`]}>
+            <source
+              media="(min-width: 640px)"
+              srcSet={
+                'pathDesktop' in slide.image
+                  ? slide.image.pathDesktop
+                  : undefined
+              }
+            />
+
+            <img
+              src={
+                'pathMobile' in slide.image ? slide.image.pathMobile : undefined
+              }
+              alt={slide.image.alt}
+              className={styles[`banner_${slide.image.classKey}`]}
+            />
+          </picture>
+        </Link>
+
+        <button className={styles.button} onClick={nextSlide}>
+          <div className={`${styles.icon_arrow} ${styles.icon_arrow_r}`}></div>
+        </button>
+      </div>
 
       <div className={styles.indicators_wrapper}>
-        {slides.map((slide, index) => (
+        {slides.map((item, index) => (
           <button
             className={styles.indicator_button}
-            key={slide.id}
+            key={item.id}
             onClick={() => setCurrentSlide(index)}
           >
             <div
@@ -85,6 +119,6 @@ export const Slider = () => {
           </button>
         ))}
       </div>
-    </div>
+    </>
   );
 };

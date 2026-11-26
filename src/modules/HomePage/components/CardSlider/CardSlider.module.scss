@@ -5,16 +5,18 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 24px;
+  gap: 25px;
 }
 
 .title {
-  @include home-page-section-tittle;
+  @include page-title-second;
 }
 
 .buttons_container {
   display: flex;
   justify-content: space-between;
   width: 80px;
+  flex-shrink: 0;
 }
 
 .button {

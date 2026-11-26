@@ -26,13 +26,15 @@
   line-height: 21px;
   color: #89939a;
   scroll-behavior: smooth;
+  min-width: 320px;
 
   &_container {
+    display: flex;
+    flex-direction: column;
     background-color: $gray-background;
     padding-block: 24px 64px;
     flex: 1;
     border-bottom: 1px solid $gray-elements;
-
 
     @include on-desktop {
       padding-bottom: 80px;

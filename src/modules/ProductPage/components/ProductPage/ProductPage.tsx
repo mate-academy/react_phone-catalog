@@ -168,9 +168,7 @@ export const ProductPage: React.FC<Props> = ({ category }) => {
       />
 
       {isLoading ? (
-        <div className={styles.loader}>
-          <Loader />
-        </div>
+        <Loader />
       ) : errorMessage ? (
         <div className={styles.error_container}>
           <p className={styles.system_message}>{errorMessage}</p>

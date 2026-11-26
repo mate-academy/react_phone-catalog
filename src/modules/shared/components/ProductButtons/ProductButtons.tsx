@@ -4,6 +4,7 @@ import styles from './ProductButtons.module.scss';
 import classNames from 'classnames';
 import { CartContext } from '../../../../contexts/CartContext';
 import { CartItem } from '../../../../utils/types/CartItem';
+import { FavouritesContext } from '../../../../contexts/FavouritesContext';
 
 type Props = {
   good: Good;
@@ -12,6 +13,7 @@ type Props = {
 
 export const ProductButtons: React.FC<Props> = ({ good, productCard }) => {
   const { cartItems, setCartItems } = useContext(CartContext);
+  const { favouritesGoods, setFavouritesGoods } = useContext(FavouritesContext);
 
   const addToCart = () => {
     const newItem: CartItem = {
@@ -20,30 +22,63 @@ export const ProductButtons: React.FC<Props> = ({ good, productCard }) => {
       product: good,
     };
 
-    setCartItems(prevItems => [...prevItems, newItem]);
+    setCartItems(prevItems => {
+      const updatedItems = [...prevItems, newItem];
+
+      localStorage.setItem('cartItems', JSON.stringify(updatedItems));
+
+      return updatedItems;
+    });
   };
 
-  const isProductinCard = cartItems.some(item => item.product.id === good.id);
+  const isProductInCard = cartItems.some(item => item.product.id === good.id);
+
+  const isProductInFavourites = favouritesGoods.some(
+    item => item.id === good.id,
+  );
+
+  const toggleFavourite = () => {
+    setFavouritesGoods(prevItems => {
+      let updatedGoods;
+
+      if (isProductInFavourites) {
+        updatedGoods = prevItems.filter(item => item.id !== good.id);
+      } else {
+        updatedGoods = [...prevItems, good];
+      }
+
+      localStorage.setItem('favouritesGoods', JSON.stringify(updatedGoods));
+
+      return updatedGoods;
+    });
+  };
 
   return (
     <div className={styles.container}>
       <button
         className={classNames(styles.add_to_cart, {
           [styles.add_to_cart_product_card]: productCard,
-          [styles.add_to_cart_added]: isProductinCard,
+          [styles.add_to_cart_added]: isProductInCard,
         })}
         onClick={addToCart}
-        disabled={isProductinCard}
+        disabled={isProductInCard}
       >
-        {isProductinCard ? 'Added to cart' : 'Add to cart'}
+        {isProductInCard ? 'Added' : 'Add to cart'}
       </button>
 
       <button
-        // className={`${} ${} ${styles.add_to_favourites_added}`}
         className={classNames(styles.add_to_favourites, {
           [styles.add_to_favourites_product_card]: productCard,
+          [styles.add_to_favourites_added]: isProductInFavourites,
         })}
-      ></button>
+        onClick={toggleFavourite}
+      >
+        <div
+          className={classNames(styles.heart, {
+            [styles.heart_red]: isProductInFavourites,
+          })}
+        ></div>
+      </button>
     </div>
   );
 };

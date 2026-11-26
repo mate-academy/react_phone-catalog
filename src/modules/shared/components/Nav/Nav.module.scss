@@ -1,5 +1,5 @@
 .container {
-  display: none;
+  display: flex;
   flex-direction: column;
   padding-top: 24px;
   height: calc(100vh - $header-height);
@@ -9,8 +9,15 @@
   right: 0;
   background-color: white;
 
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-100%);
+  transition: transform 0.3s, opacity 0s 0.3s;
+
   @include on-tablet {
-    display: flex;
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: all;
     flex-direction: row;
     align-items: center;
     padding: 0;
@@ -24,9 +31,12 @@
     height: $header-height-desktop;
   }
 
-  // &_modal {
-  //   display: flex;
-  // }
+  &_modal {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: all;
+    transition: transform 0.3s, opacity 0s;
+  }
 }
 
 .list_container {
@@ -127,21 +137,21 @@
     border-right: 1px solid $gray-elements;
   }
 
-  // &_active {
-  //   &::after {
-  //     content: "";
-  //     display: block;
-  //     height: 2px;
-  //     width: 100%;
-  //     background-color: $black-color-secondary;
-  //     position: absolute;
-  //     bottom: 0;
+  &_active {
+    &::after {
+      content: "";
+      display: block;
+      height: 2px;
+      width: 100%;
+      background-color: $black-color-secondary;
+      position: absolute;
+      bottom: 0;
 
-  //     @include on-tablet {
-  //       height: 3px;
-  //     }
-  //   }
-  // }
+      @include on-tablet {
+        height: 3px;
+      }
+    }
+  }
 }
 
 .icon_container {

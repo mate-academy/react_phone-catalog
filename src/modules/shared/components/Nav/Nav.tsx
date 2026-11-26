@@ -1,55 +1,110 @@
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import styles from './Nav.module.scss';
+import { useContext, useMemo } from 'react';
+import { CartContext } from '../../../../contexts/CartContext';
+import { getTotalItems } from '../../../../utils/getTotalItems';
+import { FavouritesContext } from '../../../../contexts/FavouritesContext';
+import classNames from 'classnames';
 
-export const Nav = () => (
-  <div className={`${styles.container} ${styles.container_modal}`}>
-    <nav className={styles.list_container}>
-      <ul className={styles.list}>
-        <li className={styles.item}>
-          <Link className={`${styles.link} ${styles.link_active}`} to="/">
-            Home
-          </Link>
-        </li>
+type Props = {
+  isMenuOpen: boolean;
+  setIsMenuOpen: React.Dispatch<React.SetStateAction<boolean>>;
+};
 
-        <li className={styles.item}>
-          <Link className={styles.link} to="phones">
-            Phones
-          </Link>
-        </li>
+export const Nav: React.FC<Props> = ({ isMenuOpen, setIsMenuOpen }) => {
+  const { cartItems } = useContext(CartContext);
+  const { favouritesGoods } = useContext(FavouritesContext);
 
-        <li className={styles.item}>
-          <Link className={styles.link} to="tablets">
-            Tablets
-          </Link>
-        </li>
+  const totalCartItems = useMemo(() => {
+    return getTotalItems(cartItems);
+  }, [cartItems]);
 
-        <li className={styles.item}>
-          <Link className={styles.link} to="accessories">
-            Accessories
-          </Link>
-        </li>
-      </ul>
-    </nav>
+  const getLinkClass = ({ isActive }: { isActive: boolean }) =>
+    classNames(styles.link, {
+      [styles.link_active]: isActive,
+    });
 
-    <div className={styles.buttons_container}>
-      <Link
-        to="favorites"
-        className={`${styles.button} ${styles.button_left} ${styles.button_active}`}
-      >
-        <div className={styles.icon_container}>
-          <div className={styles.icon_favourites}></div>
+  const closeMenu = () => {
+    document.body.style.overflow = 'visible';
 
-          <div className={styles.quantity}>12</div>
-        </div>
-      </Link>
+    setIsMenuOpen(false);
+  };
 
-      <Link to="cart" className={styles.button}>
-        <div className={styles.icon_container}>
-          <div className={styles.icon_cart}></div>
+  return (
+    <div
+      className={classNames(styles.container, {
+        [styles.container_modal]: isMenuOpen,
+      })}
+    >
+      <nav className={styles.list_container}>
+        <ul className={styles.list}>
+          <li className={styles.item}>
+            <NavLink className={getLinkClass} to="/" onClick={closeMenu}>
+              Home
+            </NavLink>
+          </li>
 
-          <div className={styles.quantity}>12</div>
-        </div>
-      </Link>
+          <li className={styles.item}>
+            <NavLink className={getLinkClass} to="phones" onClick={closeMenu}>
+              Phones
+            </NavLink>
+          </li>
+
+          <li className={styles.item}>
+            <NavLink className={getLinkClass} to="tablets" onClick={closeMenu}>
+              Tablets
+            </NavLink>
+          </li>
+
+          <li className={styles.item}>
+            <NavLink
+              className={getLinkClass}
+              to="accessories"
+              onClick={closeMenu}
+            >
+              Accessories
+            </NavLink>
+          </li>
+        </ul>
+      </nav>
+
+      <div className={styles.buttons_container}>
+        <NavLink
+          to="favorites"
+          className={({ isActive }) =>
+            classNames(styles.button, styles.button_left, {
+              [styles.button_active]: isActive,
+            })
+          }
+          onClick={closeMenu}
+        >
+          <div className={styles.icon_container}>
+            <div className={styles.icon_favourites}></div>
+
+            {!!favouritesGoods.length && (
+              <div className={styles.quantity}>{favouritesGoods.length}</div>
+            )}
+          </div>
+        </NavLink>
+
+        <NavLink
+          to="cart"
+          className={({ isActive }) =>
+            classNames(styles.button, {
+              [styles.button_active]: isActive,
+            })
+          }
+          onClick={closeMenu}
+        >
+          <div className={styles.icon_container}>
+            <div className={styles.icon_cart}></div>
+
+            {!!totalCartItems && (
+              <div className={styles.quantity}>{totalCartItems}</div>
+            )}
+          </div>
+        </NavLink>
+      </div>
     </div>
-  </div>
-);
+  );
+};

@@ -45,7 +45,7 @@ export const HomePage = () => {
   }, [goods]);
 
   return (
-    <>
+    <div>
       <h1 className={styles.hidden_title}>Product Catalog</h1>
 
       <h1 className={styles.title}>Welcome to Nice Gadgets store!</h1>
@@ -62,13 +62,13 @@ export const HomePage = () => {
         />
       </div>
 
-      <section className={styles.categories}>
+      <section className={styles.categories} id="categories">
         <Categories goods={goods} />
       </section>
 
       <div className={`${styles.card_slider} ${styles.card_slider_bottom}`}>
         <CardSlider title="Hot prices" goods={hotGoods} isLoading={isLoading} />
       </div>
-    </>
+    </div>
   );
 };
