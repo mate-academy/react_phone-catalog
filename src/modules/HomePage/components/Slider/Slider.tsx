@@ -17,7 +17,7 @@ export const Slider = () => {
 
       return prev + 1;
     });
-  }, [slides.length]);
+  }, []);
 
   const previousSlide = () => {
     setCurrentSlide(prev => {
