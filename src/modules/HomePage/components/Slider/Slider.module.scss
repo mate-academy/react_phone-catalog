@@ -12,8 +12,10 @@
   }
 
   @media (min-width: 768px) {
-    height: auto;
-    aspect-ratio: 2.8 / 1;
+    // height: auto;
+    // aspect-ratio: 2.8 / 1;
+
+    height: 280px;
   }
 
   @include on-desktop {
@@ -603,9 +605,7 @@
     }
 
     &_image {
-      // width: 100%;
-      width: auto;
-      max-width: 100%;
+      width: 100%;
     }
   }
 }
