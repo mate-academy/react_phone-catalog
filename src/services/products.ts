@@ -1,10 +1,12 @@
+import { BASE_URL } from '../constants/config';
+
 import type {
   Product,
   ProductCategory,
   ProductDetails,
 } from '../types/product';
 
-const PRODUCTS_URL = '/api/products.json';
+const PRODUCTS_URL = `${BASE_URL}api/products.json`;
 const SUGGESTED_PRODUCTS_LIMIT = 10;
 
 export const getProducts = async (): Promise<Product[]> => {
@@ -20,7 +22,7 @@ export const getProducts = async (): Promise<Product[]> => {
 export const getProductsDetails = async (
   category: ProductCategory,
 ): Promise<ProductDetails[]> => {
-  const response = await fetch(`/api/${category}.json`);
+  const response = await fetch(`${BASE_URL}api/${category}.json`);
 
   if (!response.ok) {
     throw new Error(`Unable to load ${category}`);

@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom';
 
 import styles from './Breadcrumbs.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 interface BreadcrumbItem {
   label: string;
   path?: string;
@@ -17,14 +19,14 @@ export const Breadcrumbs = ({ items }: Props) => {
       <ol className={styles.list}>
         <li className={styles.item}>
           <Link to="/" className={styles.homeLink} aria-label="Home">
-            <img src="/img/icons/home.svg" alt="" />
+            <img src={`${BASE_URL}img/icons/home.svg`} alt="" />
           </Link>
         </li>
 
         {items.map(item => (
           <li key={item.label} className={styles.item}>
             <span className={styles.separator} aria-hidden="true">
-              <img src="/img/icons/arrow-right-gray.svg" alt="" />
+              <img src={`${BASE_URL}img/icons/arrow-right-gray.svg`} alt="" />
             </span>
 
             {item.path ? (

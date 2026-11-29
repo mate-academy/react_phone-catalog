@@ -5,6 +5,8 @@ import { ProductCard } from '../ProductCard';
 
 import styles from './ProductsSlider.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 interface Props {
   products: Product[];
   title: string;
@@ -78,7 +80,7 @@ export const ProductsSlider = ({ products, title }: Props) => {
             onClick={handlePrevious}
             disabled={isAtStart}
           >
-            <img src="/img/icons/arrow-left.svg" alt="" />
+            <img src={`${BASE_URL}img/icons/arrow-left.svg`} alt="" />
           </button>
 
           <button
@@ -88,7 +90,7 @@ export const ProductsSlider = ({ products, title }: Props) => {
             onClick={handleNext}
             disabled={isAtEnd}
           >
-            <img src="/img/icons/arrow-right.svg" alt="" />
+            <img src={`${BASE_URL}img/icons/arrow-right.svg`} alt="" />
           </button>
         </div>
       </div>

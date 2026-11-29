@@ -3,15 +3,26 @@ import { useState, useEffect } from 'react';
 import styles from './PicturesSlider.module.scss';
 import classNames from 'classnames';
 
+import { BASE_URL } from '../../constants/config';
+
 interface Slide {
   image: string;
   alt: string;
 }
 
 const slides: Slide[] = [
-  { image: '/img/banner-phones.png', alt: 'Phones' },
-  { image: '/img/banner-tablets.png', alt: 'Tablets' },
-  { image: '/img/banner-accessories.png', alt: 'Accessories' },
+  {
+    image: `${BASE_URL}img/banner-phones.png`,
+    alt: 'Phones',
+  },
+  {
+    image: `${BASE_URL}img/banner-tablets.png`,
+    alt: 'Tablets',
+  },
+  {
+    image: `${BASE_URL}img/banner-accessories.png`,
+    alt: 'Accessories',
+  },
 ];
 
 const AUTO_SLIDE_DELAY = 5000;
@@ -48,7 +59,7 @@ export const PicturesSlider = () => {
           aria-label="Previous slide"
           onClick={handlePreviousSlide}
         >
-          <img src="/img/icons/arrow-left.svg" alt="" />
+          <img src={`${BASE_URL}img/icons/arrow-left.svg`} alt="" />
         </button>
 
         <div className={styles.picture}>
@@ -73,7 +84,7 @@ export const PicturesSlider = () => {
           aria-label="Next slide"
           onClick={handleNextSlide}
         >
-          <img src="/img/icons/arrow-right.svg" alt="" />
+          <img src={`${BASE_URL}img/icons/arrow-right.svg`} alt="" />
         </button>
       </div>
 

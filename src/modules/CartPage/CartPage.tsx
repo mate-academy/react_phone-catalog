@@ -5,6 +5,8 @@ import { CartSummary } from './Components/CartSummary';
 
 import styles from './CartPage.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 export const CartPage = () => {
   const { cartItems, error } = useCart();
 
@@ -29,7 +31,7 @@ export const CartPage = () => {
           <div className={styles.emptyCart}>
             <p className={styles.emptyMessage}>Your cart is empty</p>
             <img
-              src="/img/cart-is-empty.png"
+              src={`${BASE_URL}img/cart-is-empty.png`}
               alt=""
               className={styles.emptyImage}
             />

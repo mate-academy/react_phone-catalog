@@ -2,6 +2,8 @@ import { useNavigate } from 'react-router-dom';
 
 import styles from './BackButton.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 export const BackButton = () => {
   const navigate = useNavigate();
 
@@ -11,7 +13,7 @@ export const BackButton = () => {
 
   return (
     <button type="button" className={styles.backButton} onClick={handleBack}>
-      <img src="/img/icons/arrow-left.svg" alt="" />
+      <img src={`${BASE_URL}img/icons/arrow-left.svg`} alt="" />
 
       <span>Back</span>
     </button>

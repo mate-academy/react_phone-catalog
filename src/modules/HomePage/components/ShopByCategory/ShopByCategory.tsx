@@ -4,6 +4,8 @@ import styles from './ShopByCategory.module.scss';
 
 import classNames from 'classnames';
 
+import { BASE_URL } from '../../../../constants/config';
+
 interface Category {
   name: string;
   path: string;
@@ -27,21 +29,21 @@ export const ShopByCategory = ({
     {
       name: 'Mobile phones',
       path: '/phones',
-      image: '/img/category-phones.png',
+      image: `${BASE_URL}img/category-phones.png`,
       className: styles.phones,
       count: phonesCount,
     },
     {
       name: 'Tablets',
       path: '/tablets',
-      image: '/img/category-tablets.png',
+      image: `${BASE_URL}img/category-tablets.png`,
       className: styles.tablets,
       count: tabletsCount,
     },
     {
       name: 'Accessories',
       path: '/accessories',
-      image: '/img/category-accessories.png',
+      image: `${BASE_URL}img/category-accessories.png`,
       className: styles.accessories,
       count: accessoriesCount,
     },

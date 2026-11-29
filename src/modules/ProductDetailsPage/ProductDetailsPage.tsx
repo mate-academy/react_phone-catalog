@@ -16,6 +16,8 @@ import { Breadcrumbs } from '../../components/Breadcrumbs';
 
 import { getSuggestedProducts } from '../../services/products';
 
+import { BASE_URL } from '../../constants/config';
+
 export const ProductDetailsPage = () => {
   const { productId } = useParams();
   const navigate = useNavigate();
@@ -43,7 +45,7 @@ export const ProductDetailsPage = () => {
       setCatalogProduct(null);
 
       try {
-        const productsResponse = await fetch('/api/products.json');
+        const productsResponse = await fetch(`${BASE_URL}api/products.json`);
 
         if (!productsResponse.ok) {
           throw new Error('Failed to load products');
@@ -62,7 +64,7 @@ export const ProductDetailsPage = () => {
         setCatalogProduct(selectedProduct);
 
         const detailsResponse = await fetch(
-          `/api/${selectedProduct.category}.json`,
+          `${BASE_URL}api/${selectedProduct.category}.json`,
         );
 
         if (!detailsResponse.ok) {
@@ -151,7 +153,7 @@ export const ProductDetailsPage = () => {
         <h1 className={styles.notFoundTitle}>Product was not found</h1>
 
         <img
-          src="/img/product-not-found.png"
+          src={`${BASE_URL}img/product-not-found.png`}
           alt=""
           className={styles.notFoundImage}
         />
@@ -201,12 +203,12 @@ export const ProductDetailsPage = () => {
                   aria-label={`Show image ${index + 1}`}
                   aria-pressed={selectedImage === index}
                 >
-                  <img src={`/${image}`} alt="" />
+                  <img src={`${BASE_URL}${image}`} alt="" />
                 </button>
               ))}
             </div>
             <img
-              src={`/${product.images[selectedImage]}`}
+              src={`${BASE_URL}${product.images[selectedImage]}`}
               alt={product.name}
               className={styles.mainImage}
             />
@@ -293,8 +295,8 @@ export const ProductDetailsPage = () => {
                 <img
                   src={
                     isFavorite
-                      ? '/img/icons/favourites-filled.svg'
-                      : '/img/icons/favourites.svg'
+                      ? `${BASE_URL}img/icons/favourites-filled.svg`
+                      : `${BASE_URL}img/icons/favourites.svg`
                   }
                   alt=""
                 />

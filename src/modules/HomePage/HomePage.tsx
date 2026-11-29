@@ -8,6 +8,8 @@ import type { Product } from '../../types/product';
 
 import styles from './HomePage.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 export const HomePage = () => {
   const [products, setProducts] = useState<Product[]>([]);
 
@@ -38,7 +40,7 @@ export const HomePage = () => {
 
   useEffect(() => {
     const loadProducts = async () => {
-      const response = await fetch('/api/products.json');
+      const response = await fetch(`${BASE_URL}api/products.json`);
       const data: Product[] = await response.json();
 
       setProducts(data);

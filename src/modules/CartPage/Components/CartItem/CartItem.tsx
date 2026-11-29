@@ -3,6 +3,8 @@ import { useCart } from '../../../../hooks/useCart';
 
 import styles from './CartItem.module.scss';
 
+import { BASE_URL } from '../../../../constants/config';
+
 interface Props {
   item: CartItemType;
 }
@@ -21,11 +23,11 @@ export const CartItem = ({ item }: Props) => {
           aria-label={`Remove ${product.name} from cart`}
           onClick={() => removeFromCart(id)}
         >
-          <img src="/img/icons/close.svg" alt="" />
+          <img src={`${BASE_URL}img/icons/close.svg`} alt="" />
         </button>
 
         <img
-          src={`/${product.image}`}
+          src={`${BASE_URL}${product.image}`}
           alt={product.name}
           className={styles.image}
         />
@@ -42,7 +44,7 @@ export const CartItem = ({ item }: Props) => {
             disabled={quantity === 1}
             onClick={() => decreaseQuantity(id)}
           >
-            <img src="/img/icons/minus.svg" alt="" />
+            <img src={`${BASE_URL}img/icons/minus.svg`} alt="" />
           </button>
 
           <span className={styles.quantity}>{quantity}</span>
@@ -53,7 +55,7 @@ export const CartItem = ({ item }: Props) => {
             aria-label="Increase quantity"
             onClick={() => increaseQuantity(id)}
           >
-            <img src="/img/icons/plus.svg" alt="" />
+            <img src={`${BASE_URL}img/icons/plus.svg`} alt="" />
           </button>
         </div>
 

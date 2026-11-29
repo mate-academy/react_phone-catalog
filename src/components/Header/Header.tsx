@@ -7,6 +7,8 @@ import { useFavorites } from '../../hooks/useFavorites';
 
 import styles from './Header.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 const navigationItems = [
   { label: 'Home', path: '/' },
   { label: 'Phones', path: '/phones' },
@@ -33,7 +35,7 @@ export const Header = () => {
           aria-label="Go to home page"
         >
           <img
-            src="/img/icons/logo.svg"
+            src={`${BASE_URL}img/icons/logo.svg`}
             alt="Nice Gadgets"
             className={styles.logo}
           />
@@ -64,7 +66,7 @@ export const Header = () => {
             aria-label={`Favourites, ${totalFavorites} items`}
           >
             <img
-              src="/img/icons/favourites.svg"
+              src={`${BASE_URL}img/icons/favourites.svg`}
               alt=""
               className={styles.actionIcon}
             />
@@ -84,7 +86,7 @@ export const Header = () => {
             aria-label={`Cart, ${totalQuantity} items`}
           >
             <img
-              src="/img/icons/shopping-bag.svg"
+              src={`${BASE_URL}img/icons/shopping-bag.svg`}
               alt=""
               className={styles.actionIcon}
             />
@@ -102,7 +104,11 @@ export const Header = () => {
           onClick={() => setIsMenuOpen(current => !current)}
         >
           <img
-            src={isMenuOpen ? '/img/icons/close.svg' : '/img/icons/menu.svg'}
+            src={
+              isMenuOpen
+                ? `${BASE_URL}img/icons/close.svg`
+                : `${BASE_URL}img/icons/menu.svg`
+            }
             alt=""
           />
         </button>
@@ -141,7 +147,7 @@ export const Header = () => {
               aria-label={`Favourites, ${totalFavorites} items`}
               onClick={handleCloseMenu}
             >
-              <img src="/img/icons/favourites.svg" alt="" />
+              <img src={`${BASE_URL}img/icons/favourites.svg`} alt="" />
 
               {totalFavorites > 0 && (
                 <span className={styles.counter}>{totalFavorites}</span>
@@ -158,7 +164,7 @@ export const Header = () => {
               aria-label={`Cart, ${totalQuantity} items`}
               onClick={handleCloseMenu}
             >
-              <img src="/img/icons/shopping-bag.svg" alt="" />
+              <img src={`${BASE_URL}img/icons/shopping-bag.svg`} alt="" />
 
               {totalQuantity > 0 && (
                 <span className={styles.counter}>{totalQuantity}</span>

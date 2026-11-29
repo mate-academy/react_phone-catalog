@@ -6,6 +6,8 @@ import styles from './ProductCard.module.scss';
 import { useCart } from '../../hooks/useCart';
 import { useFavorites } from '../../hooks/useFavorites';
 
+import { BASE_URL } from '../../constants/config';
+
 interface Props {
   product: Product;
 }
@@ -25,7 +27,7 @@ export const ProductCard = ({ product }: Props) => {
     <article className={styles.card}>
       <Link to={productUrl} className={styles.imageLink}>
         <img
-          src={`/${product.image}`}
+          src={`${BASE_URL}${product.image}`}
           alt={product.name}
           className={styles.image}
         />
@@ -84,8 +86,8 @@ export const ProductCard = ({ product }: Props) => {
           <img
             src={
               isFavorite
-                ? '/img/icons/favourites-filled.svg'
-                : '/img/icons/favourites.svg'
+                ? `${BASE_URL}img/icons/favourites-filled.svg`
+                : `${BASE_URL}img/icons/favourites.svg`
             }
             alt=""
           />

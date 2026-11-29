@@ -2,12 +2,15 @@ import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 
 import type { Product, ProductCategory } from '../../../../types/product';
+
 import { ProductsList } from '../../../../components/ProductsList';
 import { Breadcrumbs } from '../../../../components/Breadcrumbs';
 import { Pagination } from '../../../../components/Pagination';
 import { Loader } from '../../../../components/Loader';
 
 import styles from './CategoryPage.module.scss';
+
+import { BASE_URL } from '../../../../constants/config';
 
 interface Props {
   category: ProductCategory;
@@ -20,7 +23,7 @@ const pageTitles: Record<ProductCategory, string> = {
 };
 
 const fetchProducts = (): Promise<Product[]> => {
-  return fetch('/api/products.json').then(response => {
+  return fetch(`${BASE_URL}api/products.json`).then(response => {
     if (!response.ok) {
       throw new Error('Failed to load products');
     }

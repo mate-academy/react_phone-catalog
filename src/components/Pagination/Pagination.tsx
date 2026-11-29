@@ -1,5 +1,8 @@
 import styles from './Pagination.module.scss';
+
 import classNames from 'classnames';
+
+import { BASE_URL } from '../../constants/config';
 
 interface Props {
   currentPage: number;
@@ -31,7 +34,7 @@ export const Pagination = ({
         disabled={currentPage === 1}
         onClick={() => onPageChange(currentPage - 1)}
       >
-        <img src="/img/icons/arrow-left.svg" alt="" />
+        <img src={`${BASE_URL}img/icons/arrow-left.svg`} alt="" />
       </button>
 
       {pages.map(page => (
@@ -55,7 +58,7 @@ export const Pagination = ({
         disabled={currentPage === totalPages}
         onClick={() => onPageChange(currentPage + 1)}
       >
-        <img src="/img/icons/arrow-right.svg" alt="" />
+        <img src={`${BASE_URL}img/icons/arrow-right.svg`} alt="" />
       </button>
     </nav>
   );

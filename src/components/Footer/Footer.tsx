@@ -1,5 +1,7 @@
 import styles from './Footer.module.scss';
 
+import { BASE_URL } from '../../constants/config';
+
 export const Footer = () => {
   const handleBackToTop = () => {
     window.scrollTo({
@@ -13,7 +15,7 @@ export const Footer = () => {
       <div className={styles.content}>
         <a href="/" className={styles.logoLink} aria-label="Go to home page">
           <img
-            src="/img/icons/logo.svg"
+            src={`${BASE_URL}img/icons/logo.svg`}
             alt="Nice Gadgets"
             className={styles.logo}
           />
@@ -42,7 +44,7 @@ export const Footer = () => {
           <span>Back to top</span>
 
           <span className={styles.backToTop}>
-            <img src="/img/icons/chevron-up.svg" alt="" />
+            <img src={`${BASE_URL}img/icons/chevron-up.svg`} alt="" />
           </span>
         </button>
       </div>
