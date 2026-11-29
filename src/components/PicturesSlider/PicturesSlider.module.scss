@@ -1,0 +1,107 @@
+@use '../../styles/variables' as *;
+
+.container {
+  width: 100%;
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) 32px;
+  gap: 16px;
+
+  width: 100%;
+}
+
+.picture {
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 1040 / 400;
+
+  background-color: #000;
+}
+
+.track {
+  display: flex;
+
+  width: 100%;
+  height: 100%;
+
+  transition: transform 0.5s ease-in-out;
+}
+
+.image {
+  display: block;
+
+  flex: 0 0 100%;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 100%;
+
+  border: 1px solid $color-elements;
+  background-color: $color-white;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    background-color: $color-hover-bg;
+    border-color: $color-primary;
+  }
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.indicators {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 18px;
+  gap: 14px;
+}
+
+.indicator {
+  width: 14px;
+  height: 4px;
+  padding: 0;
+
+  border: 0;
+  background-color: $color-elements;
+
+  cursor: pointer;
+}
+
+.indicatorActive {
+  background-color: $color-primary;
+}
+
+@media (max-width: 639px) {
+  .slider {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .picture {
+    aspect-ratio: 1/1;
+  }
+
+  .arrow {
+    display: none;
+  }
+}

@@ -1,0 +1,65 @@
+@use '../../styles/variables' as *;
+
+.notFoundPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 40px 16px 0;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  color: $color-primary;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.homeLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 240px;
+  height: 48px;
+
+  background-color: $color-primary;
+  color: $color-white;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: box-shadow 0.3s;
+
+  &:hover {
+    box-shadow: 0 3px 13px 0 $color-primary;
+  }
+}
+
+@media (min-width: 640px) {
+  .notFoundPage {
+    padding: 56px 24px 0;
+    gap: 32px;
+  }
+
+  .title {
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .notFoundPage {
+    padding-inline: 32px;
+  }
+}

@@ -1,0 +1,65 @@
+@use '../../styles/variables' as *;
+
+.breadcrumbs {
+  margin-bottom: 40px;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.homeLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 16px;
+  height: 16px;
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 16px;
+  height: 16px;
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.link,
+.currentPage {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+}
+
+.link {
+  color: $color-primary;
+  text-decoration: none;
+}
+
+.currentPage {
+  color: $color-secondary;
+}

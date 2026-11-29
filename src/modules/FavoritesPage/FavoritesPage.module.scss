@@ -1,0 +1,72 @@
+@use '../../styles/variables' as *;
+
+.favoritesPage {
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 0;
+}
+
+.title {
+  margin: 24px 0 8px;
+
+  color: $color-primary;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.itemsCount {
+  margin: 0;
+
+  color: $color-secondary;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.products {
+  margin-top: 40px;
+}
+
+.emptyMessage {
+  margin: 0;
+
+  color: $color-secondary;
+
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 31px;
+  text-align: center;
+}
+
+.errorMessage {
+  margin: 0 0 16px;
+
+  color: $color-red;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-inline: 24px;
+  }
+
+  .title {
+    margin-top: 40px;
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    padding-inline: 32px;
+  }
+}

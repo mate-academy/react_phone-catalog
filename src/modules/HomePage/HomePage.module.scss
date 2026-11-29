@@ -1,0 +1,114 @@
+@use '../../styles/variables' as *;
+
+.home {
+  width: 100%;
+}
+
+.hero,
+.section {
+  max-width: $content-max-width;
+  margin: 0 auto;
+  padding-inline: 16px;
+}
+
+.hero {
+  padding-top: 24px;
+  padding-inline: 0;
+}
+
+.section {
+  margin-top: 56px;
+}
+
+.title {
+  margin: 0 0 24px;
+  padding-inline: 16px;
+
+  color: $color-primary;
+
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.sectionTitle {
+  margin: 0 0 24px;
+
+  color: $color-primary;
+
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 200px;
+
+  border: 1px dashed $color-elements;
+
+  color: $color-secondary;
+}
+
+.visuallyHidden {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+
+  border: 0;
+}
+
+@media (min-width: $tablet-min-width) {
+  .hero,
+  .section {
+    padding-inline: 24px;
+  }
+
+  .hero {
+    padding-top: 32px;
+  }
+
+  .section {
+    margin-top: 64px;
+  }
+
+  .title {
+    margin-bottom: 32px;
+    padding-inline: 0;
+
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+@media (min-width: $desktop-min-width) {
+  .hero,
+  .section {
+    padding-inline: 32px;
+  }
+
+  .hero {
+    padding-top: 56px;
+  }
+
+  .section {
+    margin-top: 80px;
+  }
+
+  .title {
+    margin-bottom: 56px;
+  }
+}

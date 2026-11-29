@@ -1,0 +1,312 @@
+@use '../../styles/variables' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+
+  height: 64px;
+
+  border-bottom: 1px solid $color-elements;
+  background-color: $color-white;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+
+  height: 100%;
+  padding: 0 24px;
+}
+
+.navigation {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+
+  margin-left: 24px;
+  gap: 32px;
+}
+
+.navLink {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  color: $color-secondary;
+
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  transition: color 0.3s;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.logo {
+  display: block;
+  width: 64px;
+  height: auto;
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.active {
+  color: $color-primary;
+
+  &::after {
+    content: '';
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    height: 3px;
+
+    background-color: $color-primary;
+  }
+}
+
+.menuButton {
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 100%;
+  margin-left: auto;
+
+  border: 0;
+  border-left: 1px solid $color-elements;
+  background-color: $color-white;
+
+  cursor: pointer;
+
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: $color-hover-bg;
+  }
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: stretch;
+
+  height: 100%;
+  margin-left: auto;
+}
+
+.actionLink {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  height: 100%;
+
+  border-left: 1px solid $color-elements;
+
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: $color-hover-bg;
+  }
+}
+
+.actionIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.mobileNavigation {
+  display: none;
+}
+
+.mobileMenu {
+  display: none;
+}
+
+.counter {
+  position: absolute;
+  top: calc(50% - 13px);
+  left: calc(50% + 1px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 14px;
+  height: 14px;
+  padding: 0 2px;
+
+  border: 1px solid $color-white;
+  border-radius: 50%;
+
+  background-color: $color-red;
+  color: $color-white;
+
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (min-width: 1200px) {
+  .logo {
+    width: 80px;
+  }
+
+  .navigation {
+    gap: 64px;
+  }
+}
+
+@media (max-width: 639px) {
+  .header {
+    height: 48px;
+  }
+
+  .logoLink {
+    padding: 0 16px;
+  }
+
+  .logo {
+    width: 64px;
+  }
+
+  .navigation,
+  .actions {
+    display: none;
+  }
+
+  .menuButton {
+    display: flex;
+  }
+
+  .mobileMenu {
+    position: fixed;
+    inset: 48px 0 0;
+    z-index: 9;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: $color-white;
+  }
+
+  .mobileNavigation {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 32px;
+    gap: 32px;
+  }
+
+  .mobileNavLink {
+    position: relative;
+
+    color: $color-secondary;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+
+    transition: color 0.3s;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  .mobileNavLinkActive {
+    color: $color-primary;
+
+    &::after {
+      content: '';
+
+      position: absolute;
+      right: 0;
+      bottom: -8px;
+      left: 0;
+
+      height: 2px;
+
+      background-color: $color-primary;
+    }
+  }
+
+  .mobileActions {
+    display: flex;
+    height: 64px;
+
+    border-top: 1px solid $color-elements;
+  }
+
+  .mobileActionLink {
+    position: relative;
+
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+
+    border-right: 1px solid $color-elements;
+
+    transition: background-color 0.3s;
+
+    &:last-child {
+      border-right: 0;
+    }
+
+    &:hover {
+      background-color: $color-hover-bg;
+    }
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .mobileActionLinkActive {
+    &::after {
+      content: '';
+
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+
+      height: 3px;
+
+      background-color: $color-primary;
+    }
+  }
+}

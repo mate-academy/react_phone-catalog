@@ -1,0 +1,81 @@
+@use '../../styles/variables' as *;
+
+.viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slider {
+  width: 100%;
+}
+
+.products {
+  display: flex;
+  gap: 16px;
+
+  transition: transform 0.3s ease;
+}
+
+.products > * {
+  flex: 0 0 272px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+
+  color: $color-primary;
+
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+  padding: 0;
+
+  border: 1px solid $color-elements;
+  background-color: $color-white;
+
+  cursor: pointer;
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.5;
+  }
+
+  &:hover:not(:disabled) {
+    border-color: $color-primary;
+  }
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 639px) {
+  .products > * {
+    flex-basis: 212px;
+  }
+}

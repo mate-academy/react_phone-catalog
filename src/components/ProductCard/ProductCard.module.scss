@@ -1,0 +1,174 @@
+@use '../../styles/variables' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+
+  padding: 32px;
+
+  border: 1px solid $color-elements;
+  background-color: $color-white;
+}
+
+.image {
+  display: block;
+
+  width: 100%;
+  height: 196px;
+
+  object-fit: contain;
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.name {
+  min-height: 42px;
+  margin: 24px 0 0;
+
+  color: $color-primary;
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 8px;
+}
+
+.price {
+  color: $color-primary;
+
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 31px;
+}
+
+.fullPrice {
+  color: $color-secondary;
+
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 31px;
+
+  text-decoration: line-through;
+}
+
+.divider {
+  height: 1px;
+  margin-block: 8px;
+
+  background-color: $color-elements;
+}
+
+.specs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.specLabel {
+  color: $color-secondary;
+
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+}
+
+.specValue {
+  color: $color-primary;
+
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+
+  text-align: right;
+}
+
+.imageLink {
+  display: block;
+}
+
+.nameLink {
+  color: inherit;
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.addToCartButton {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+
+  border: 1px solid $color-primary;
+  background-color: $color-primary;
+  color: $color-white;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: box-shadow 0.3s ease;
+
+  &:disabled {
+    border-color: $color-elements;
+    background-color: $color-white;
+    color: $color-green;
+
+    cursor: default;
+  }
+
+  &:hover:not(:disabled) {
+    box-shadow: 0 3px 13px 0 rgba($color-primary, 0.4);
+  }
+}
+
+.favoriteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 40px;
+  height: 40px;
+
+  border: 1px solid $color-icons;
+  background-color: $color-white;
+
+  cursor: pointer;
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+
+  &:hover {
+    border-color: $color-primary;
+  }
+
+  &[aria-pressed='true'] {
+    border-color: $color-elements;
+  }
+}

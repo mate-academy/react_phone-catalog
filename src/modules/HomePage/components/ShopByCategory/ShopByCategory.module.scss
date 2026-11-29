@@ -1,0 +1,131 @@
+@use '../../../../styles/variables' as *;
+
+.section {
+  max-width: $content-max-width;
+  margin: 56px auto 0;
+  padding-inline: 16px;
+}
+
+.title {
+  margin: 0 0 24px;
+
+  color: $color-primary;
+
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 31px;
+  letter-spacing: -0.01em;
+}
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.category {
+  flex: 1;
+  min-width: 0;
+}
+
+.image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  scale: 1.1;
+
+  transform-origin: bottom right;
+  transition: scale 0.3s ease;
+}
+
+.categoryTitle {
+  margin: 24px 0 0;
+
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.titleLink {
+  color: $color-primary;
+  text-decoration: none;
+}
+
+.count {
+  margin: 4px 0 0;
+
+  color: $color-secondary;
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.phones {
+  background-color: #6d6474;
+
+  .image {
+    transform: translate(20%, 30%);
+  }
+}
+
+.tablets {
+  background-color: #8d8d92;
+
+  .image {
+    transform: translate(20%, 25%);
+  }
+}
+
+.accessories {
+  background-color: #973d5f;
+
+  .image {
+    transform: translate(25%, 5%);
+  }
+}
+
+.imageLink {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  overflow: hidden;
+
+  &:hover .image {
+    scale: 1.21;
+  }
+}
+
+@media (min-width: $tablet-min-width) {
+  .section {
+    margin-top: 64px;
+    padding-inline: 24px;
+  }
+
+  .title {
+    font-size: 32px;
+    line-height: 41px;
+  }
+
+  .categories {
+    flex-direction: row;
+    gap: 16px;
+  }
+}
+
+@media (min-width: $desktop-min-width) {
+  .section {
+    margin-top: 80px;
+    padding-inline: 32px;
+  }
+}
