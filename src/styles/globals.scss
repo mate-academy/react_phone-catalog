@@ -1,0 +1,33 @@
+@use './fonts';
+@use './reset';
+@use './variables' as *;
+
+html {
+  min-width: 320px;
+}
+
+body {
+  min-width: 320px;
+
+  font-family: Mont, Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  padding-bottom: 56px;
+
+  @media (min-width: $tablet-min-width) {
+    padding-bottom: 64px;
+  }
+
+  @media (min-width: $desktop-min-width) {
+    padding-bottom: 80px;
+  }
+}

@@ -1,0 +1,156 @@
+@use '../../../../styles/variables' as *;
+
+.cartItem {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 16px;
+
+  border: 1px solid $color-elements;
+}
+
+.productInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  min-width: 0;
+}
+
+.image {
+  flex-shrink: 0;
+
+  width: 80px;
+  height: 80px;
+
+  object-fit: contain;
+}
+
+.name {
+  color: $color-primary;
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+
+  flex-shrink: 0;
+}
+
+.quantityButton img,
+.removeButton img {
+  width: 16px;
+  height: 16px;
+}
+
+.removeButton img {
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.quantityButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+  padding: 0;
+
+  border: 1px solid $color-icons;
+  background-color: $color-white;
+
+  cursor: pointer;
+  transition: border-color 0.3s;
+
+  &:disabled {
+    border-color: $color-elements;
+    cursor: default;
+
+    img {
+      opacity: 0.4;
+    }
+  }
+
+  &:hover:not(:disabled) {
+    border-color: $color-primary;
+  }
+}
+
+.removeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 16px;
+  height: 16px;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+
+  &:hover img {
+    opacity: 1;
+  }
+}
+
+.quantity {
+  min-width: 32px;
+
+  color: $color-primary;
+
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+}
+
+.price {
+  color: $color-primary;
+
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 31px;
+
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .cartItem {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+
+    padding: 24px;
+  }
+
+  .productInfo {
+    flex: 1;
+    gap: 24px;
+  }
+
+  .controls {
+    flex-shrink: 0;
+    gap: 24px;
+  }
+
+  .price {
+    min-width: 80px;
+    text-align: right;
+  }
+}

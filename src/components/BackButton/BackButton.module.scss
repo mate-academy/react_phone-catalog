@@ -1,0 +1,30 @@
+@use '../../styles/variables' as *;
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  color: $color-secondary;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 15px;
+
+  cursor: pointer;
+  transition: color 0.3s;
+
+  &:hover {
+    color: $color-primary;
+  }
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}

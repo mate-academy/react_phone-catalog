@@ -1,0 +1,118 @@
+@use '../../styles/variables' as *;
+
+.footer {
+  border-top: 1px solid $color-elements;
+  background-color: $color-white;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  max-width: $content-max-width;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: block;
+  width: 89px;
+  height: 32px;
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.link {
+  color: $color-secondary;
+
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  transition: color 0.3s;
+}
+
+.link[href] {
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.backToTop {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 0;
+  border: 0;
+  background: none;
+
+  color: $color-secondary;
+
+  font: inherit;
+
+  cursor: pointer;
+
+  transition: color 0.3s;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.backToTopIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  border: 1px solid $color-elements;
+
+  transition: border-color 0.3s;
+
+  .backToTop:hover & {
+    border-color: $color-primary;
+  }
+}
+
+@media (max-width: 639px) {
+  .content {
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 32px 16px;
+    gap: 32px;
+  }
+
+  .links {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 16px;
+  }
+
+  .backToTop {
+    justify-content: center;
+  }
+}
