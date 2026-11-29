@@ -469,7 +469,7 @@
   }
 
   .thumbnails {
-    flex-flow: row wrap;
+    flex-flow: column nowrap;
     flex-shrink: 0;
   }
 
