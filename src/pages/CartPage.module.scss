@@ -35,7 +35,7 @@
   grid-template-columns: minmax(0, 752px) minmax(0, 368px);
   gap: 16px;
   align-items: start;
-  margin-bottom: 64px;
+  margin-bottom: 56px;
 }
 
 .list {
@@ -208,6 +208,7 @@
 @media not all and (min-width: 1200px) {
   .content {
     grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 64px;
   }
 }
 

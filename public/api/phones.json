@@ -3325,8 +3325,8 @@
       "img/phones/apple-iphone-xr/coral/00.webp",
       "img/phones/apple-iphone-xr/coral/01.webp",
       "img/phones/apple-iphone-xr/coral/02.webp",
-      "img/phones/apple-iphone-xr/coral/03.webp",
-      "img/phones/apple-iphone-xr/coral/04.webp"
+      "img/phones/apple-iphone-xr/coral/front.jpg",
+      "img/phones/apple-iphone-xr/coral/back.jpg"
     ],
     "description": [
       {
@@ -3450,7 +3450,7 @@
       "img/phones/apple-iphone-xr/white/01.webp",
       "img/phones/apple-iphone-xr/white/02.webp",
       "img/phones/apple-iphone-xr/white/03.webp",
-      "img/phones/apple-iphone-xr/white/04.webp"
+      "img/phones/apple-iphone-xr/white/side.jpg"
     ],
     "description": [
       {
@@ -3696,7 +3696,7 @@
       "img/phones/apple-iphone-xr/white/01.webp",
       "img/phones/apple-iphone-xr/white/02.webp",
       "img/phones/apple-iphone-xr/white/03.webp",
-      "img/phones/apple-iphone-xr/white/04.webp"
+      "img/phones/apple-iphone-xr/white/side.jpg"
     ],
     "description": [
       {
@@ -5801,7 +5801,7 @@
     "images": [
       "img/phones/apple-iphone-12/white/00.webp",
       "img/phones/apple-iphone-12/white/01.webp",
-      "img/phones/apple-iphone-12/white/02.webp",
+      "img/phones/apple-iphone-12/white/front-detail.jpg",
       "img/phones/apple-iphone-12/white/03.webp"
     ],
     "description": [
@@ -5862,7 +5862,7 @@
     "images": [
       "img/phones/apple-iphone-12/white/00.webp",
       "img/phones/apple-iphone-12/white/01.webp",
-      "img/phones/apple-iphone-12/white/02.webp",
+      "img/phones/apple-iphone-12/white/front-detail.jpg",
       "img/phones/apple-iphone-12/white/03.webp"
     ],
     "description": [
@@ -5923,7 +5923,7 @@
     "images": [
       "img/phones/apple-iphone-12/white/00.webp",
       "img/phones/apple-iphone-12/white/01.webp",
-      "img/phones/apple-iphone-12/white/02.webp",
+      "img/phones/apple-iphone-12/white/front-detail.jpg",
       "img/phones/apple-iphone-12/white/03.webp"
     ],
     "description": [
@@ -7767,7 +7767,10 @@
     ],
     "color": "silver",
     "images": [
-      "img/phones/apple-iphone-14-pro/silver/00.png"
+      "img/phones/apple-iphone-14-pro/silver/00.png",
+      "img/phones/apple-iphone-14-pro/silver/front.jpg",
+      "img/phones/apple-iphone-14-pro/silver/back-angle.jpg",
+      "img/phones/apple-iphone-14-pro/silver/camera.jpg"
     ],
     "description": [
       {
@@ -7828,7 +7831,10 @@
     ],
     "color": "deeppurple",
     "images": [
-      "img/phones/apple-iphone-14-pro/deeppurple/00.png"
+      "img/phones/apple-iphone-14-pro/deeppurple/00.png",
+      "img/phones/apple-iphone-14-pro/deeppurple/front.jpg",
+      "img/phones/apple-iphone-14-pro/deeppurple/back-angle.jpg",
+      "img/phones/apple-iphone-14-pro/deeppurple/camera.jpg"
     ],
     "description": [
       {

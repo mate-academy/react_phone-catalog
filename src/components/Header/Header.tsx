@@ -65,15 +65,12 @@ const HeaderActions = ({ mobile = false }: { mobile?: boolean }) => {
         aria-label={`Cart, ${totalQuantity} items`}
       >
         <span className={styles.actionIcon} aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path
-              d="M3 3h10l1 11H2L3 3Zm2.5 2.5a2.5 2.5 0 0 0 5 0"
-              stroke="currentColor"
-              strokeWidth="1.2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
+          <img
+            src={publicAsset('img/icons/cart.svg')}
+            width={16}
+            height={16}
+            alt=""
+          />
           {totalQuantity > 0 && (
             <span className={styles.iconBadge}>{totalQuantity}</span>
           )}

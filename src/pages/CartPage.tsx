@@ -150,16 +150,16 @@ export const CartPage: React.FC = () => {
                   aria-label="Remove item"
                 >
                   <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 20 20"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
                     aria-hidden="true"
                   >
                     <path
-                      d="m5 5 10 10M15 5 5 15"
+                      d="M4 4L12 12M12 4L4 12"
                       fill="none"
                       stroke="currentColor"
-                      strokeWidth="1.75"
+                      strokeWidth="1.5"
                       strokeLinecap="round"
                     />
                   </svg>
