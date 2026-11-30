@@ -47,6 +47,27 @@ function normalizePage(value: string | null): number {
   return Math.floor(parsed);
 }
 
+function getPaginationItems(currentPage: number, totalPages: number) {
+  if (totalPages <= 5) {
+    return Array.from({ length: totalPages }, (_, index) => index + 1);
+  }
+
+  const center = Math.min(Math.max(currentPage, 2), totalPages - 1);
+  const pages = Array.from(
+    new Set([1, center - 1, center, center + 1, totalPages]),
+  );
+
+  return pages.flatMap<number | string>((page, index) => {
+    const distance = index === 0 ? 1 : page - pages[index - 1];
+
+    if (distance === 2) {
+      return [page - 1, page];
+    }
+
+    return distance > 2 ? [`gap-${page}`, page] : [page];
+  });
+}
+
 export const CatalogPage: React.FC<Props> = ({
   title = 'Phones page',
   categoryLabel = 'phones',
@@ -152,6 +173,10 @@ export const CatalogPage: React.FC<Props> = ({
     filteredProducts.length === 0;
 
   useEffect(() => {
+    if (isLoading || hasError) {
+      return;
+    }
+
     const next = new URLSearchParams(searchParams);
     let changed = false;
 
@@ -188,7 +213,15 @@ export const CatalogPage: React.FC<Props> = ({
     if (changed) {
       setSearchParams(next, { replace: true });
     }
-  }, [currentPage, perPage, searchParams, setSearchParams, sort]);
+  }, [
+    currentPage,
+    hasError,
+    isLoading,
+    perPage,
+    searchParams,
+    setSearchParams,
+    sort,
+  ]);
 
   const setParam = (key: 'sort' | 'perPage' | 'page', value: string | null) => {
     const next = new URLSearchParams(searchParams);
@@ -342,8 +375,8 @@ export const CatalogPage: React.FC<Props> = ({
                 <span className="visuallyHidden">Previous page</span>
               </button>
 
-              {Array.from({ length: totalPages }, (_, index) => index + 1).map(
-                page => (
+              {getPaginationItems(currentPage, totalPages).map(page =>
+                typeof page === 'number' ? (
                   <button
                     key={page}
                     className={
@@ -352,12 +385,21 @@ export const CatalogPage: React.FC<Props> = ({
                         : styles.pageBtn
                     }
                     type="button"
+                    aria-current={page === currentPage ? 'page' : undefined}
                     onClick={() =>
                       setParam('page', page === 1 ? null : String(page))
                     }
                   >
                     {page}
                   </button>
+                ) : (
+                  <span
+                    key={page}
+                    className={styles.pageGap}
+                    aria-hidden="true"
+                  >
+                    …
+                  </span>
                 ),
               )}
 

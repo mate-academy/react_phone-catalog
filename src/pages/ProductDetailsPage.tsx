@@ -264,7 +264,7 @@ export const ProductDetailsPage: React.FC = () => {
       <section className={styles.top}>
         <div className={styles.gallery}>
           <div className={styles.thumbs} role="list">
-            {details.images.map(image => (
+            {details.images.map((image, index) => (
               <button
                 key={image}
                 className={
@@ -273,6 +273,8 @@ export const ProductDetailsPage: React.FC = () => {
                     : styles.thumbBtn
                 }
                 type="button"
+                aria-label={`Show product photo ${index + 1}`}
+                aria-pressed={image === displayedImage}
                 onClick={() => setSelectedImage(image)}
               >
                 <img src={publicAsset(image)} alt="" />
@@ -371,7 +373,9 @@ export const ProductDetailsPage: React.FC = () => {
 
           <div className={styles.prices}>
             <span className={styles.price}>${details.priceDiscount}</span>
-            <span className={styles.fullPrice}>${details.priceRegular}</span>
+            {details.priceRegular > details.priceDiscount && (
+              <span className={styles.fullPrice}>${details.priceRegular}</span>
+            )}
           </div>
 
           <div className={styles.ctaRow}>

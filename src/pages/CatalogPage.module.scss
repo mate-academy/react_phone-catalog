@@ -132,12 +132,18 @@
   transition: background 0.2s, border-color 0.2s, color 0.2s;
 }
 
+.pageGap {
+  width: 24px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
 .pageBtn:disabled {
   opacity: 0.4;
   cursor: default;
 }
 
-.pageBtn:hover:not(:disabled) {
+.pageBtn:hover:not(:disabled, [aria-current='page']) {
   background: var(--color-surface-hover);
 }
 
@@ -220,5 +226,15 @@
   .pagination {
     margin-top: 24px;
     margin-bottom: 40px;
+    gap: 4px;
+  }
+
+  .pageBtn {
+    width: 28px;
+    height: 28px;
+  }
+
+  .pageGap {
+    width: 20px;
   }
 }

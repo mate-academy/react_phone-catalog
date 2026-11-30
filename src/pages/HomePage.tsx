@@ -69,13 +69,15 @@ export const HomePage: React.FC = () => {
     product => product.category === 'accessories',
   ).length;
 
-  const brandNewProducts = [...products].sort(
-    (a, b) => b.year - a.year || a.price - b.price,
-  );
-  const hotPriceProducts = [...products].sort(
-    (a, b) =>
-      b.fullPrice - b.price - (a.fullPrice - a.price) || a.price - b.price,
-  );
+  const brandNewProducts = products
+    .filter(product => product.price === product.fullPrice)
+    .sort((a, b) => b.year - a.year || a.price - b.price);
+  const hotPriceProducts = products
+    .filter(product => product.price < product.fullPrice)
+    .sort(
+      (a, b) =>
+        b.fullPrice - b.price - (a.fullPrice - a.price) || a.price - b.price,
+    );
 
   return (
     <div className="container">

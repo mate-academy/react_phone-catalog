@@ -32,7 +32,7 @@
 
 .content {
   display: grid;
-  grid-template-columns: 752px 368px;
+  grid-template-columns: minmax(0, 752px) minmax(0, 368px);
   gap: 16px;
   align-items: start;
   margin-bottom: 64px;
@@ -45,13 +45,13 @@
 }
 
 .summary {
-  width: 368px;
+  min-width: 0;
   min-height: 206px;
   border: 1px solid var(--color-border);
   padding: 24px;
   display: grid;
   align-content: start;
-  justify-items: center;
+  justify-items: stretch;
 }
 
 .totalPrice {
@@ -65,9 +65,8 @@
 }
 
 .totalQty {
-  width: 321px;
+  width: 100%;
   margin: 0 auto;
-  justify-self: center;
   padding-bottom: 16px;
   border-bottom: 1px solid var(--color-border);
   color: var(--color-secondary);
@@ -78,7 +77,6 @@
 }
 
 .checkout {
-  width: 320px;
   margin-top: 16px;
 }
 
@@ -99,36 +97,37 @@
 }
 
 .item {
-  width: 752px;
+  min-width: 0;
   min-height: 128px;
   border: 1px solid var(--color-border);
   padding: 24px;
   display: grid;
-  grid-template-columns: 16px 80px 336px 96px 80px;
+  grid-template-columns: 32px 80px minmax(0, 1fr) 96px minmax(64px, auto);
+  grid-template-areas: 'remove thumb name quantity price';
   align-items: center;
-  gap: 24px;
+  gap: 16px;
 }
 
 .remove {
-  width: 16px;
-  height: 16px;
+  grid-area: remove;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
   padding: 0;
   border: none;
   background: transparent;
-  color: var(--color-icons);
+  color: var(--color-secondary);
   cursor: pointer;
-  font-size: 16px;
-  line-height: 16px;
+  transition: color var(--transition-duration);
 }
 
-.remove img {
-  display: block;
-  width: 9.33px;
-  height: 9.33px;
-  margin: 0 auto;
+.remove:hover {
+  color: var(--color-primary);
 }
 
 .thumbLink {
+  grid-area: thumb;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -144,7 +143,9 @@
 }
 
 .itemName {
-  max-width: 336px;
+  grid-area: name;
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: var(--color-primary);
   font-size: 14px;
   line-height: 21px;
@@ -152,6 +153,7 @@
 }
 
 .controls {
+  grid-area: quantity;
   width: 96px;
   height: 32px;
   display: grid;
@@ -195,7 +197,7 @@
 }
 
 .itemPrice {
-  min-width: 80px;
+  grid-area: price;
   color: var(--color-primary);
   text-align: right;
   font-size: 22px;
@@ -203,33 +205,9 @@
   font-weight: 800;
 }
 
-@media (max-width: 1200px) {
-  .content {
-    grid-template-columns: minmax(0, 1fr) 368px;
-  }
-
-  .item {
-    width: 100%;
-    grid-template-columns: 16px 80px minmax(0, 1fr) 96px 80px;
-  }
-
-  .itemName {
-    max-width: none;
-  }
-}
-
 @media (max-width: 1024px) {
   .content {
-    grid-template-columns: 1fr;
-  }
-
-  .summary {
-    width: 100%;
-    order: -1;
-  }
-
-  .checkout {
-    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -247,23 +225,25 @@
   }
 
   .item {
-    grid-template-columns: 16px 66px 1fr;
-    gap: 16px;
+    grid-template-columns: 36px 56px minmax(0, 1fr);
+    grid-template-areas:
+      'remove thumb name'
+      'quantity quantity price';
+    gap: 12px;
     padding: 16px;
   }
 
+  .remove {
+    width: 36px;
+    height: 36px;
+  }
+
   .thumbLink {
-    width: 66px;
-    height: 66px;
+    width: 56px;
+    height: 56px;
   }
 
-  .controls {
-    width: 96px;
-    grid-column: 2 / span 2;
-  }
-
-  .itemPrice {
-    grid-column: 3;
-    justify-self: end;
+  .thumb {
+    max-height: 56px;
   }
 }

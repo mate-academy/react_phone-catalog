@@ -7886,7 +7886,10 @@
     ],
     "color": "red",
     "images": [
-      "img/phones/apple-iphone-14-plus/red/00.png"
+      "img/phones/apple-iphone-14-plus/red/00.png",
+      "img/phones/apple-iphone-14-plus/red/front.jpg",
+      "img/phones/apple-iphone-14-plus/red/back-angle.jpg",
+      "img/phones/apple-iphone-14-plus/red/camera.jpg"
     ],
     "description": [
       {

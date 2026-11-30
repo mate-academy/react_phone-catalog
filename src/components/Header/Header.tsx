@@ -2,6 +2,8 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Link, NavLink, useLocation, useSearchParams } from 'react-router-dom';
 import { getProducts } from '../../api/products';
+import { useCart } from '../../contexts/CartContext';
+import { useFavorites } from '../../contexts/FavoritesContext';
 import type { Category } from '../../types/Product';
 import { publicAsset } from '../../publicAsset';
 import styles from './Header.module.scss';
@@ -26,14 +28,68 @@ const getIconLinkClass = (isActive: boolean) => {
     : styles.iconButton;
 };
 
+const HeaderActions = ({ mobile = false }: { mobile?: boolean }) => {
+  const { totalQuantity } = useCart();
+  const { favoritesCount } = useFavorites();
+
+  return (
+    <div
+      className={mobile ? styles.mobileActions : styles.actions}
+      aria-label={mobile ? 'Mobile header actions' : 'Header actions'}
+    >
+      <NavLink
+        to="/favorites"
+        className={({ isActive }) => getIconLinkClass(isActive)}
+        aria-label={`Favourites, ${favoritesCount} items`}
+      >
+        <span className={styles.actionIcon} aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path
+              d="M8 13.2 2.55 8.37C.7 6.65 1 4.25 2.7 2.98
+                 A3.5 3.5 0 0 1 8 4.25a3.5 3.5 0 0 1 5.3-1.27
+                 c1.7 1.27 2 3.67.15 5.39L8 13.2Z"
+              stroke="currentColor"
+              strokeWidth="1.2"
+              strokeLinejoin="round"
+            />
+          </svg>
+          {favoritesCount > 0 && (
+            <span className={styles.iconBadge}>{favoritesCount}</span>
+          )}
+        </span>
+      </NavLink>
+
+      <NavLink
+        to="/cart"
+        className={({ isActive }) => getIconLinkClass(isActive)}
+        aria-label={`Cart, ${totalQuantity} items`}
+      >
+        <span className={styles.actionIcon} aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path
+              d="M3 3h10l1 11H2L3 3Zm2.5 2.5a2.5 2.5 0 0 0 5 0"
+              stroke="currentColor"
+              strokeWidth="1.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+          {totalQuantity > 0 && (
+            <span className={styles.iconBadge}>{totalQuantity}</span>
+          )}
+        </span>
+      </NavLink>
+    </div>
+  );
+};
+
 export const Header: React.FC = () => {
   const location = useLocation();
   const [searchParams, setSearchParams] = useSearchParams();
   const [currentProductCategory, setCurrentProductCategory] =
     useState<Category | null>(null);
-  const [searchValue, setSearchValue] = useState(
-    searchParams.get('query') || '',
-  );
+  const query = searchParams.get('query') || '';
+  const [searchValue, setSearchValue] = useState(query);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const isBottomTabRoute =
     location.pathname === '/favorites' ||
@@ -49,8 +105,8 @@ export const Header: React.FC = () => {
   );
 
   useEffect(() => {
-    setSearchValue(searchParams.get('query') || '');
-  }, [searchParams, location.pathname]);
+    setSearchValue(query);
+  }, [query, location.pathname]);
 
   useEffect(() => {
     setIsMenuOpen(false);
@@ -87,13 +143,14 @@ export const Header: React.FC = () => {
   }, [isMenuOpen]);
 
   useEffect(() => {
-    if (!isCatalogRoute) {
+    const trimmed = searchValue.trim();
+
+    if (!isCatalogRoute || trimmed === query) {
       return undefined;
     }
 
     const timeoutId = window.setTimeout(() => {
       const next = new URLSearchParams(searchParams);
-      const trimmed = searchValue.trim();
 
       if (trimmed) {
         next.set('query', trimmed);
@@ -103,13 +160,11 @@ export const Header: React.FC = () => {
 
       next.delete('page');
 
-      if (next.toString() !== searchParams.toString()) {
-        setSearchParams(next, { replace: true });
-      }
+      setSearchParams(next, { replace: true });
     }, 400);
 
     return () => window.clearTimeout(timeoutId);
-  }, [isCatalogRoute, searchParams, searchValue, setSearchParams]);
+  }, [isCatalogRoute, query, searchParams, searchValue, setSearchParams]);
 
   useEffect(() => {
     if (!location.pathname.startsWith('/product/')) {
@@ -241,35 +296,7 @@ export const Header: React.FC = () => {
         </NavLink>
       </nav>
 
-      <div className={styles.mobileActions} aria-label="Mobile header actions">
-        <NavLink
-          to="/favorites"
-          className={({ isActive }) => getIconLinkClass(isActive)}
-          aria-label="Favourites"
-        >
-          <span className={styles.mobileActionIcon} aria-hidden="true">
-            <img
-              className={styles.mobileActionPng}
-              src={publicAsset('img/icons/heart.png')}
-              alt=""
-            />
-          </span>
-        </NavLink>
-
-        <NavLink
-          to="/cart"
-          className={({ isActive }) => getIconLinkClass(isActive)}
-          aria-label="Cart"
-        >
-          <span className={styles.mobileActionIcon} aria-hidden="true">
-            <img
-              className={styles.mobileActionPng}
-              src={publicAsset('img/icons/cart.png')}
-              alt=""
-            />
-          </span>
-        </NavLink>
-      </div>
+      <HeaderActions mobile />
     </div>
   ) : null;
 
@@ -350,35 +377,7 @@ export const Header: React.FC = () => {
             </label>
           )}
 
-          <div className={styles.actions} aria-label="Header actions">
-            <NavLink
-              to="/favorites"
-              className={({ isActive }) => getIconLinkClass(isActive)}
-              aria-label="Favourites"
-            >
-              <span className={styles.mobileActionIcon} aria-hidden="true">
-                <img
-                  className={styles.mobileActionPng}
-                  src={publicAsset('img/icons/heart.png')}
-                  alt=""
-                />
-              </span>
-            </NavLink>
-
-            <NavLink
-              to="/cart"
-              className={({ isActive }) => getIconLinkClass(isActive)}
-              aria-label="Cart"
-            >
-              <span className={styles.mobileActionIcon} aria-hidden="true">
-                <img
-                  className={styles.mobileActionPng}
-                  src={publicAsset('img/icons/cart.png')}
-                  alt=""
-                />
-              </span>
-            </NavLink>
-          </div>
+          <HeaderActions />
         </div>
       </header>
 

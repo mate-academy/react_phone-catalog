@@ -149,11 +149,20 @@ export const CartPage: React.FC = () => {
                   onClick={() => removeFromCart(row.itemId)}
                   aria-label="Remove item"
                 >
-                  <img
-                    src={publicAsset('img/сlose.png')}
-                    alt=""
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
                     aria-hidden="true"
-                  />
+                  >
+                    <path
+                      d="m5 5 10 10M15 5 5 15"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.75"
+                      strokeLinecap="round"
+                    />
+                  </svg>
                 </button>
 
                 <Link
@@ -227,7 +236,8 @@ export const CartPage: React.FC = () => {
             <div>
               <div className={styles.totalPrice}>${totalPrice}</div>
               <div className={styles.totalQty}>
-                Total for {totalQuantity} items
+                Total for {totalQuantity}{' '}
+                {totalQuantity === 1 ? 'item' : 'items'}
               </div>
             </div>
 
