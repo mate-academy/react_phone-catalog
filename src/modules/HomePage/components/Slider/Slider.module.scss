@@ -200,6 +200,12 @@
       }
     }
 
+    &_image_container {
+      @include on-tablet {
+        display: block;
+      }
+    }
+
     &_image {
       height: 185px;
       position: absolute;
@@ -361,12 +367,11 @@
 
     &_image_container {
       display: flex;
-      min-width: 0;
-
       padding-left: 40px;
       padding-right: 60px;
 
       @include on-tablet {
+        display: block;
         padding-left: 0;
         padding-right: 25px;
         padding-top: 25px;
@@ -591,9 +596,9 @@
       display: flex;
       padding: 5px 80px 25px 50px;
 
-      width: 250px;
-
       @include on-tablet {
+        display: inline-block;
+        
         padding: 10px 60px 7px 0;
       }
 
