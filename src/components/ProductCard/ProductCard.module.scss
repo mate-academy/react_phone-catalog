@@ -1,4 +1,5 @@
 .card {
+  min-width: 0;
   border: 1px solid var(--color-border);
   padding: 32px;
   background: var(--color-white);
@@ -14,7 +15,8 @@
 }
 
 .imageLink {
-  width: 208px;
+  width: 100%;
+  max-width: 208px;
   height: 196px;
   display: flex;
   align-items: center;
@@ -28,7 +30,7 @@
 }
 
 .image {
-  width: 208px;
+  width: 100%;
   max-width: 208px;
   height: 196px;
   object-fit: contain;
@@ -118,13 +120,13 @@
 .actions {
   margin-top: auto;
   display: grid;
-  grid-template-columns: 160px 40px;
+  grid-template-columns: minmax(0, 1fr) 40px;
   gap: 8px;
   justify-content: space-between;
 }
 
 .add {
-  width: 160px;
+  width: 100%;
   height: 40px;
   border: none;
   background: var(--color-primary);
@@ -189,19 +191,17 @@
 
 @media (max-width: 639px) {
   .card {
-    width: 287px;
     min-height: 440px;
-    padding: 32px;
+    padding: 24px;
   }
 
   .imageLink {
-    width: 148px;
+    max-width: 148px;
     height: 129px;
     margin: 0 auto 16px;
   }
 
   .image {
-    width: 148px;
     max-width: 148px;
     height: 129px;
   }
@@ -215,12 +215,7 @@
   }
 
   .actions {
-    grid-template-columns: 106px 34px;
-    gap: 8px;
-  }
-
-  .add {
-    width: 106px;
+    grid-template-columns: minmax(0, 1fr) 34px;
   }
 
   .fav {

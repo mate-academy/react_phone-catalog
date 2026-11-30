@@ -65,6 +65,7 @@
 }
 
 .breadcrumbsCurrent {
+  max-width: 100%;
   color: #b4bdc3;
   font-weight: 600;
   overflow: hidden;
@@ -84,13 +85,16 @@
 .top {
   display: flex;
   align-items: flex-start;
-  gap: 64px;
+  gap: clamp(24px, 5vw, 64px);
   margin-bottom: 80px;
 }
 
 .gallery {
+  min-width: 0;
+  max-width: 560px;
+  flex: 1;
   display: grid;
-  grid-template-columns: 80px 464px;
+  grid-template-columns: 80px minmax(0, 464px);
   gap: 16px;
 }
 
@@ -127,17 +131,15 @@
 }
 
 .imageWrap {
-  width: 464px;
-  height: 464px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding: 0;
+  width: 100%;
+  max-width: 464px;
+  aspect-ratio: 1 / 1;
 }
 
 .image {
-  width: 464px;
-  height: 464px;
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
   object-position: top;
 }
@@ -296,13 +298,13 @@
 
 .ctaRow {
   display: grid;
-  grid-template-columns: 263px 48px;
+  grid-template-columns: minmax(0, 1fr) 48px;
   gap: 8px;
   margin-bottom: 8px;
 }
 
 .addBtn {
-  width: 263px;
+  width: 100%;
   height: 48px;
   border: none;
   background: var(--color-primary);
@@ -373,7 +375,7 @@
   display: grid;
   gap: 6px;
   padding-top: 0;
-  width: 320px;
+  width: 100%;
   min-height: 84px;
   align-content: start;
 }
@@ -402,7 +404,7 @@
 
 .content {
   display: grid;
-  grid-template-columns: 560px 512px;
+  grid-template-columns: minmax(0, 560px) minmax(0, 512px);
   gap: 32px;
   margin-bottom: 80px;
 }
@@ -483,14 +485,6 @@
   min-width: 0;
 }
 
-.about {
-  width: 560px;
-}
-
-.tech {
-  width: 512px;
-}
-
 .aboutContent {
   border-top: 1px solid var(--color-border);
   padding-top: 24px;
@@ -554,7 +548,9 @@
   }
 
   .gallery {
-    grid-template-columns: 1fr;
+    width: 100%;
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .thumbs {
@@ -569,15 +565,7 @@
   }
 
   .imageWrap {
-    width: 100%;
-    height: auto;
-    min-height: 320px;
-  }
-
-  .image {
-    width: 100%;
-    max-width: 464px;
-    height: auto;
+    justify-self: center;
   }
 
   .content {
@@ -594,6 +582,7 @@
 @media (max-width: 480px) {
   .title {
     font-size: 22px;
+    line-height: 31px;
   }
 
   .suggestedTitle {

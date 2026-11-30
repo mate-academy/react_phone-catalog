@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ErrorState } from '../ErrorState';
 import { ProductsList } from '../ProductsList';
 import type { Product } from '../../types/Product';
@@ -14,8 +14,6 @@ type Props = {
   compactImages?: boolean;
 };
 
-const PRODUCTS_PER_VIEW = 4;
-
 export const ProductsSlider: React.FC<Props> = ({
   title,
   products,
@@ -25,18 +23,52 @@ export const ProductsSlider: React.FC<Props> = ({
   skeletonCount = 4,
   compactImages = false,
 }) => {
-  const [startIndex, setStartIndex] = useState(0);
+  const viewportRef = useRef<HTMLDivElement>(null);
+  const [canGoBack, setCanGoBack] = useState(false);
+  const [canGoForward, setCanGoForward] = useState(false);
 
-  const maxIndex = Math.max(0, products.length - PRODUCTS_PER_VIEW);
+  const updateControls = useCallback(() => {
+    const viewport = viewportRef.current;
 
-  const visibleProducts = useMemo(
-    () => products.slice(startIndex, startIndex + PRODUCTS_PER_VIEW),
-    [products, startIndex],
-  );
+    if (!viewport) {
+      return;
+    }
 
-  const goPrev = () => setStartIndex(current => Math.max(0, current - 1));
-  const goNext = () =>
-    setStartIndex(current => Math.min(maxIndex, current + 1));
+    const { scrollLeft, clientWidth, scrollWidth } = viewport;
+
+    setCanGoBack(scrollLeft > 1);
+    setCanGoForward(scrollLeft + clientWidth < scrollWidth - 1);
+  }, []);
+
+  useEffect(() => {
+    const viewport = viewportRef.current;
+
+    if (!viewport) {
+      return undefined;
+    }
+
+    const observer = new ResizeObserver(updateControls);
+
+    observer.observe(viewport);
+    updateControls();
+
+    return () => observer.disconnect();
+  }, [hasError, isLoading, products.length, updateControls]);
+
+  const scrollByCard = (direction: -1 | 1) => {
+    const viewport = viewportRef.current;
+    const cards = viewport?.firstElementChild?.children;
+
+    if (!viewport || !cards || cards.length < 2) {
+      return;
+    }
+
+    const cardStep =
+      cards[1].getBoundingClientRect().left -
+      cards[0].getBoundingClientRect().left;
+
+    viewport.scrollBy({ left: direction * cardStep, behavior: 'smooth' });
+  };
 
   return (
     <section className={styles.section}>
@@ -48,21 +80,25 @@ export const ProductsSlider: React.FC<Props> = ({
             type="button"
             className={`${styles.sliderBtn} ${styles.sliderBtnPrev}`}
             aria-label="Previous"
-            disabled={startIndex === 0}
-            onClick={goPrev}
+            disabled={!canGoBack}
+            onClick={() => scrollByCard(-1)}
           />
 
           <button
             type="button"
             className={styles.sliderBtn}
             aria-label="Next"
-            disabled={startIndex >= maxIndex}
-            onClick={goNext}
+            disabled={!canGoForward}
+            onClick={() => scrollByCard(1)}
           />
         </div>
       </div>
 
-      <div className={styles.content}>
+      <div
+        ref={viewportRef}
+        className={styles.content}
+        onScroll={updateControls}
+      >
         {isLoading && (
           <div className={styles.skeletonGrid}>
             {Array.from({ length: skeletonCount }).map((_, i) => (
@@ -83,7 +119,7 @@ export const ProductsSlider: React.FC<Props> = ({
 
         {!isLoading && !hasError && (
           <ProductsList
-            products={visibleProducts}
+            products={products}
             className={styles.sliderList}
             compactImages={compactImages}
           />

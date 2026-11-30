@@ -4,16 +4,14 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 32px 1fr 32px;
+  grid-template-columns: 32px minmax(0, 1fr) 32px;
   gap: 16px;
   align-items: stretch;
   height: 400px;
 }
 
 .arrow {
-  width: 32px;
-  min-width: 32px;
-  height: 400px;
+  width: 100%;
   border: 1px solid var(--color-border);
   background: var(--color-white);
   display: flex;
@@ -39,16 +37,16 @@
 }
 
 .slide {
-  height: 400px;
+  position: relative;
   border-radius: 0;
   overflow: hidden;
   background: #000;
 }
 
 .slide picture {
+  position: absolute;
+  inset: 0;
   display: block;
-  width: 100%;
-  height: 100%;
 }
 
 .slideImage {
@@ -87,14 +85,6 @@
 }
 
 @media (max-width: 1024px) {
-  .arrow {
-    height: 360px;
-  }
-
-  .slide {
-    height: 360px;
-  }
-
   .grid {
     height: 360px;
   }
@@ -102,12 +92,8 @@
 
 @media (max-width: 768px) {
   .grid {
-    grid-template-columns: 24px 1fr 24px;
+    grid-template-columns: 24px minmax(0, 1fr) 24px;
     gap: 8px;
-    height: 320px;
-  }
-
-  .slide {
     height: 320px;
   }
 }
@@ -119,7 +105,7 @@
   }
 
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
     height: auto;
   }
@@ -129,8 +115,6 @@
   }
 
   .slide {
-    width: 100%;
-    height: auto;
     aspect-ratio: 1 / 1;
   }
 
