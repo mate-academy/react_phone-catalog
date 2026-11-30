@@ -1,0 +1,173 @@
+.section {
+  margin-bottom: 80px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-grid-gap);
+}
+
+.sliderBtn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sliderBtn:hover {
+  background: var(--color-surface-hover);
+}
+
+.sliderBtn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.sliderBtn:disabled:hover {
+  background: var(--color-white);
+}
+
+.sliderBtn::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  transform: rotate(-45deg);
+}
+
+.sliderBtnPrev::before {
+  transform: rotate(135deg);
+}
+
+.content {
+  min-height: 506px;
+}
+
+.sliderList {
+  width: 100%;
+}
+
+.skeletonGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-grid-gap);
+}
+
+.skeletonCard {
+  border: 1px solid var(--color-border);
+  padding: 32px;
+  background: var(--color-white);
+  min-height: 506px;
+  display: flex;
+  flex-direction: column;
+}
+
+.skeletonImage {
+  width: 208px;
+  height: 196px;
+  margin: 0 auto 8px;
+  background: #f5f5f5;
+  border: 1px dashed #ccc;
+}
+
+.skeletonTitle {
+  min-height: 42px;
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.skeletonPrice {
+  font-size: 22px;
+  line-height: 31px;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.skeletonButton {
+  margin-top: auto;
+  width: 160px;
+  height: 40px;
+  border: none;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .skeletonGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .skeletonGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .skeletonGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .section {
+    width: 440px;
+    margin-bottom: 0;
+  }
+
+  .top {
+    align-items: flex-start;
+    width: 288px;
+  }
+
+  .title {
+    max-width: 136px;
+    font-size: 22px;
+    line-height: 31px;
+    letter-spacing: 0;
+  }
+
+  .content {
+    width: 440px;
+    min-height: 440px;
+    overflow: hidden;
+  }
+
+  .sliderList {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 212px;
+    grid-template-columns: none;
+    gap: 16px;
+    width: max-content;
+  }
+}

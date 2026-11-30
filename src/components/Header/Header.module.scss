@@ -1,0 +1,551 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  height: var(--header-height);
+}
+
+.headerInner {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 0 24px;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  height: var(--header-height);
+  width: 128px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.logoMark {
+  position: relative;
+  display: block;
+  width: 128px;
+  height: 64px;
+  overflow: hidden;
+}
+
+.logoImg {
+  position: absolute;
+  inset: 0;
+  width: 128px;
+  height: 64px;
+  display: block;
+  object-fit: cover;
+  object-position: left top;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  height: var(--header-height);
+  width: 425px;
+  gap: 64px;
+  margin-left: 24px;
+  flex-shrink: 0;
+}
+
+.search {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.menuToggle {
+  display: none;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: none;
+  border-left: 1px solid var(--color-border);
+  background: var(--color-white);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.menuIcon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  display: block;
+}
+
+.burgerIcon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.burgerIcon span {
+  display: block;
+  width: 16px;
+  height: 1px;
+  border-radius: 999px;
+  background: var(--color-primary);
+}
+
+.closeIcon {
+  width: 16px;
+  height: 16px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeIcon span {
+  position: absolute;
+  width: 14px;
+  height: 1px;
+  border-radius: 999px;
+  background: var(--color-primary);
+}
+
+.closeIcon span:first-child {
+  transform: rotate(45deg);
+}
+
+.closeIcon span:last-child {
+  transform: rotate(-45deg);
+}
+
+.mobileHeartIcon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  position: relative;
+  transform: rotate(-45deg);
+  border: 1.5px solid var(--color-primary);
+  border-top-color: transparent;
+  border-right-color: transparent;
+  border-radius: 3px 0 0 3px;
+  box-sizing: border-box;
+}
+
+.mobileHeartIcon::before,
+.mobileHeartIcon::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--color-primary);
+  border-radius: 50%;
+  box-sizing: border-box;
+  background: var(--color-white);
+}
+
+.mobileHeartIcon::before {
+  top: -5px;
+  left: -1px;
+}
+
+.mobileHeartIcon::after {
+  top: -1px;
+  left: 3px;
+}
+
+.mobileCartIcon {
+  width: 16px;
+  height: 16px;
+  position: relative;
+  display: inline-block;
+}
+
+.mobileCartHandle {
+  position: absolute;
+  top: 1px;
+  left: 5px;
+  width: 6px;
+  height: 3px;
+  border: 1.5px solid var(--color-primary);
+  border-bottom: none;
+  border-radius: 3px 3px 0 0;
+  box-sizing: border-box;
+}
+
+.mobileCartBody {
+  position: absolute;
+  left: 3px;
+  top: 4px;
+  width: 10px;
+  height: 8px;
+  border: 1.5px solid var(--color-primary);
+  border-radius: 2px;
+  box-sizing: border-box;
+}
+
+.mobileActionIcon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.mobileActionPng {
+  width: 65px;
+  height: 64px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  width: 220px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  color: var(--color-primary);
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.searchInput::placeholder {
+  color: var(--color-secondary);
+}
+
+.searchInput:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.navLink {
+  position: relative;
+  height: var(--header-height);
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  transition: color 0.2s;
+}
+
+.navLink:hover {
+  color: var(--color-primary);
+}
+
+.navLinkActive {
+  color: var(--color-primary);
+}
+
+.navLinkActive::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--color-primary);
+}
+
+.actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  height: var(--header-height);
+  flex-shrink: 0;
+}
+
+.iconButton {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+  border-left: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  transition: background 0.2s;
+  overflow: hidden;
+}
+
+.iconButton:last-child {
+  border-right: 1px solid var(--color-border);
+}
+
+.iconButton:hover {
+  background: var(--color-surface-hover);
+}
+
+.iconButtonActive {
+  background: var(--color-surface-hover);
+}
+
+.iconButtonActive::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--color-primary);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.iconPng {
+  width: 65px;
+  height: 64px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.iconBadge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border-radius: 50px;
+  background: #eb5757;
+  color: var(--color-white);
+  border: 1px solid var(--color-white);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobileMenu {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    width: auto;
+    gap: var(--space-nav-gap-md);
+  }
+
+  .headerInner {
+    gap: 12px;
+  }
+
+  .searchInput {
+    width: 180px;
+  }
+}
+
+@media (max-width: 639px) {
+  .header {
+    height: 48px;
+  }
+
+  .headerInner {
+    display: grid;
+    grid-template-columns: 1fr 48px;
+    align-items: center;
+    height: 48px;
+    min-height: 48px;
+    padding: 0 0 0 16px;
+    gap: 16px;
+  }
+
+  .logo {
+    width: 96px;
+    height: 48px;
+    margin-left: 0;
+  }
+
+  .logoMark {
+    width: 96px;
+    height: 48px;
+  }
+
+  .logoImg {
+    width: 108px;
+    height: 54px;
+    inset: auto;
+    max-width: none;
+    object-fit: initial;
+    object-position: initial;
+  }
+
+  .nav,
+  .search,
+  .actions {
+    display: none;
+  }
+
+  .menuToggle {
+    display: inline-flex;
+    width: 48px;
+    min-width: 48px;
+    height: 48px;
+    place-self: stretch end;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .mobileMenu {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: var(--color-white);
+    display: grid;
+    grid-template-rows: 48px 1fr 64px;
+    width: 100vw;
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .mobileMenu::after {
+    content: '';
+    position: absolute;
+    inset: calc(100% - 64px) 0 0;
+    background: var(--color-white);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .mobileMenuOpen {
+    opacity: 1;
+  }
+
+  .mobileMenuHeader {
+    display: grid;
+    grid-template-columns: 1fr 48px;
+    align-items: center;
+    height: 48px;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-white);
+  }
+
+  .mobileMenuLogo {
+    display: inline-flex;
+    align-items: center;
+    height: 48px;
+    width: 96px;
+    margin-left: 16px;
+    overflow: hidden;
+  }
+
+  .mobileMenuLogoMark {
+    position: relative;
+    display: block;
+    width: 96px;
+    height: 48px;
+    overflow: hidden;
+  }
+
+  .mobileMenuLogoImg {
+    position: absolute;
+    width: 108px;
+    height: 54px;
+    top: -3px;
+    left: -6px;
+    max-width: none;
+    object-fit: initial;
+    object-position: initial;
+  }
+
+  .mobileMenuClose {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: none;
+    border-left: 1px solid var(--color-border);
+    background: var(--color-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .mobileNav {
+    grid-row: 2;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 288px;
+    place-self: start center;
+    margin-top: 24px;
+    min-height: 156px;
+    gap: 16px;
+  }
+
+  .mobileNav .navLinkActive {
+    color: var(--color-primary);
+  }
+
+  .mobileNav .navLink {
+    height: auto;
+    padding: 8px 0;
+    line-height: 11px;
+  }
+
+  .mobileNav .navLinkActive::after {
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+
+  .mobileActions {
+    grid-row: 3;
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 64px;
+    min-height: 64px;
+    border-top: 1px solid var(--color-border);
+    align-self: end;
+    background: var(--color-white);
+  }
+
+  .mobileActions .iconButton {
+    width: 100%;
+    height: 64px;
+    border-left: none;
+    border-bottom: none;
+    border-top: none;
+    justify-content: center;
+  }
+
+  .mobileActions .iconButtonActive::after {
+    height: 2px;
+  }
+
+  .mobileActions .iconBadge {
+    display: none;
+  }
+
+  .mobileActions .iconButton:first-child {
+    border-right: 1px solid var(--color-border);
+  }
+
+  .mobileActions .iconButton:last-child {
+    border-right: none;
+  }
+}
