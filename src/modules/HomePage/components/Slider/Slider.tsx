@@ -1,11 +1,14 @@
 import styles from './Slider.module.scss';
-import { useCallback, useEffect, useState } from 'react';
+// import { useCallback, useEffect, useState } from 'react';
+
+import { useCallback, useState } from 'react';
+
 import classNames from 'classnames';
 import { Link } from 'react-router-dom';
 import { slides } from './slides';
 
 export const Slider = () => {
-  const [currentSlide, setCurrentSlide] = useState(0);
+  const [currentSlide, setCurrentSlide] = useState(1);
 
   const slide = slides[currentSlide];
 
@@ -29,13 +32,13 @@ export const Slider = () => {
     });
   };
 
-  useEffect(() => {
-    const intervalId = setInterval(() => {
-      nextSlide();
-    }, 5000);
+  // useEffect(() => {
+  //   const intervalId = setInterval(() => {
+  //     nextSlide();
+  //   }, 5000);
 
-    return () => clearInterval(intervalId);
-  }, [currentSlide, nextSlide]);
+  //   return () => clearInterval(intervalId);
+  // }, [currentSlide, nextSlide]);
 
   const scrollToCategories = () => {
     document.getElementById('categories')?.scrollIntoView({
