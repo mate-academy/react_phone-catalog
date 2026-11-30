@@ -205,13 +205,13 @@
   font-weight: 800;
 }
 
-@media (max-width: 1024px) {
+@media not all and (min-width: 1200px) {
   .content {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
-@media (max-width: 768px) {
+@media not all and (min-width: 640px) {
   .back {
     margin-top: 16px;
   }

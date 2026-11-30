@@ -188,8 +188,8 @@
 
 .iconButton {
   position: relative;
-  width: 64px;
-  height: 64px;
+  width: var(--header-height);
+  height: var(--header-height);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -251,42 +251,17 @@
   display: none;
 }
 
-@media (max-width: 1024px) {
-  .nav {
-    width: auto;
-    gap: var(--space-nav-gap-md);
+@media not all and (min-width: 1200px) {
+  .header {
+    --header-height: 48px;
   }
 
   .headerInner {
+    padding-left: 16px;
     gap: 12px;
   }
 
-  .searchInput {
-    width: 180px;
-  }
-}
-
-@media (max-width: 639px) {
-  .header {
-    height: 48px;
-  }
-
-  .headerInner {
-    display: grid;
-    grid-template-columns: 1fr 48px;
-    align-items: center;
-    height: 48px;
-    min-height: 48px;
-    padding: 0 0 0 16px;
-    gap: 16px;
-  }
-
-  .logo {
-    width: 96px;
-    height: 48px;
-    margin-left: 0;
-  }
-
+  .logo,
   .logoMark {
     width: 96px;
     height: 48px;
@@ -299,6 +274,23 @@
     max-width: none;
     object-fit: initial;
     object-position: initial;
+  }
+
+  .nav {
+    width: auto;
+    gap: var(--space-nav-gap-md);
+  }
+
+  .searchInput {
+    width: 180px;
+  }
+}
+
+@media not all and (min-width: 640px) {
+  .headerInner {
+    display: grid;
+    grid-template-columns: 1fr 48px;
+    gap: 16px;
   }
 
   .nav,
