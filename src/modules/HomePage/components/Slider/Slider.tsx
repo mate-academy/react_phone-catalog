@@ -8,7 +8,7 @@ import { Link } from 'react-router-dom';
 import { slides } from './slides';
 
 export const Slider = () => {
-  const [currentSlide, setCurrentSlide] = useState(1);
+  const [currentSlide, setCurrentSlide] = useState(2);
 
   const slide = slides[currentSlide];
 

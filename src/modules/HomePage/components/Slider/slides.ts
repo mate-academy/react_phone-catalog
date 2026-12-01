@@ -15,7 +15,7 @@ type Slide = {
     text: string;
     classKey: string;
   };
-  imageContainerClassKey?: string;
+  imageContainerClassKey: string;
   image: {
     classKey: string;
     alt: string;
@@ -40,6 +40,7 @@ export const slides: Slide[] = [
       text: 'Explore',
       classKey: 'devices_button',
     },
+    imageContainerClassKey: 'devices_image_container',
     image: {
       pathDesktop: './img/slider/desktop/products.png',
       classKey: 'devices_image',

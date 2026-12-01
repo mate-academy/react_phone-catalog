@@ -200,6 +200,16 @@
       }
     }
 
+    &_image_container {
+      display: none;
+
+      @include on-tablet {
+        display: flex;
+        height: 105%;
+      }
+
+    }
+
     &_image {
       height: 185px;
       position: absolute;
@@ -361,14 +371,13 @@
 
     &_image_container {
       display: flex;
-
       width: 100%;
-      height: 100%;
-
       padding-left: 40px;
       padding-right: 60px;
 
       @include on-tablet {
+        width: auto;
+        height: 100%;
         padding-left: 0;
         padding-right: 25px;
         padding-top: 25px;
@@ -390,7 +399,11 @@
 
     &_image {
       width: 100%;
-      height: 100%;
+
+      @include on-tablet {
+        width: auto;
+        height: 100%;
+      }
     }
   }
 
@@ -590,10 +603,13 @@
 
     &_image_container {
       display: flex;
+      width: 100%;
       padding: 5px 80px 25px 50px;
 
       @include on-tablet {
         padding: 10px 60px 7px 0;
+        width: auto;
+        height: 100%;
       }
 
       @media (min-width: 768px) {
@@ -610,7 +626,12 @@
     }
 
     &_image {
-      height: 100%;
+      width: 100%;
+
+      @include on-tablet {
+        width: auto;
+        height: 100%;
+      }
     }
   }
 }
