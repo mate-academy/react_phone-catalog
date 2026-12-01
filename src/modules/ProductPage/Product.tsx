@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import classNames from 'classnames';
 import { Breadcrumbs } from '../shared/Breadcrumbs';
 import { Icon } from '../shared/Icon';
+import { ErrorMessage } from '../shared/ErrorMessage';
 import { NotFoundState } from '../shared/NotFoundState';
 import { ProductSlider } from '../shared/ProductSlider';
 import { ProductDetails } from '../../types/ProductDetails';
@@ -15,6 +16,7 @@ import {
 import { Details, VariantChanges } from './components/Details';
 import { Gallery } from './components/Gallery';
 import { ProductInfo } from './components/ProductInfo';
+import { ProductPageSkeleton } from './components/ProductPageSkeleton';
 import styles from './Product.module.scss';
 
 const CATEGORY_LABELS: Record<string, string> = {
@@ -53,21 +55,13 @@ export const Product = () => {
   );
 
   if (isLoading) {
-    return (
-      <div className={styles.product}>
-        <p className="text-body" aria-busy="true">
-          Loading...
-        </p>
-      </div>
-    );
+    return <ProductPageSkeleton />;
   }
 
   if (hasError) {
     return (
       <div className={styles.product}>
-        <p className="text-body">
-          Something went wrong. Please try again later.
-        </p>
+        <ErrorMessage />
       </div>
     );
   }

@@ -3,6 +3,7 @@ import styles from './Home.module.scss';
 import { HeroBanner } from './components/HeroBanner';
 import { BannerItem } from '../../types/mainBanner';
 import { ProductSlider } from '../shared/ProductSlider';
+import { Skeleton } from '../shared/Skeleton';
 import { Product } from '../../types/Product';
 import {
   getBrandNewProducts,
@@ -79,11 +80,23 @@ export const Home = () => {
         />
       </div>
 
-      <div className={styles['home-page-categories']}>
-        {categories.map(cat => (
-          <Category key={cat.name} category={cat} />
-        ))}
-      </div>
+      <section className={styles['home-page-categories-section']}>
+        <h2 className="text-h2">Shop by category</h2>
+
+        <div className={styles['home-page-categories']} aria-busy={isLoading}>
+          {isLoading &&
+            Array.from({ length: 3 }, (_, i) => (
+              <div key={i} className={styles['category-skeleton']}>
+                <Skeleton className={styles['category-skeleton__img']} />
+                <Skeleton className={styles['category-skeleton__title']} />
+                <Skeleton className={styles['category-skeleton__text']} />
+              </div>
+            ))}
+
+          {!isLoading &&
+            categories.map(cat => <Category key={cat.name} category={cat} />)}
+        </div>
+      </section>
 
       <div className={styles['home-page-slider']}>
         <ProductSlider

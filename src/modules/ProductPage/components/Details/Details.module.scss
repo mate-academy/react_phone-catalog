@@ -45,15 +45,35 @@
   list-style: none;
 }
 
+.option-item {
+  position: relative;
+  display: flex;
+}
+
+// A real radio input stretched over its label: invisible, but clickable,
+// focusable and reachable with the arrow keys
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+
+  &:focus-visible + * {
+    outline: 2px solid var(--color-p-accent);
+    outline-offset: 2px;
+  }
+}
+
 .color {
   display: flex;
   width: 32px;
   height: 32px;
   padding: 2px;
-  background: transparent;
   border: 1px solid var(--option-border-color, var(--color-p-elements));
   border-radius: 50%;
-  cursor: pointer;
   transition: border-color 0.2s;
 
   span {
@@ -62,32 +82,35 @@
     border-radius: 50%;
   }
 
-  &:not(&--active):hover {
-    --option-border-color: var(--color-p-secondary)
+  .input:checked + & {
+    --option-border-color: var(--color-p-white);
   }
 
-  &--active {
-    --option-border-color: var(--color-p-white);
+  .input:not(:checked):hover + & {
+    --option-border-color: var(--color-p-secondary);
   }
 }
 
 .capacity {
+  display: flex;
+  align-items: center;
   height: 32px;
   padding-inline: 12px;
   background: var(--option-capacity-bg, transparent);
   border: 1px solid var(--option-capacity-border-color, var(--color-p-elements));
-  font-family: inherit;
   color: var(--option-capacity-text-color, var(--color-p-white));
-  cursor: pointer;
-  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    color 0.2s;
 
-  &--active {
+  .input:checked + & {
     --option-capacity-bg: var(--color-p-white);
     --option-capacity-border-color: var(--color-p-white);
     --option-capacity-text-color: var(--color-p-black);
   }
 
-  &:hover:not(&--active) {
+  .input:not(:checked):hover + & {
     --option-capacity-border-color: var(--color-p-white);
   }
 }

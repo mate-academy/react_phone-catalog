@@ -1,5 +1,5 @@
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Pagination, A11y } from 'swiper/modules';
+import { Autoplay, Navigation, Pagination, A11y } from 'swiper/modules';
 import { BannerItem } from '../../../../types/mainBanner';
 import styles from './HeroBanner.module.scss';
 
@@ -26,9 +26,10 @@ export const HeroBanner = ({ items }: Props) => {
 
       <Swiper
         className={styles.banner}
-        modules={[Navigation, Pagination, A11y]}
+        modules={[Autoplay, Navigation, Pagination, A11y]}
         slidesPerView={1}
         loop
+        autoplay={{ delay: 5000, disableOnInteraction: false }}
         navigation={{
           prevEl: `.${styles.prev}`,
           nextEl: `.${styles.next}`,

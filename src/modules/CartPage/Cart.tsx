@@ -1,7 +1,9 @@
+import { useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import classNames from 'classnames';
 import { useStore } from '../../store/Store';
 import { Icon } from '../shared/Icon';
+import { CheckoutDialog } from './components/CheckoutDialog';
 import { ProductCheckout } from './components/ProductCheckout';
 import { ProductItem } from './components/ProductItem';
 import styles from './Cart.module.scss';
@@ -9,7 +11,8 @@ import styles from './Cart.module.scss';
 export const Cart = () => {
   const navigate = useNavigate();
   const { key } = useLocation();
-  const { cart } = useStore();
+  const { cart, clearCart } = useStore();
+  const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
 
   // 'default' is the key of the first history entry: the user landed here
   // directly (e.g. from another site), so there is no in-app page to go back to
@@ -26,6 +29,11 @@ export const Cart = () => {
     (sum, { price, quantity }) => sum + price * quantity,
     0,
   );
+
+  const handleConfirm = () => {
+    clearCart();
+    setIsCheckoutOpen(false);
+  };
 
   return (
     <div className={styles.cart}>
@@ -54,9 +62,16 @@ export const Cart = () => {
             className={styles.checkout}
             totalPrice={totalPrice}
             totalCount={totalCount}
+            onCheckout={() => setIsCheckoutOpen(true)}
           />
         </div>
       )}
+
+      <CheckoutDialog
+        isOpen={isCheckoutOpen}
+        onConfirm={handleConfirm}
+        onCancel={() => setIsCheckoutOpen(false)}
+      />
     </div>
   );
 };

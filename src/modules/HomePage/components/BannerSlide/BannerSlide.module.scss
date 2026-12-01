@@ -65,7 +65,13 @@
   @include up('sm') {
     pointer-events: all;
     color: transparent;
-    background: linear-gradient(90deg,rgb(118, 67, 228) 0%, rgba(87, 150, 199) 45%, rgba(87, 150, 199) 55%, rgb(255, 51, 184) 100%);
+    background: linear-gradient(
+      90deg,
+      rgb(118, 67, 228) 0%,
+      rgba(87, 150, 199) 45%,
+      rgba(87, 150, 199) 55%,
+      rgb(255, 51, 184) 100%
+    );
     background-clip: text;
   }
 }
@@ -80,10 +86,9 @@
   }
 }
 
-
 .link {
-  display: none;  
-  
+  display: none;
+
   @include up('sm') {
     display: flex;
     place-items: center;

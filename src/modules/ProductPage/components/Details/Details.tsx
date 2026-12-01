@@ -63,17 +63,21 @@ export const Details = ({ details, onVariantChange, className }: Props) => {
           <ul className={styles.list}>
             {colorsAvailable.map(item => (
               <li key={item}>
-                <button
-                  type="button"
-                  aria-label={item}
-                  aria-pressed={item === color}
-                  className={classNames(styles.color, {
-                    [styles['color--active']]: item === color,
-                  })}
-                  onClick={() => onVariantChange({ color: item })}
-                >
-                  <span className={getColorClass(item)} />
-                </button>
+                <label className={styles['option-item']}>
+                  <input
+                    type="radio"
+                    name="color"
+                    value={item}
+                    aria-label={item}
+                    checked={item === color}
+                    className={styles.input}
+                    onChange={() => onVariantChange({ color: item })}
+                  />
+
+                  <span className={styles.color}>
+                    <span className={getColorClass(item)} />
+                  </span>
+                </label>
               </li>
             ))}
           </ul>
@@ -87,16 +91,20 @@ export const Details = ({ details, onVariantChange, className }: Props) => {
           <ul className={styles.list}>
             {capacityAvailable.map(item => (
               <li key={item}>
-                <button
-                  type="button"
-                  aria-pressed={item === capacity}
-                  className={classNames(styles.capacity, 'text-txt', {
-                    [styles['capacity--active']]: item === capacity,
-                  })}
-                  onClick={() => onVariantChange({ capacity: item })}
-                >
-                  {item}
-                </button>
+                <label className={styles['option-item']}>
+                  <input
+                    type="radio"
+                    name="capacity"
+                    value={item}
+                    checked={item === capacity}
+                    className={styles.input}
+                    onChange={() => onVariantChange({ capacity: item })}
+                  />
+
+                  <span className={classNames(styles.capacity, 'text-txt')}>
+                    {item}
+                  </span>
+                </label>
               </li>
             ))}
           </ul>

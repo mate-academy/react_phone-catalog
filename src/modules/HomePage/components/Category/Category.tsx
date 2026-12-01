@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import classNames from 'classnames';
 import styles from './Category.module.scss';
 import { CategoryInfo } from '../../../../types/Category';
@@ -9,7 +10,7 @@ interface Props {
 export const Category = ({ category }: Props) => {
   return (
     <article key={category.name}>
-      <a className={styles.category} href={category.link}>
+      <Link className={styles.category} to={category.link}>
         <div className={styles['category-img-container']}>
           <img
             className={styles['category-img']}
@@ -23,7 +24,7 @@ export const Category = ({ category }: Props) => {
         <p className={classNames(styles['category-text'], 'text-body')}>
           {category.items} models
         </p>
-      </a>
+      </Link>
     </article>
   );
 };

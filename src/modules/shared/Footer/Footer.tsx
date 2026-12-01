@@ -14,13 +14,14 @@ export const Footer = () => {
           <Logo />
         </Link>
         <div className={styles['footer-links']}>
-          <Link
+          <a
             className={classNames(styles['footer-link'], 'text-upp')}
-            to="https://github.com"
+            href="https://github.com/4ykis/react_phone-catalog"
             target="_blank"
+            rel="noopener noreferrer"
           >
             Github
-          </Link>
+          </a>
           <Link
             className={classNames(styles['footer-link'], 'text-upp')}
             to="/contacts"

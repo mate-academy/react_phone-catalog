@@ -7,6 +7,7 @@ interface StoreContextType {
   favorites: Product[];
   addToCart: (product: Product) => void;
   removeFromCart: (itemId: string) => void;
+  clearCart: () => void;
   increaseQuantity: (itemId: string) => void;
   decreaseQuantity: (itemId: string) => void;
   toggleCart: (product: Product) => void;
@@ -38,6 +39,8 @@ export const StoreProvider = ({ children }: { children: React.ReactNode }) => {
       ),
     [setCart],
   );
+
+  const clearCart = useCallback(() => setCart([]), [setCart]);
 
   const changeQuantity = useCallback(
     (itemId: string, step: number) =>
@@ -94,6 +97,7 @@ export const StoreProvider = ({ children }: { children: React.ReactNode }) => {
       favorites,
       addToCart,
       removeFromCart,
+      clearCart,
       increaseQuantity,
       decreaseQuantity,
       toggleCart: product =>
@@ -114,6 +118,7 @@ export const StoreProvider = ({ children }: { children: React.ReactNode }) => {
     favorites,
     addToCart,
     removeFromCart,
+    clearCart,
     increaseQuantity,
     decreaseQuantity,
     addToFavorites,

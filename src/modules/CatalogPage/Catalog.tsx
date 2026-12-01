@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import classNames from 'classnames';
 import { Breadcrumbs } from '../shared/Breadcrumbs';
+import { ErrorMessage } from '../shared/ErrorMessage';
 import { Pagination } from '../shared/Pagination';
 import { ProductFilter, PER_PAGE_OPTIONS } from './components/ProductFilter';
 import { ProductTable } from './components/ProductTable';
@@ -18,7 +19,7 @@ import {
 import { scrollToTop } from '../../utils/scrollToTop';
 import styles from './Catalog.module.scss';
 
-const DEFAULT_PER_PAGE = '16';
+const DEFAULT_PER_PAGE = 'all';
 
 const TITLES: Record<string, string> = {
   phones: 'Mobile phones',
@@ -135,17 +136,13 @@ export const Catalog = ({ type }: { type: string }) => {
 
       {isLoading && <ProductTable isLoading />}
 
-      {hasError && (
-        <p className="text-body">
-          Something went wrong. Please try again later.
-        </p>
-      )}
+      {hasError && <ErrorMessage />}
 
       {!isLoading && !hasError && total === 0 && (
         <p className="text-body">
           {isFavorites
             ? 'You have no favourite products yet'
-            : 'There are no products in this category'}
+            : `There are no ${type} yet`}
         </p>
       )}
 
