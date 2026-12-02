@@ -3,6 +3,7 @@
   flex-direction: column;
   padding-top: 24px;
   height: calc(100vh - $header-height);
+  height: calc(100dvh - $header-height);
   position: fixed;
   top: $header-height;
   left: 0;
