@@ -19,9 +19,15 @@ export const Header = () => {
     }
   };
 
+  const closeMenu = () => {
+    document.body.style.overflow = 'visible';
+
+    setIsMenuOpen(false);
+  };
+
   return (
     <header className={styles.container}>
-      <Link to="/" className={styles.logo_link}>
+      <Link to="/" className={styles.logo_link} onClick={closeMenu}>
         <img
           src={isMenuOpen ? './img/logo-modal.png' : './img/logo.png'}
           alt="Logo"
@@ -29,7 +35,7 @@ export const Header = () => {
         />
       </Link>
 
-      <Nav isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} />
+      <Nav isMenuOpen={isMenuOpen} closeMenu={closeMenu} />
 
       <button className={styles.button_menu} onClick={toggleMenu}>
         <div

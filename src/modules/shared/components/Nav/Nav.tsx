@@ -8,10 +8,10 @@ import classNames from 'classnames';
 
 type Props = {
   isMenuOpen: boolean;
-  setIsMenuOpen: React.Dispatch<React.SetStateAction<boolean>>;
+  closeMenu: () => void;
 };
 
-export const Nav: React.FC<Props> = ({ isMenuOpen, setIsMenuOpen }) => {
+export const Nav: React.FC<Props> = ({ isMenuOpen, closeMenu }) => {
   const { cartItems } = useContext(CartContext);
   const { favouritesGoods } = useContext(FavouritesContext);
 
@@ -23,12 +23,6 @@ export const Nav: React.FC<Props> = ({ isMenuOpen, setIsMenuOpen }) => {
     classNames(styles.link, {
       [styles.link_active]: isActive,
     });
-
-  const closeMenu = () => {
-    document.body.style.overflow = 'visible';
-
-    setIsMenuOpen(false);
-  };
 
   return (
     <div
