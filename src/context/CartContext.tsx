@@ -8,6 +8,7 @@ type CartContextType = {
   isInCart: (productId: number | string) => boolean;
   increaseQuantity: (productId: number | string) => void;
   decreaseQuantity: (productId: number | string) => void;
+  clearCart: () => void;
   cartItems: CartItem[];
   totalPrice: number;
   totalQuantity: number;
@@ -57,9 +58,15 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({
   const decreaseQuantity = (productId: number | string) => {
     setCartItems(prev =>
       prev.map(item =>
-        item.id === productId ? { ...item, quantity: item.quantity - 1 } : item,
+        item.id === productId
+          ? { ...item, quantity: Math.max(1, item.quantity - 1) }
+          : item,
       ),
     );
+  };
+
+  const clearCart = () => {
+    setCartItems([]);
   };
 
   const totalPrice = cartItems.reduce(
@@ -77,6 +84,7 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({
         isInCart,
         decreaseQuantity,
         increaseQuantity,
+        clearCart,
         totalPrice,
         totalQuantity,
         cartItems,

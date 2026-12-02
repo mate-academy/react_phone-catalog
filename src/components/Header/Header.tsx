@@ -2,6 +2,7 @@ import { Link, NavLink } from 'react-router-dom';
 import style from './Header.module.scss';
 import cn from 'classnames';
 import { useFavorites } from '../../context/FavoritesContext';
+import { useCart } from '../../context/CartContext';
 
 const NAV_ITEMS = [
   { to: '/', label: 'HOME' },
@@ -19,6 +20,7 @@ export const Header = () => {
 
   const { favorites } = useFavorites();
   const favoritesCount = favorites.length;
+  const { totalQuantity } = useCart();
 
   return (
     <header className={style.header}>
@@ -62,11 +64,18 @@ export const Header = () => {
           </div>
         </NavLink>
         <NavLink to="/cart" className={getIconLinkClass} aria-label="Cart">
-          <img
-            src="/img/Cart(Empty).png"
-            alt="Cart"
-            className={style.iconLink__img}
-          />
+          <div className={style.iconLink__wrapper}>
+            <img
+              src="/img/Cart(Empty).png"
+              alt="Cart"
+              className={style.iconLink__img}
+            />
+            {totalQuantity > 0 && (
+              <span className={style.iconLink__badge}>
+                {totalQuantity > 99 ? '99+' : totalQuantity}
+              </span>
+            )}
+          </div>
         </NavLink>
       </div>
     </header>
