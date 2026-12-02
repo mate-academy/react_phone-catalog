@@ -17,6 +17,7 @@ import { Details, VariantChanges } from './components/Details';
 import { Gallery } from './components/Gallery';
 import { ProductInfo } from './components/ProductInfo';
 import { ProductPageSkeleton } from './components/ProductPageSkeleton';
+import { usePageTitle } from '../../utils/usePageTitle';
 import styles from './Product.module.scss';
 
 const CATEGORY_LABELS: Record<string, string> = {
@@ -53,6 +54,8 @@ export const Product = () => {
         : [],
     [allDetails, details],
   );
+
+  usePageTitle(details?.name);
 
   if (isLoading) {
     return <ProductPageSkeleton />;

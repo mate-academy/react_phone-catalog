@@ -17,6 +17,7 @@ import {
   sortProducts,
 } from '../../utils/products';
 import { scrollToTop } from '../../utils/scrollToTop';
+import { usePageTitle } from '../../utils/usePageTitle';
 import styles from './Catalog.module.scss';
 
 const DEFAULT_PER_PAGE = 'all';
@@ -44,6 +45,8 @@ export const Catalog = ({ type }: { type: string }) => {
   const [hasError, setHasError] = useState(false);
 
   const isFavorites = type === 'favorites';
+
+  usePageTitle(BREADCRUMBS[type]);
 
   useEffect(() => {
     setIsLoading(true);

@@ -25,12 +25,14 @@ export const Footer = () => {
           <Link
             className={classNames(styles['footer-link'], 'text-upp')}
             to="/contacts"
+            onClick={scrollToTop}
           >
             Contacts
           </Link>
           <Link
             className={classNames(styles['footer-link'], 'text-upp')}
             to="/rights"
+            onClick={scrollToTop}
           >
             Rights
           </Link>

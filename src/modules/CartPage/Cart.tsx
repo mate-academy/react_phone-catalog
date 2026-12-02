@@ -6,6 +6,7 @@ import { Icon } from '../shared/Icon';
 import { CheckoutDialog } from './components/CheckoutDialog';
 import { ProductCheckout } from './components/ProductCheckout';
 import { ProductItem } from './components/ProductItem';
+import { usePageTitle } from '../../utils/usePageTitle';
 import styles from './Cart.module.scss';
 
 export const Cart = () => {
@@ -13,6 +14,8 @@ export const Cart = () => {
   const { key } = useLocation();
   const { cart, clearCart } = useStore();
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
+
+  usePageTitle('Cart');
 
   // 'default' is the key of the first history entry: the user landed here
   // directly (e.g. from another site), so there is no in-app page to go back to

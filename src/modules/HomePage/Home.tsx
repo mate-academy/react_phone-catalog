@@ -12,6 +12,7 @@ import {
   getProducts,
 } from '../../utils/products';
 import { Category } from './components/Category/Category';
+import { usePageTitle } from '../../utils/usePageTitle';
 
 const mainBannerItems: BannerItem[] = [
   {
@@ -43,6 +44,8 @@ export const Home = () => {
   const [products, setProducts] = useState<Product[]>([]);
 
   const [isLoading, setIsLoading] = useState(true);
+
+  usePageTitle();
 
   useEffect(() => {
     getProducts()

@@ -49,12 +49,11 @@
 }
 
 .header-nav {
-  position: absolute;
-  top: calc(100% + 1px);
+  position: fixed;
+  inset-block: calc(var(--header-height) + 1px) 0;
   inset-inline: 0;
   display: grid;
   grid-template-rows: 1fr auto;
-  height: calc(100vh - (var(--header-height) + 1px));
   width: 100%;
   background: var(--color-p-black);
   box-shadow: 0 1px 0 var(--color-p-surface2);
@@ -65,7 +64,7 @@
     --header-nav-opacity: 1;
 
     pointer-events: all;
-    transition: opacity 0.5s;
+    transition: opacity 0.3s;
   }
 
   @include up('sm') {
@@ -180,7 +179,6 @@
   }
 }
 
-// Theme switcher is a <button> that looks like the icon links
 .theme-toggle {
   padding: 0;
   background: none;

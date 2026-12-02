@@ -36,7 +36,7 @@ export const Header = () => {
 
   const counts = {
     '/favorites': favorites.length,
-    '/cart': cart.length,
+    '/cart': cart.reduce((sum, { quantity }) => sum + quantity, 0),
   };
 
   // close the menu on navigation
