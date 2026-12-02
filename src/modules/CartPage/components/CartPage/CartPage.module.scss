@@ -3,6 +3,12 @@
   @include page-grid;
 
   width: 100%;
+
+  &_empty_cart {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
 }
 
 .back_button {
@@ -79,10 +85,16 @@
   @include page-title-second;
 
   grid-column: 1 / -1;
-  justify-self: center;
+  // justify-self: center;
+  // align-self: center;
   font-weight: 700;
 
-  @include on-tablet {
-    margin-top: 70px;
-  }
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+
+  // @include on-tablet {
+  //   margin-top: 70px;
+  // }
 }

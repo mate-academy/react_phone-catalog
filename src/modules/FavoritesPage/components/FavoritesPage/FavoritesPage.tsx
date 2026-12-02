@@ -14,18 +14,20 @@ export const FavoritesPage = () => {
       <h1 className={styles.title}>Favourites</h1>
 
       {!!favouritesGoods.length ? (
-        <p
-          className={styles.items_quantity}
-        >{`${favouritesGoods.length} items`}</p>
+        <>
+          <p
+            className={styles.items_quantity}
+          >{`${favouritesGoods.length} items`}</p>
+
+          <div className={styles.cards}>
+            <ProductList goods={favouritesGoods} catalog />
+          </div>
+        </>
       ) : (
         <div className={styles.empty_favourites_message}>
           Your favourites are empty
         </div>
       )}
-
-      <div className={styles.cards}>
-        <ProductList goods={favouritesGoods} catalog />
-      </div>
     </div>
   );
 };

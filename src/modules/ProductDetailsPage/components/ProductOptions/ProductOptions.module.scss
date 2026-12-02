@@ -50,8 +50,6 @@
   border: 1px solid $gray-icons;
   border-radius: 4px;
   color: $black-color;
-  
-  // cursor: pointer;
   flex-shrink: 0;
   position: relative;
 
@@ -67,7 +65,6 @@
   appearance: none;
   -webkit-appearance: none;
   -moz-appearance: none;
-
   position: absolute;
   inset: 0;
   width: 100%;

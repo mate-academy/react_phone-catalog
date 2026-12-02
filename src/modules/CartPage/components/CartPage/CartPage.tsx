@@ -4,6 +4,7 @@ import { CartList } from '../CartList';
 import { useContext, useRef, useState } from 'react';
 import { CartContext } from '../../../../contexts/CartContext';
 import { getTotalItems } from '../../../../utils/getTotalItems';
+import classNames from 'classnames';
 
 export const CartPage = () => {
   const [removingItemId, setRemovingItemId] = useState<number | null>(null);
@@ -67,7 +68,11 @@ export const CartPage = () => {
   };
 
   return (
-    <div className={styles.container}>
+    <div
+      className={classNames(styles.container, {
+        [styles.container_empty_cart]: !cartItems.length,
+      })}
+    >
       <div className={styles.back_button}>
         <BackButton />
       </div>
