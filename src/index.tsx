@@ -1,4 +1,15 @@
+// import { useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { App } from './App';
+import { HashRouter as Router } from 'react-router-dom';
 
-createRoot(document.getElementById('root') as HTMLElement).render(<App />);
+import { App } from './App';
+import { StoreProvider } from './store/Store';
+import './assets/styles/index.scss';
+
+createRoot(document.getElementById('root') as HTMLElement).render(
+  <Router>
+    <StoreProvider>
+      <App />
+    </StoreProvider>
+  </Router>,
+);

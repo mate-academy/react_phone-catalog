@@ -1,0 +1,54 @@
+.breadcrumbs {
+  width: 200px;
+  max-width: 100%;
+  height: 16px;
+}
+
+.back {
+  width: 60px;
+  height: 16px;
+}
+
+.title {
+  width: 70%;
+  height: 41px;
+
+  @include up('sm') {
+    height: 56px;
+  }
+}
+
+.gallery {
+  aspect-ratio: 1;
+}
+
+.details {
+  display: grid;
+  gap: 24px;
+  align-content: start;
+
+  @include up('sm') {
+    max-width: 320px;
+  }
+}
+
+.options {
+  height: 72px;
+}
+
+.price {
+  width: 50%;
+  height: 41px;
+}
+
+.buttons {
+  height: 48px;
+}
+
+.specs {
+  height: 120px;
+}
+
+.text {
+  height: 240px;
+}

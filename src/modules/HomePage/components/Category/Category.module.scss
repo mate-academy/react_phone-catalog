@@ -1,0 +1,26 @@
+.category {
+  &:hover {
+    --img-scale: 1.1;
+  }
+}
+
+.category-img-container {
+  max-width: 100%;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.category-img {
+  width: 100%;
+  transition: transform 0.3s;
+  transform: scale(var(--img-scale, 1));
+}
+
+.category-title {
+  margin-bottom: 4px;
+  text-transform: capitalize;
+}
+
+.category-text {
+  color: var(--color-p-secondary);
+}

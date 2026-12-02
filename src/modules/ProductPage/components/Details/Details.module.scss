@@ -1,0 +1,154 @@
+.details-wrapper {
+  position: relative;
+}
+
+.details {
+  display: grid;
+  gap: 24px;
+  align-content: start;
+
+  @include up('sm') {
+    max-width: 320px;
+  }
+}
+
+.product-id {
+  position: static;
+  color: var(--color-p-icons);
+
+  @include up(sm) {
+    position: absolute;
+    right: 0;
+  }
+}
+
+.option {
+  display: grid;
+  gap: 8px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-p-surface2);
+}
+
+.option-label {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  color: var(--color-p-secondary);
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.option-item {
+  position: relative;
+  display: flex;
+}
+
+// A real radio input stretched over its label: invisible, but clickable,
+// focusable and reachable with the arrow keys
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+
+  &:focus-visible + * {
+    outline: 2px solid var(--color-p-accent);
+    outline-offset: 2px;
+  }
+}
+
+.color {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  padding: 2px;
+  border: 1px solid var(--option-border-color, var(--color-p-elements));
+  border-radius: 50%;
+  transition: border-color 0.2s;
+
+  span {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+  }
+
+  .input:checked + & {
+    --option-border-color: var(--color-p-white);
+  }
+
+  .input:not(:checked):hover + & {
+    --option-border-color: var(--color-p-secondary);
+  }
+}
+
+.capacity {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding-inline: 12px;
+  background: var(--option-capacity-bg, transparent);
+  border: 1px solid var(--option-capacity-border-color, var(--color-p-elements));
+  color: var(--option-capacity-text-color, var(--color-p-white));
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    color 0.2s;
+
+  .input:checked + & {
+    --option-capacity-bg: var(--color-p-white);
+    --option-capacity-border-color: var(--color-p-white);
+    --option-capacity-text-color: var(--color-p-black);
+  }
+
+  .input:not(:checked):hover + & {
+    --option-capacity-border-color: var(--color-p-white);
+  }
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+
+.price-old {
+  color: var(--color-p-secondary);
+  font-weight: 600;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+.specs {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+
+  dt {
+    color: var(--color-p-secondary);
+  }
+
+  dd {
+    margin: 0;
+    text-align: right;
+  }
+}

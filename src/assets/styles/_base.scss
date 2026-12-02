@@ -1,0 +1,19 @@
+body, html {
+  margin: 0;
+  background: var(--color-p-black);
+  color: var(--color-p-white);
+  font-family: var(--font-sans);
+  min-width: var(--media-xs);
+}
+
+.hidden {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+  visibility: hidden;
+}
+
+.hide {
+  display: none;
+}

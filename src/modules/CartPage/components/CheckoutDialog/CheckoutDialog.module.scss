@@ -1,0 +1,39 @@
+.dialog {
+  width: calc(100% - 32px);
+  max-width: 440px;
+  padding: 0;
+  background-color: var(--color-p-black);
+  border: 1px solid var(--color-p-elements);
+  color: var(--color-p-white);
+
+  &::backdrop {
+    background-color: rgb(0 0 0 / 60%);
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+
+  @include up('sm') {
+    padding: 32px;
+  }
+}
+
+.title {
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+
+  @include up('sm') {
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 16px;
+  }
+}

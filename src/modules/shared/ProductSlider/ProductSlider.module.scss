@@ -1,0 +1,83 @@
+.slider {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+}
+
+// Bleeds to the screen edges: the offset equals the page container gutter
+// (16px below `sm`, 24px from `sm`), otherwise the page scrolls horizontally
+.swiper {
+  min-width: 0;
+  margin-inline: -16px;
+  padding-inline: 16px;
+
+  @include up(sm) {
+    margin-inline: -24px;
+    padding-inline: 24px;
+  }
+
+  @include up(md) {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.skeletons {
+  display: flex;
+  gap: 16px;
+  overflow: hidden;
+  margin-inline: -16px;
+  padding-inline: 16px;
+
+  @include up(sm) {
+    margin-inline: -24px;
+    padding-inline: 24px;
+  }
+
+  @include up(md) {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.skeleton {
+  flex: 0 0 212px;
+
+  @include up(sm) {
+    flex-basis: 237px;
+  }
+
+  @include up(md) {
+    flex: initial;
+  }
+}
+
+.slide {
+  width: 212px;
+  height: auto;
+
+  @include up(sm) {
+    width: 237px;
+  }
+
+  @include up(md) {
+    width: auto;
+  }
+}

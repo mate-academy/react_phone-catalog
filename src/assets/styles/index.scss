@@ -1,0 +1,10 @@
+// Single global entry point. Imported once in src/index.tsx.
+// Mixins from _breakpoints.scss and _utils.scss are injected into every scss file by Vite.
+@use 'reset';
+@use 'variables';
+@use 'themes';
+@use 'product-colors';
+@use 'typography';
+@use 'base';
+@use 'layout';
+@use 'utils';

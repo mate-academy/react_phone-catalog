@@ -1,0 +1,23 @@
+@use 'breakpoints' as *;
+
+// Page container: centered, with responsive side gutters.
+// Usage: <div className="container">
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+
+  @include up('sm') {
+    padding-inline: 24px;
+  }
+
+  @include up('md') {
+    padding-inline: 32px;
+  }
+
+  &--full {
+    padding-inline: 0;
+    max-width: 1440px;
+  }
+}
