@@ -1,0 +1,149 @@
+.page {
+  @include page-container;
+
+  padding-top: 40px;
+  padding-bottom: 80px;
+
+  &__back {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    width: 66px;
+    gap: 4px;
+    margin-bottom: 16px;
+    cursor: pointer;
+  }
+
+  &__backImg {
+    width: 16px;
+    height: 16px;
+    transform: rotate(-90deg);
+  }
+
+  &__backText {
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    letter-spacing: $st-letter-spacing;
+    line-height: $st-line-height;
+    color: $secondary-color;
+  }
+
+  &__title {
+    font-size: $h1-font-size;
+    font-weight: $h1-font-weight;
+    line-height: $h1-line-height;
+    letter-spacing: $h1-letter-spacing;
+    color: $primary-color;
+    margin-bottom: 32px;
+  }
+
+  &__content {
+    @include page-grid;
+
+    @include on-tablet {
+      row-gap: 32px;
+    }
+
+    @include on-mobile {
+      row-gap: 32px;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    grid-column: span 16;
+
+    @include on-tablet {
+      grid-column: 1 / -1;
+    }
+
+    @include on-mobile {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__total {
+    grid-column: span 8;
+    align-self: start;
+    border: 1px solid $elements-color;
+    padding: 24px;
+
+    @include on-tablet {
+      grid-column: 1 / -1;
+    }
+
+    @include on-mobile {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__totalContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__totalPrice {
+    font-size: $h2-font-size;
+    font-weight: $h2-font-weight;
+    line-height: $h2-line-height;
+    letter-spacing: $h2-letter-spacing;
+  }
+
+  &__totalQuantity {
+    font-size: $bt-font-size;
+    font-weight: $bt-font-weight;
+    line-height: $bt-line-height;
+    letter-spacing: $bt-letter-spacing;
+    color: $secondary-color;
+  }
+
+  &__totalStrip {
+    width: 100%;
+    height: 1px;
+    background-color: $elements-color;
+    margin: 24px 0;
+  }
+
+  &__totalButton {
+    width: 100%;
+    height: 48px;
+    background-color: $primary-color;
+    color: $background-color;
+    text-align: center;
+    font-size: $btn-font-size;
+    font-weight: $btn-font-weight;
+    letter-spacing: $btn-letter-spacing;
+    line-height: $btn-line-height;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+
+    &:hover {
+      background-color: #27282c;
+      box-shadow: 0 3px 13px 0 rgba(23, 32, 49, 0.26);
+    }
+  }
+
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 40px 0;
+  }
+
+  &__emptyImg {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+  }
+
+  &__emptyTitle {
+    font-size: $h3-font-size;
+    font-weight: $h3-font-weight;
+    line-height: $h3-line-height;
+    letter-spacing: $h3-letter-spacing;
+  }
+}
