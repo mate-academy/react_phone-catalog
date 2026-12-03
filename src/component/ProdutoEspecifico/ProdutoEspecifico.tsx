@@ -16,6 +16,7 @@ export const ProdutoEspec = () => {
   const [listProducst, setListProducts] = useState<Product[]>();
   const [activeImage, setActiveImage] = useState<string>();
   const [openDesc, setOpenDesc] = useState<number | null>(null);
+  const [error, setError] = useState(false);
 
   const [savedCart, setSavedCart] = useState<Product[] | null>([]);
 
@@ -45,7 +46,9 @@ export const ProdutoEspec = () => {
       setProduct(
         produtoDefinitivo.find(r => r.id === searchParams.get('productId')),
       );
+      setError(false);
     } catch (e) {
+      setError(true);
       throw new Error('Erro no getData');
     }
   }, [searchParams]);
@@ -66,9 +69,9 @@ export const ProdutoEspec = () => {
 
   useEffect(() => {
     getData();
-  }, [getData]);
+  }, [getData, searchParams]);
 
-  if (!product) {
+  if (error) {
     return <NotFound notFound={'product'} />;
   }
 
@@ -110,15 +113,22 @@ export const ProdutoEspec = () => {
                     key={r}
                     src={r}
                     className={`lowerImage ${activeImage === r ? 'lowerImage-active' : null}`}
-                    /* onError={e => {
-                      e.currentTarget.style.display = 'none';
-                    }} */
+                    onError={e => {
+                      const img = e.currentTarget;
+
+                      img.style.visibility = 'hidden';
+                    }}
                     onClick={() => setActiveImage(r)}
                   />
                 ))}
               </div>
               <img
                 src={activeImage ? activeImage : product.images[0]}
+                onError={e => {
+                  const img = e.currentTarget;
+
+                  img.style.visibility = 'hidden';
+                }}
                 className="centralImage"
               />
             </div>

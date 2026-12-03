@@ -7,7 +7,7 @@ import { useSearchParams, useParams } from 'react-router-dom';
 import { Product } from '../../interface';
 import { getApi } from '../../getApi';
 import { CategoryType } from '../../interface';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 export const Category = () => {
   const defaultParams = {
@@ -31,6 +31,8 @@ export const Category = () => {
   const [favoriteProducts, setFavoriteProducts] = useState<Product[]>();
 
   const params = useParams();
+
+  const location = useLocation();
 
   const getCookie = () => {
     setCartProducts(importCookie('cart'));
@@ -166,7 +168,7 @@ export const Category = () => {
 
   useEffect(() => {
     getData();
-  }, [getData]);
+  }, [location]);
 
   const currentPage =
     Math.floor(
@@ -277,6 +279,11 @@ export const Category = () => {
                       src={a.images[0]}
                       className="product-image"
                       alt={a.name}
+                      onError={e => {
+                        const img = e.currentTarget;
+
+                        img.style.visibility = 'hidden';
+                      }}
                     />
 
                     <h3 className="productName">{a.name}</h3>

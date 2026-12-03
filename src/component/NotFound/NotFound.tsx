@@ -1,6 +1,7 @@
 import './NotFound.scss';
 import ProductNotFound from '../../../public/img/product-not-found.png';
 import PageNotNotFound from '../../../public/img/page-not-found.png';
+import { Link } from 'react-router-dom';
 
 interface NotFoundProps {
   notFound: 'page' | 'product';
@@ -21,9 +22,9 @@ export const NotFound = ({ notFound }: NotFoundProps) => {
           alt={`${notFound} not found`}
         />
 
-        <a className="not-found__button" href="/home">
+        <Link className="not-found__button" to="/">
           Go to home page
-        </a>
+        </Link>
       </main>
     </>
   );

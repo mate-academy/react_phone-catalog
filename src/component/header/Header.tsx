@@ -47,7 +47,7 @@ export const Header = () => {
           </div>
           <div className="icons-div">
             <nav className="navIcons">
-              <Link to="/cart" style={{ textDecoration: 'none' }}>
+              <Link to="/cart" className="links">
                 <span style={{ fontSize: '24px' }}>&#x1F6D2;</span>
               </Link>
               {/* <FontAwesomeIcon

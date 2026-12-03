@@ -209,3 +209,45 @@
     content: '♥';
   }
 }
+.carousel {
+  position: relative;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s;
+
+  &:hover {
+    transform: translateY(-50%) scale(1.1);
+  }
+
+  &-left {
+    left: 8px;
+  }
+
+  &-right {
+    right: 8px;
+  }
+}
+
+@media (hover: none) {
+  .arrow {
+    display: none;
+  }
+}

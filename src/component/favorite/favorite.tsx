@@ -41,7 +41,15 @@ export const Favorite = () => {
                   to={`/productMain?productId=${favoriteProduct.itemId}`}
                   className="link-a"
                 >
-                  <img src={favoriteProduct.image} className="product-image" />
+                  <img
+                    src={favoriteProduct.image}
+                    onError={e => {
+                      const img = e.currentTarget;
+
+                      img.style.visibility = 'hidden';
+                    }}
+                    className="product-image"
+                  />
 
                   <h3 className="productName">{favoriteProduct.name}</h3>
 

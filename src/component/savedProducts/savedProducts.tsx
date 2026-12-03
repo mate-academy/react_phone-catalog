@@ -50,7 +50,14 @@ export const SavedProducts = () => {
                           x
                         </button>
                         <div className="cart-product-image">
-                          <img src={product.image} alt="iPhone 14 Midnight" />
+                          <img
+                            src={product.image}
+                            onError={e => {
+                              const img = e.currentTarget;
+
+                              img.style.visibility = 'hidden';
+                            }}
+                          />
                         </div>
                         <h2 className="cart-product-name">{product.name}</h2>
                         <div className="cart-quantity">
