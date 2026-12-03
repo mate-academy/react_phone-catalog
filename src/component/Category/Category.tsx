@@ -168,6 +168,7 @@ export const Category = () => {
 
   useEffect(() => {
     getData();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [location]);
 
   const currentPage =

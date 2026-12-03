@@ -10,17 +10,20 @@ export const Products = ({ page }: { page: string }) => {
   const [favoriteProducts, setFavoriteProducst] = useState<Product[]>([]);
   const [cartProducts, setCartProducts] = useState<Product[]>([]);
   const [changeCookie, setChageCookie] = useState<number>(0);
-  const listRef = useRef<HTMLDivElement>(null);
+
+  const productsRef = useRef<HTMLDivElement>(null);
 
   const scroll = (direction: 'left' | 'right') => {
-    const list = listRef.current;
+    const container = productsRef.current;
 
-    if (!list) {
+    if (!container) {
       return;
     }
 
-    list.scrollBy({
-      left: direction === 'left' ? -list.clientWidth : list.clientWidth,
+    const amount = container.clientWidth * 0.8;
+
+    container.scrollBy({
+      left: direction === 'left' ? -amount : amount,
       behavior: 'smooth',
     });
   };
@@ -48,6 +51,7 @@ export const Products = ({ page }: { page: string }) => {
     };
 
     getData();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [changeCookie]);
 
   return (
@@ -61,10 +65,10 @@ export const Products = ({ page }: { page: string }) => {
             onClick={() => scroll('left')}
             aria-label="Anterior"
           >
-            ‹
+            &#10094;
           </button>
 
-          <div className="products" ref={listRef}>
+          <div className="products" ref={productsRef}>
             {products?.length > 0 && (
               <>
                 {products.map(product => (
@@ -153,7 +157,7 @@ export const Products = ({ page }: { page: string }) => {
             onClick={() => scroll('right')}
             aria-label="Próximo"
           >
-            ›
+            &#10095;
           </button>
         </div>
       </section>

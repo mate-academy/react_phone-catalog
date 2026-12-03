@@ -34,7 +34,7 @@ export const SavedProducts = () => {
 
           <div className="cart-layout">
             <section className="cart-items">
-              {savedProducts?.length > 0 ? (
+              {savedProducts ? (
                 <>
                   {savedProducts
                     ?.sort((a, b) => a.name.localeCompare(b.name))
