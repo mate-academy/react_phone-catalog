@@ -13,12 +13,12 @@
 }
 
 .error {
-  @include page-title-second;
   @include content-padding-inline;
+  @include state-message;
 
-  margin-top: 32px;
+  padding-top: 40px;
 
-  @include on-tablet {
-    margin-top: 40px;
+   @media (min-width: 768px) {
+    padding-top: 80px;
   }
 }

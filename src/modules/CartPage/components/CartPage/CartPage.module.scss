@@ -3,12 +3,6 @@
   @include page-grid;
 
   width: 100%;
-
-  &_empty_cart {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-  }
 }
 
 .back_button {
@@ -82,19 +76,12 @@
 }
 
 .empty_cart_message {
-  @include page-title-second;
+  @include state-message;
 
   grid-column: 1 / -1;
-  // justify-self: center;
-  // align-self: center;
-  font-weight: 700;
+  padding-top: 20px;
 
-  display: flex;
-  flex: 1;
-  justify-content: center;
-  align-items: center;
-
-  // @include on-tablet {
-  //   margin-top: 70px;
-  // }
+   @media (min-width: 768px) {
+    padding-top: 50px;
+  }
 }

@@ -52,6 +52,18 @@
   }
 }
 
+@mixin state-message {
+  font-size: 18px;
+  line-height: 31px;
+  text-align: center;
+  color: $black-color;
+
+  @include on-tablet {
+    font-size: 26px;
+    line-height: 36px;
+  }
+}
+
 @mixin button-arrow {
   display: block;
   width: 32px;
