@@ -5,27 +5,7 @@
   padding-bottom: 80px;
 
   &__back {
-    display: flex;
-    align-items: center;
-    justify-content: left;
-    width: 66px;
-    gap: 4px;
     margin-bottom: 16px;
-    cursor: pointer;
-  }
-
-  &__backImg {
-    width: 16px;
-    height: 16px;
-    transform: rotate(-90deg);
-  }
-
-  &__backText {
-    font-size: $st-font-size;
-    font-weight: $st-font-weight;
-    letter-spacing: $st-letter-spacing;
-    line-height: $st-line-height;
-    color: $secondary-color;
   }
 
   &__title {

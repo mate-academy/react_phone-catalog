@@ -1,11 +1,10 @@
-import { useNavigate } from 'react-router-dom';
 import { CartProduct } from '../../components/CartProduct';
 import { useCart } from '../../context/CartContext';
 import style from './CartPage.module.scss';
+import { BackButton } from '../../components/BackButton';
 
 export const CartPage = () => {
   const { cartItems, totalPrice, totalQuantity, clearCart } = useCart();
-  const navigate = useNavigate();
 
   const handleCheckout = () => {
     const isConfirmed = window.confirm(
@@ -19,18 +18,9 @@ export const CartPage = () => {
 
   return (
     <div className={style.page}>
-      <button
-        type="button"
-        className={style.page__back}
-        onClick={() => navigate(-1)}
-      >
-        <img
-          src="/img/ArrowUp.png"
-          alt="Back"
-          className={style.page__backImg}
-        />
-        <span className={style.page__backText}>Back</span>
-      </button>
+      <div className={style.page__back}>
+        <BackButton />
+      </div>
 
       <h1 className={style.page__title}>Cart</h1>
 
