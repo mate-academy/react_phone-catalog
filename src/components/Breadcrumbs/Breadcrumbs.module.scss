@@ -10,6 +10,16 @@
     letter-spacing: $st-letter-spacing;
     line-height: 16px;
     height: 16px;
+    color: $primary-color;
+    display: block;
+    transform: translateY(1px);
+  }
+
+  &__productText {
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    line-height: $st-line-height;
+    letter-spacing: $st-letter-spacing;
     color: $secondary-color;
     display: block;
     transform: translateY(1px);

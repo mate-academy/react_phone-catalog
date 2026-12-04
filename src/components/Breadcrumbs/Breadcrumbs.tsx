@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 
 type Props = {
   type: Category;
+  productId?: string;
 };
 
 const BREADCRUMB_MAP: Record<Category, string> = {
@@ -13,7 +14,7 @@ const BREADCRUMB_MAP: Record<Category, string> = {
   favorites: 'Favorites',
 };
 
-export const Breadcrumbs: React.FC<Props> = ({ type }) => {
+export const Breadcrumbs: React.FC<Props> = ({ type, productId }) => {
   return (
     <div className={style.breadcrumbs}>
       <Link to={'/'} className={style.breadcrumbs__link}>
@@ -31,6 +32,17 @@ export const Breadcrumbs: React.FC<Props> = ({ type }) => {
         className={style.breadcrumbs__img}
       />
       <span className={style.breadcrumbs__text}>{BREADCRUMB_MAP[type]}</span>
+      {productId && (
+        <>
+          <img
+            src="/img/ArrowRight.png"
+            alt="Arrow right"
+            aria-label="Arrow right"
+            className={style.breadcrumbs__img}
+          />
+          <span className={style.breadcrumbs__productText}>{productId}</span>
+        </>
+      )}
     </div>
   );
 };
