@@ -15,6 +15,13 @@ const BREADCRUMB_MAP: Record<Category, string> = {
 };
 
 export const Breadcrumbs: React.FC<Props> = ({ type, productId }) => {
+  const LOWERCASE_BREADCRUMB_MAP = Object.fromEntries(
+    Object.entries(BREADCRUMB_MAP).map(([key, value]) => [
+      key,
+      value.toLowerCase(),
+    ]),
+  ) as Record<Category, string>;
+
   return (
     <div className={style.breadcrumbs}>
       <Link to={'/'} className={style.breadcrumbs__link}>
@@ -31,7 +38,12 @@ export const Breadcrumbs: React.FC<Props> = ({ type, productId }) => {
         aria-label="Arrow right"
         className={style.breadcrumbs__img}
       />
-      <span className={style.breadcrumbs__text}>{BREADCRUMB_MAP[type]}</span>
+      <Link
+        to={`/${LOWERCASE_BREADCRUMB_MAP[type]}`}
+        className={style.breadcrumbs__text}
+      >
+        {BREADCRUMB_MAP[type]}
+      </Link>
       {productId && (
         <>
           <img
