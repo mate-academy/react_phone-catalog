@@ -4,6 +4,10 @@
   padding-bottom: 40px;
   align-items: center;
 
+  @include on-mobile {
+    padding-bottom: 24px;
+  }
+
   &__text {
     font-size: $st-font-size;
     font-weight: $st-font-weight;
