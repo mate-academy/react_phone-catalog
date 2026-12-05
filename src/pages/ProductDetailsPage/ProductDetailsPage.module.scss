@@ -1,0 +1,464 @@
+.detail {
+  @include page-container;
+
+  padding-top: 24px;
+  padding-bottom: 80px;
+
+  &__title {
+    font-size: $h2-font-size;
+    font-weight: $h2-font-weight;
+    letter-spacing: $h2-letter-spacing;
+    line-height: $h2-line-height;
+    color: $primary-color;
+    width: 100%;
+    margin-bottom: 40px;
+
+    @include on-mobile {
+      margin-bottom: 32px;
+      font-size: $h3-font-size;
+      font-weight: $h3-font-weight;
+      letter-spacing: $h3-letter-spacing;
+      line-height: $h3-line-height;
+    }
+  }
+}
+
+.notFound {
+  &__text {
+    font-size: $h1-font-size;
+    font-weight: $h1-font-weight;
+    line-height: $h1-line-height;
+    letter-spacing: $h1-letter-spacing;
+    color: $primary-color;
+  }
+}
+
+.itemDetail {
+  @include page-grid;
+
+  row-gap: 16px;
+  align-items: start;
+  margin-bottom: 80px;
+
+  @include on-tablet {
+    margin-bottom: 64px;
+  }
+
+  @include on-mobile {
+    margin-bottom: 56px;
+  }
+
+  &__imgs {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    grid-column: 1 / span 2;
+    grid-row: 1;
+
+    @include on-tablet {
+      grid-column: 1 / span 1;
+      gap: 8px;
+    }
+
+    @include on-mobile {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      flex-direction: row;
+      margin-bottom: 24px;
+    }
+  }
+
+  &__thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 8%;
+    background-color: $white-color;
+    border: 1px solid $elements-color;
+    cursor: pointer;
+    transition: border-color 0.3s;
+
+    &:hover,
+    &--active {
+      border-color: $primary-color;
+    }
+
+    @include on-mobile {
+      flex: 1;
+      width: auto;
+      min-width: 0;
+      height: 49px;
+      padding: 4px;
+      aspect-ratio: auto;
+    }
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  &__photo {
+    grid-column: 3 / span 10;
+    grid-row: 1;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 2.4%;
+
+    @include on-tablet {
+      grid-column: 2 / span 6;
+    }
+
+    @include on-mobile {
+      grid-column: 1 / -1;
+      grid-row: 1;
+    }
+  }
+
+  &__photoImg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.controls {
+  grid-column: 14 / -1;
+  grid-row: 1;
+  position: relative;
+
+  @include on-tablet {
+    grid-column: 8 / -1;
+  }
+
+  @include on-mobile {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+
+  &__id {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    line-height: $st-line-height;
+    letter-spacing: $st-letter-spacing;
+    color: $icons-color;
+  }
+
+  &__inner {
+    max-width: 320px;
+
+    @include on-tablet {
+      max-width: none;
+    }
+  }
+
+  &__section {
+    padding-block: 24px;
+    border-bottom: 1px solid $elements-color;
+
+    &:first-child {
+      padding-top: 0;
+    }
+  }
+
+  &__label {
+    margin: 0 0 8px;
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    line-height: $st-line-height;
+    letter-spacing: $st-letter-spacing;
+    color: $secondary-color;
+  }
+}
+
+.colors {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.swatch {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background-color: transparent;
+  border: 1px solid $elements-color;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: border-color 0.3s;
+
+  &:hover,
+  &--active {
+    border-color: $primary-color;
+  }
+
+  &__color {
+    position: absolute;
+    inset: 0;
+    border: 2px solid $white-color;
+    border-radius: 50%;
+  }
+}
+
+.capacities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.capacity {
+  height: 32px;
+  padding: 0 8px;
+  font-size: $bt-font-size;
+  font-weight: $bt-font-weight;
+  line-height: $bt-line-height;
+  color: $primary-color;
+  background-color: $white-color;
+  border: 1px solid $icons-color;
+  cursor: pointer;
+  transition: border-color 0.3s;
+
+  &:hover {
+    border-color: $primary-color;
+  }
+
+  &--active {
+    color: $white-color;
+    background-color: $primary-color;
+    border-color: $primary-color;
+  }
+}
+
+.buy {
+  margin-top: 32px;
+
+  &__prices {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  &__price {
+    font-size: $h2-font-size;
+    font-weight: $h2-font-weight;
+    line-height: $h2-line-height;
+    letter-spacing: $h2-letter-spacing;
+    color: $primary-color;
+  }
+
+  &__fullPrice {
+    font-size: $h3-font-size;
+    font-weight: $bt-font-weight;
+    line-height: $h3-line-height;
+    color: $secondary-color;
+    text-decoration: line-through;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__add {
+    flex: 1;
+    height: 48px;
+    font-size: $btn-font-size;
+    font-weight: $btn-font-weight;
+    line-height: $btn-line-height;
+    color: $white-color;
+    background-color: $primary-color;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    text-align: center;
+
+    &:disabled {
+      font-weight: 700;
+      color: $green-color;
+      background-color: $white-color;
+      border: 1px solid $elements-color;
+      cursor: default;
+    }
+
+    &:hover:not(:disabled) {
+      background-color: #27282c;
+      box-shadow: 0 3px 13px 0 rgba(23, 32, 49, 0.26);
+    }
+  }
+
+  &__fav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: transparent;
+    border: 1px solid $icons-color;
+    cursor: pointer;
+    transition: border-color 0.3s;
+
+    &:hover {
+      border-color: $primary-color;
+    }
+  }
+
+  &__favIcon {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.shortSpecs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 32px 0 0;
+  padding: 0;
+}
+
+.shortSpec {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: $st-font-size;
+  font-weight: $st-font-weight;
+  line-height: $st-line-height;
+
+  &Name {
+    color: $secondary-color;
+  }
+
+  &Value {
+    margin: 0;
+    color: $primary-color;
+    text-align: right;
+  }
+}
+
+.info {
+  @include page-grid;
+
+  row-gap: 64px;
+  align-items: start;
+
+  @include on-mobile {
+    row-gap: 56px;
+  }
+}
+
+.about {
+  grid-column: 1 / span 12;
+
+  @include on-tablet {
+    grid-column: 1 / -1;
+  }
+}
+
+.techSpecsBlock {
+  grid-column: 14 / -1;
+
+  @include on-tablet {
+    grid-column: 1 / -1;
+  }
+}
+
+.infoTitle {
+  margin: 0;
+  padding-bottom: 15px;
+  font-size: $h3-font-size;
+  font-weight: $h3-font-weight;
+  line-height: $h3-line-height;
+  letter-spacing: $h3-letter-spacing;
+  color: $primary-color;
+  border-bottom: 1px solid $elements-color;
+
+  @include on-mobile {
+    font-size: $h4-font-size;
+    font-weight: $h4-font-weight;
+    line-height: $h4-line-height;
+  }
+}
+
+.articles {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.article {
+  &__title {
+    margin: 0 0 16px;
+    font-size: $h4-font-size;
+    font-weight: $h4-font-weight;
+    line-height: $h4-line-height;
+    letter-spacing: $h4-letter-spacing;
+    color: $primary-color;
+
+    @include on-mobile {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+
+  &__paragraph {
+    margin: 0;
+    font-size: $bt-font-size;
+    font-weight: $bt-font-weight;
+    line-height: $bt-line-height;
+    color: $secondary-color;
+
+    & + & {
+      margin-top: 21px;
+    }
+  }
+}
+
+.techSpecs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 25px 0 0;
+  padding: 0;
+
+  @include on-mobile {
+    margin-top: 30px;
+  }
+}
+
+.techSpec {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: $bt-font-size;
+  font-weight: $bt-font-weight;
+  line-height: $bt-line-height;
+
+  &Name {
+    color: $secondary-color;
+  }
+
+  &Value {
+    margin: 0;
+    color: $primary-color;
+    text-align: right;
+  }
+}
