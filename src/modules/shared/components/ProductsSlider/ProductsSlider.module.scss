@@ -1,0 +1,69 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.title {
+  @include h2;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.button {
+  @include reset-button;
+  @include smooth(border-color, background-color, color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: var(--color-primary);
+  background-color: var(--color-control-bg);
+  border: 1px solid var(--color-control-border);
+
+  @include hover {
+    background-color: var(--color-control-hover-bg);
+    border-color: var(--color-control-hover-border);
+  }
+
+  &:disabled,
+  &:disabled:hover {
+    color: var(--color-icons);
+    background-color: var(--color-control-disabled-bg);
+    border-color: var(--color-elements);
+    cursor: default;
+  }
+}
+
+.track {
+  @include hide-scrollbar;
+
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.item {
+  flex-shrink: 0;
+  width: 212px;
+  scroll-snap-align: start;
+
+  @include on-tablet {
+    width: 237px;
+  }
+
+  @include on-desktop {
+    width: 272px;
+  }
+}
