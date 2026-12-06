@@ -2,7 +2,6 @@
   @include page-container;
 
   padding-top: 24px;
-  padding-bottom: 80px;
 
   &__title {
     font-size: $h2-font-size;
@@ -461,4 +460,8 @@
     color: $primary-color;
     text-align: right;
   }
+}
+
+.slider {
+  grid-column: 1 / -1;
 }

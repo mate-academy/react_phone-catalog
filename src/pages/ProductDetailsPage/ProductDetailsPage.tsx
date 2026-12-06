@@ -1,16 +1,21 @@
 import style from './ProductDetailsPage.module.scss';
 import { useEffect, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import cn from 'classnames';
 import { Product } from '../../types/Product';
 import { ProductDetails } from '../../types/ProductDetails';
-import { getProductDetailsByCategory, getProducts } from '../../utils/api';
+import {
+  getProductDetailsByCategory,
+  getProducts,
+  getSuggestedProducts,
+} from '../../utils/api';
 import { getColorHex } from '../../utils/colors';
 import { useCart } from '../../context/CartContext';
 import { useFavorites } from '../../context/FavoritesContext';
 import { Breadcrumbs } from '../../components/Breadcrumbs';
 import { BackButton } from '../../components/BackButton';
 import { Loader } from '../../components/Loader';
+import { ProductSlider } from '../../components/ProductSlider';
 
 type Spec = { name: string; value: string };
 
@@ -40,14 +45,28 @@ const getTechSpecs = (details: ProductDetails): Spec[] => {
   return specs;
 };
 
-const formatCapacity = (capacity: string) =>
-  capacity.replace(/^(\d+)\s*(GB|TB)$/i, '$1 $2');
+const CAPACITY_UNITS = ['GB', 'TB'];
+
+const formatCapacity = (capacity: string) => {
+  const unit = CAPACITY_UNITS.find(u => capacity.toUpperCase().endsWith(u));
+
+  if (!unit) {
+    return capacity;
+  }
+
+  const value = capacity.slice(0, -unit.length).trim();
+
+  return `${value} ${unit}`;
+};
 
 export const ProductDetailsPage = () => {
   const { productId } = useParams();
+  const navigate = useNavigate();
   const [product, setProduct] = useState<Product>();
   const [productDetail, setProductDetail] = useState<ProductDetails>();
   const [selectedImage, setSelectedImage] = useState(0);
+  const [variants, setVariants] = useState<ProductDetails[]>([]);
+  const [suggested, setSuggested] = useState<Product[]>([]);
 
   const [hasError, setHasError] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
@@ -62,6 +81,8 @@ export const ProductDetailsPage = () => {
     setIsLoading(true);
     setProduct(undefined);
     setProductDetail(undefined);
+    setVariants([]);
+    setSuggested([]);
     setSelectedImage(0);
 
     getProducts()
@@ -73,16 +94,27 @@ export const ProductDetailsPage = () => {
         }
 
         return getProductDetailsByCategory(foundProduct.category).then(
-          details => ({
-            product: foundProduct,
-            detail: details.find(d => d.id === productId),
-          }),
+          details => {
+            const foundDetail = details.find(d => d.id === productId);
+            const modelVariants = foundDetail
+              ? details.filter(d => d.namespaceId === foundDetail.namespaceId)
+              : [];
+
+            return {
+              product: foundProduct,
+              detail: foundDetail,
+              variants: modelVariants,
+              suggested: getSuggestedProducts(loaded, foundProduct.itemId),
+            };
+          },
         );
       })
       .then(result => {
         if (!isCancelled) {
           setProduct(result?.product);
           setProductDetail(result?.detail);
+          setVariants(result?.variants ?? []);
+          setSuggested(result?.suggested ?? []);
         }
       })
       .catch(() => {
@@ -102,6 +134,26 @@ export const ProductDetailsPage = () => {
   }, [productId]);
 
   const isNotFound = !isLoading && !hasError && !productDetail;
+
+  const handleColorChange = (color: string) => {
+    const nextVariant = variants.find(
+      v => v.color === color && v.capacity === productDetail?.capacity,
+    );
+
+    if (nextVariant) {
+      navigate(`/product/${nextVariant.id}`);
+    }
+  };
+
+  const handleCapacityChange = (capacity: string) => {
+    const nextVariant = variants.find(
+      v => v.capacity === capacity && v.color === productDetail?.color,
+    );
+
+    if (nextVariant) {
+      navigate(`/product/${nextVariant.id}`);
+    }
+  };
 
   return (
     <div className={style.detail}>
@@ -191,6 +243,7 @@ export const ProductDetailsPage = () => {
                             [style['swatch--active']]:
                               color === productDetail.color,
                           })}
+                          onClick={() => handleColorChange(color)}
                         >
                           <span
                             className={style.swatch__color}
@@ -214,6 +267,7 @@ export const ProductDetailsPage = () => {
                             [style['capacity--active']]:
                               capacity === productDetail.capacity,
                           })}
+                          onClick={() => handleCapacityChange(capacity)}
                         >
                           {formatCapacity(capacity)}
                         </button>
@@ -311,6 +365,10 @@ export const ProductDetailsPage = () => {
               </dl>
             </section>
           </div>
+
+          {suggested.length > 0 && (
+            <ProductSlider title="You may also like" products={suggested} />
+          )}
         </div>
       )}
     </div>
