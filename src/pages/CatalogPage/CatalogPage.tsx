@@ -184,7 +184,7 @@ export const CatalogPage: React.FC<Props> = ({ type }) => {
             Reload
           </button>
           <img
-            src="/img/product-not-found.png"
+            src="./img/product-not-found.png"
             alt="Product not found"
             className={style.error__img}
           />

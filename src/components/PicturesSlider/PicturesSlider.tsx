@@ -8,16 +8,16 @@ import 'swiper/swiper.css';
 import style from './PicturesSlider.module.scss';
 
 const BANNERS_DATA = [
-  { to: '/phones', image: '/img/banner-phones.png', category: 'phones' },
-  { to: '/tablets', image: '/img/banner-tablets.png', category: 'tablets' },
+  { to: '/phones', image: './img/banner-phones.png', category: 'phones' },
+  { to: '/tablets', image: './img/banner-tablets.png', category: 'tablets' },
   {
     to: '/accessories',
-    image: '/img/banner-accessories.png',
+    image: './img/banner-accessories.png',
     category: 'accessories',
   },
 ];
 
-const ARROW_IMG_URL = '/img/ArrowUp.png';
+const ARROW_IMG_URL = './img/ArrowUp.png';
 
 export const PicturesSlider = () => {
   const [activeIndex, setActiveIndex] = useState(0);

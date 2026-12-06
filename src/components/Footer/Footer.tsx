@@ -21,7 +21,7 @@ export const Footer = () => {
       <div className={style.container}>
         <Link to="/" className={style.logo}>
           <img
-            src="/img/Logo.svg"
+            src="./img/Logo.svg"
             alt="Nice Gadgets"
             className={style.logo__img}
           />
@@ -45,7 +45,7 @@ export const Footer = () => {
           <span className={style.backToTop__text}>Back to top</span>
           <span className={style.backToTop__arrow}>
             <img
-              src="/img/ArrowUp.png"
+              src="./img/ArrowUp.png"
               alt=""
               className={style.backToTop__img}
             />

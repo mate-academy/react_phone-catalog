@@ -34,7 +34,7 @@ export const ProductSlider: React.FC<Props> = ({ title, products }) => {
             disabled={isBeginning}
           >
             <img
-              src="/img/ArrowUp.png"
+              src="./img/ArrowUp.png"
               alt=""
               className={`${style.actions__arrow} ${style['actions__arrow--left']}`}
             />
@@ -47,7 +47,7 @@ export const ProductSlider: React.FC<Props> = ({ title, products }) => {
             disabled={isEnd}
           >
             <img
-              src="/img/ArrowUp.png"
+              src="./img/ArrowUp.png"
               alt=""
               className={`${style.actions__arrow} ${style['actions__arrow--right']}`}
             />

@@ -6,7 +6,7 @@ export const NotFoundPage = () => (
     <BackButton />
     <h2 className={style.notFound__title}>Page not found</h2>
     <img
-      src="/img/page-not-found.png"
+      src="./img/page-not-found.png"
       alt="Page Not Found"
       aria-label="Page Not Found"
     />

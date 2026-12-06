@@ -43,7 +43,7 @@ export const Pagination: React.FC<Props> = ({
         className={`${style.pagination__arrow} ${style['pagination__arrow--prev']}`}
       >
         <img
-          src="/img/ArrowUp.png"
+          src="./img/ArrowUp.png"
           alt="Previous page"
           aria-label="Previous page"
           className={`${style.pagination__img} ${style['pagination__img--prev']}`}
@@ -73,7 +73,7 @@ export const Pagination: React.FC<Props> = ({
         className={`${style.pagination__arrow} ${style['pagination__arrow--next']}`}
       >
         <img
-          src="/img/ArrowUp.png"
+          src="./img/ArrowUp.png"
           alt="Next page"
           aria-label="Next page"
           className={`${style.pagination__img} ${style['pagination__img--next']}`}

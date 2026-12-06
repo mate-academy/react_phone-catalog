@@ -26,14 +26,14 @@ export const Breadcrumbs: React.FC<Props> = ({ type, productId }) => {
     <div className={style.breadcrumbs}>
       <Link to={'/'} className={style.breadcrumbs__link}>
         <img
-          src="/img/Home.png"
+          src="./img/Home.png"
           alt="Home"
           aria-label="Home"
           className={style.breadcrumbs__img}
         />
       </Link>
       <img
-        src="/img/ArrowRight.png"
+        src="./img/ArrowRight.png"
         alt="Arrow right"
         aria-label="Arrow right"
         className={style.breadcrumbs__img}
@@ -47,7 +47,7 @@ export const Breadcrumbs: React.FC<Props> = ({ type, productId }) => {
       {productId && (
         <>
           <img
-            src="/img/ArrowRight.png"
+            src="./img/ArrowRight.png"
             alt="Arrow right"
             aria-label="Arrow right"
             className={style.breadcrumbs__img}

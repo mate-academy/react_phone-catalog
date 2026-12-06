@@ -78,8 +78,8 @@ export const ProductCard: React.FC<Props> = ({ product }) => {
           <img
             src={
               isFavorite(product.id)
-                ? '/img/heart_like.png'
-                : '/img/Favorites(Empty).png'
+                ? './img/heart_like.png'
+                : './img/Favorites(Empty).png'
             }
             alt=""
             className={style.favoriteIcon}

@@ -87,7 +87,7 @@ export const Header = () => {
       <header className={style.header}>
         <Link to="/" className={style.logo}>
           <img
-            src="/img/Logo.svg"
+            src="./img/Logo.svg"
             alt="Nice Gadgets"
             className={style.logo__img}
           />
@@ -113,7 +113,7 @@ export const Header = () => {
           >
             <div className={style.iconLink__wrapper}>
               <img
-                src="/img/Favorites(Empty).png"
+                src="./img/Favorites(Empty).png"
                 alt="Favorites"
                 className={style.iconLink__img}
               />
@@ -127,7 +127,7 @@ export const Header = () => {
           <NavLink to="/cart" className={getIconLinkClass} aria-label="Cart">
             <div className={style.iconLink__wrapper}>
               <img
-                src="/img/Cart(Empty).png"
+                src="./img/Cart(Empty).png"
                 alt="Cart"
                 className={style.iconLink__img}
               />
@@ -149,7 +149,7 @@ export const Header = () => {
           className={style.burgerButton}
         >
           <img
-            src={isMenuOpen ? '/img/Close.png' : '/img/Menu.png'}
+            src={isMenuOpen ? './img/Close.png' : './img/Menu.png'}
             alt=""
             className={style.burgerButton__img}
           />
@@ -184,7 +184,7 @@ export const Header = () => {
             >
               <div className={style.iconLink__wrapper}>
                 <img
-                  src="/img/Favorites(Empty).png"
+                  src="./img/Favorites(Empty).png"
                   alt=""
                   className={style.iconLink__img}
                 />
@@ -204,7 +204,7 @@ export const Header = () => {
             >
               <div className={style.iconLink__wrapper}>
                 <img
-                  src="/img/Cart(Empty).png"
+                  src="./img/Cart(Empty).png"
                   alt=""
                   className={style.iconLink__img}
                 />

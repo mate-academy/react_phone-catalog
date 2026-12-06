@@ -18,7 +18,7 @@ export const CartProduct: React.FC<Props> = ({ cartItem }) => {
         onClick={() => removeFromCart(cartItem.product.id)}
       >
         <img
-          src="/img/Close.png"
+          src="./img/Close.png"
           alt="Close"
           className={style.item__deleteImg}
           aria-label="Close"
@@ -52,7 +52,7 @@ export const CartProduct: React.FC<Props> = ({ cartItem }) => {
           disabled={cartItem.quantity <= 1}
         >
           <img
-            src="/img/Minus.png"
+            src="./img/Minus.png"
             alt="Decrease"
             className={`${style.item__quantityImg} ${style['item__quantityImg--decr']}`}
             aria-label="Decrease"
@@ -67,7 +67,7 @@ export const CartProduct: React.FC<Props> = ({ cartItem }) => {
           onClick={() => increaseQuantity(cartItem.product.id)}
         >
           <img
-            src="/img/Plus.png"
+            src="./img/Plus.png"
             alt="Increase"
             className={`${style.item__quantityImg} ${style['item__quantityImg--incr']}`}
             aria-label="Increase"

@@ -166,7 +166,7 @@ export const ProductDetailsPage = () => {
           </div>
           <h1 className={style.notFound__text}>Something went wrong</h1>
           <img
-            src="/img/product-not-found.png"
+            src="./img/product-not-found.png"
             alt="Product not found"
             className={style.notFound__img}
           />
@@ -180,7 +180,7 @@ export const ProductDetailsPage = () => {
           </div>
           <h1 className={style.notFound__text}>Product was not found</h1>
           <img
-            src="/img/product-not-found.png"
+            src="./img/product-not-found.png"
             alt="Product not found"
             className={style.notFound__img}
           />
@@ -312,8 +312,8 @@ export const ProductDetailsPage = () => {
                       <img
                         src={
                           isFavorite(product.id)
-                            ? '/img/heart_like.png'
-                            : '/img/Favorites(Empty).png'
+                            ? './img/heart_like.png'
+                            : './img/Favorites(Empty).png'
                         }
                         alt=""
                         className={style.buy__favIcon}

@@ -28,7 +28,7 @@ export const CartPage = () => {
         <div className={style.page__empty}>
           <h3 className={style.page__emptyTitle}>Your cart is empty</h3>
           <img
-            src="/img/cart-is-empty.png"
+            src="./img/cart-is-empty.png"
             alt="Your cart is empty"
             className={style.page__emptyImg}
           />

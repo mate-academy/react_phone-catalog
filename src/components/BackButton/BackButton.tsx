@@ -6,7 +6,7 @@ export const BackButton = () => {
 
   return (
     <button type="button" className={style.back} onClick={() => navigate(-1)}>
-      <img src="/img/ArrowUp.png" alt="Back" className={style.back__img} />
+      <img src="./img/ArrowUp.png" alt="Back" className={style.back__img} />
       <span className={style.back__text}>Back</span>
     </button>
   );
