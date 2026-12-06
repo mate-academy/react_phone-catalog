@@ -13,7 +13,7 @@ type Props = {
 export const ProductCard: React.FC<Props> = ({ product }) => {
   const hasDiscount = product.fullPrice > product.price;
   const { isFavorite, removeFromFavorites, addToFavorites } = useFavorites();
-  const { isInCart, addToCart, removeFromCart } = useCart();
+  const { isInCart, addToCart } = useCart();
 
   return (
     <article className={style.card}>
@@ -59,11 +59,7 @@ export const ProductCard: React.FC<Props> = ({ product }) => {
         <button
           type="button"
           className={style.addButton}
-          onClick={() =>
-            isInCart(product.id)
-              ? removeFromCart(product.id)
-              : addToCart(product)
-          }
+          onClick={() => isInCart(product.id) ?? addToCart(product)}
           disabled={isInCart(product.id)}
         >
           {isInCart(product.id) ? 'Added to cart' : 'Add to cart'}
