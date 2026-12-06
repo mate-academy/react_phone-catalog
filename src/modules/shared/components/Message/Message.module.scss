@@ -1,0 +1,21 @@
+@use '../../../../styles/typography' as *;
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;
+}
+
+.text {
+  @include h3;
+
+  color: var(--color-secondary);
+}

@@ -1,0 +1,40 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.list {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+
+.item {
+  @include small-text;
+
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+
+.home,
+.link {
+  color: var(--color-primary);
+
+  @include smooth(color);
+
+  @include hover {
+    color: var(--color-secondary);
+  }
+}
+
+.separator {
+  color: var(--color-icons);
+}
+
+.current {
+  overflow: hidden;
+  color: var(--color-secondary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
