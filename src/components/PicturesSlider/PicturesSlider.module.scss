@@ -32,22 +32,32 @@
     &--next .slider__icon {
       transform: rotate(90deg);
     }
+
+    @include on-mobile {
+      display: none;
+    }
   }
 
   &__viewport {
     flex: 1;
+    min-width: 0;
     overflow: hidden;
+    aspect-ratio: 1040 / 400;
+
+    @include on-mobile {
+      aspect-ratio: 1 / 1;
+    }
   }
 
-  &__track {
-    display: flex;
-    transition: transform 0.5s ease-in-out;
+  &__swiper,
+  &__slide {
+    height: 100%;
   }
 
   &__banner {
     display: block;
-    flex: 0 0 100%;
     width: 100%;
+    height: 100%;
     background-color: $primary-color;
   }
 

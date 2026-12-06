@@ -1,7 +1,11 @@
+import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import style from './PicturesSlider.module.scss';
-import { useEffect, useState } from 'react';
 import cn from 'classnames';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay } from 'swiper/modules';
+import type { Swiper as SwiperType } from 'swiper';
+import 'swiper/swiper.css';
+import style from './PicturesSlider.module.scss';
 
 const BANNERS_DATA = [
   { to: '/phones', image: '/img/banner-phones.png', category: 'phones' },
@@ -17,22 +21,15 @@ const ARROW_IMG_URL = '/img/ArrowUp.png';
 
 export const PicturesSlider = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+  const swiperRef = useRef<SwiperType | null>(null);
 
   const handleNext = () => {
-    setActiveIndex(prev => (prev + 1) % BANNERS_DATA.length);
+    swiperRef.current?.slideNext();
   };
 
   const handlePrev = () => {
-    setActiveIndex(
-      prev => (prev - 1 + BANNERS_DATA.length) % BANNERS_DATA.length,
-    );
+    swiperRef.current?.slidePrev();
   };
-
-  useEffect(() => {
-    const timer = setInterval(handleNext, 5000);
-
-    return () => clearInterval(timer);
-  }, [activeIndex]);
 
   return (
     <section className={style.slider}>
@@ -50,24 +47,32 @@ export const PicturesSlider = () => {
         </button>
 
         <div className={style.slider__viewport}>
-          <div
-            className={style.slider__track}
-            style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+          <Swiper
+            className={style.slider__swiper}
+            modules={[Autoplay]}
+            loop
+            speed={500}
+            autoplay={{ delay: 5000, disableOnInteraction: false }}
+            onSwiper={swiper => {
+              swiperRef.current = swiper;
+            }}
+            onSlideChange={swiper => setActiveIndex(swiper.realIndex)}
           >
             {BANNERS_DATA.map(banner => (
-              <Link
-                to={banner.to}
-                className={style.slider__banner}
+              <SwiperSlide
                 key={banner.category}
+                className={style.slider__slide}
               >
-                <img
-                  src={banner.image}
-                  alt="Banner"
-                  className={style.slider__img}
-                />
-              </Link>
+                <Link to={banner.to} className={style.slider__banner}>
+                  <img
+                    src={banner.image}
+                    alt="Banner"
+                    className={style.slider__img}
+                  />
+                </Link>
+              </SwiperSlide>
             ))}
-          </div>
+          </Swiper>
         </div>
 
         <button
@@ -90,7 +95,7 @@ export const PicturesSlider = () => {
               key={banner.category}
               type="button"
               aria-label={`Slide ${index + 1}`}
-              onClick={() => setActiveIndex(index)}
+              onClick={() => swiperRef.current?.slideToLoop(index)}
               className={cn(style.slider__dot, {
                 [style['slider__dot--active']]: index === activeIndex,
               })}

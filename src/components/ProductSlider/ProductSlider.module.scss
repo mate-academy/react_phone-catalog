@@ -5,6 +5,14 @@
   margin-bottom: 24px;
   padding-top: 80px;
 
+  @include on-tablet {
+    padding-top: 64px;
+  }
+
+  @include on-mobile {
+    padding-top: 56px;
+  }
+
   &__title {
     font-size: $h2-font-size;
     font-weight: $h2-font-weight;
@@ -59,10 +67,18 @@
   width: 100%;
   overflow: hidden;
   padding-bottom: 80px;
+
+  @include on-tablet {
+    padding-bottom: 64px;
+  }
+
+  @include on-mobile {
+    padding-bottom: 56px;
+  }
 }
 
-.container {
+.slide {
   display: flex;
-  gap: 16px;
-  transition: transform 0.7s cubic-bezier(.32,-0.01,.45,.99);
+  width: 272px;
+  height: auto;
 }
