@@ -4,12 +4,23 @@
   line-height: $h2-line-height;
   letter-spacing: $h2-letter-spacing;
   color: $primary-color;
+
+  @include on-mobile {
+    font-size: $h3-font-size;
+    font-weight: $h3-font-weight;
+    line-height: $h3-line-height;
+  }
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+
+  @include on-mobile {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
 }
 
 .card {

@@ -6,7 +6,7 @@ import { getProducts } from '../../utils/api';
 import style from './CatalogPage.module.scss';
 import { Loader } from '../../components/Loader';
 import { Breadcrumbs } from '../../components/Breadcrumbs';
-import { useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { Sort } from '../../types/Sort';
 import { Pagination } from '../../components/Pagination';
 
@@ -38,6 +38,7 @@ export const CatalogPage: React.FC<Props> = ({ type }) => {
   const currentSort = searchParams.get('sort') || Sort.age;
   const currentPerPage = searchParams.get('perPage') || 'all';
   const currentPage = Number(searchParams.get('page')) || 1;
+  const navigate = useNavigate();
 
   useEffect(() => {
     getProducts()
@@ -171,6 +172,28 @@ export const CatalogPage: React.FC<Props> = ({ type }) => {
       {isLoading && <Loader />}
 
       {!isLoading && !hasError && <ProductsList products={visibleProducts} />}
+
+      {hasError && !isLoading && (
+        <div className={style.error}>
+          <h1 className={style.error__text}>Something went wrong</h1>
+          <button
+            type="button"
+            className={style.error__button}
+            onClick={() => navigate(0)}
+          >
+            Reload
+          </button>
+          <img
+            src="/img/product-not-found.png"
+            alt="Product not found"
+            className={style.error__img}
+          />
+        </div>
+      )}
+
+      {sortedProducts.length === 0 && !hasError && !isLoading && (
+        <h2>{`There are no ${type} yet`}</h2>
+      )}
 
       <Pagination
         total={sortedProducts.length}

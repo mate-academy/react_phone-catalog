@@ -9,6 +9,10 @@
     flex-direction: column;
     gap: 8px;
     padding-bottom: 40px;
+
+    @include on-mobile {
+      padding-bottom: 32px;
+    }
   }
 
   &__title {
@@ -17,6 +21,11 @@
     line-height: $h1-line-height;
     letter-spacing: $h1-letter-spacing;
     color: $primary-color;
+
+    @include on-mobile {
+      font-size: $h2-font-size;
+      line-height: $h2-line-height;
+    }
   }
 
   &__models {
@@ -37,6 +46,11 @@
     display: flex;
     flex-direction: column;
     gap: 4px;
+
+    @include on-mobile {
+      flex: 1;
+      min-width: 0;
+    }
   }
 
   &__label {
@@ -77,10 +91,41 @@
 
     &--sort {
       width: 176px;
+
+      @include on-mobile {
+        width: 100%;
+      }
     }
 
     &--items {
       width: 128px;
+
+      @include on-mobile {
+        width: 100%;
+      }
     }
+  }
+}
+
+.error {
+  &__button {
+    text-align: center;
+    background-color: $primary-color;
+    width: 60px;
+    height: 41px;
+    color: $white-color;
+    font-size: $btn-font-size;
+    line-height: $btn-line-height;
+    font-weight: $btn-font-weight;
+    letter-spacing: $btn-letter-spacing;
+    border-radius: 10px;
+  }
+
+  &__text {
+    font-size: $bt-font-size;
+    font-weight: 700;
+    line-height: $bt-line-height;
+    letter-spacing: $bt-letter-spacing;
+    color: $primary-color;
   }
 }

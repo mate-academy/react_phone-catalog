@@ -9,6 +9,10 @@
     gap: 8px;
     flex-direction: column;
     padding-bottom: 40px;
+
+    @include on-mobile {
+      padding-bottom: 32px;
+    }
   }
 
   &__title {
@@ -17,6 +21,11 @@
     line-height: $h1-line-height;
     letter-spacing: $h1-letter-spacing;
     color: $primary-color;
+
+    @include on-mobile {
+      font-size: $h2-font-size;
+      line-height: $h2-line-height;
+    }
   }
 
   &__items {

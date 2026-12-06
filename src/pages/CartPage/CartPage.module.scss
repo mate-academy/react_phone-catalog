@@ -15,6 +15,11 @@
     letter-spacing: $h1-letter-spacing;
     color: $primary-color;
     margin-bottom: 32px;
+
+    @include on-mobile {
+      font-size: $h2-font-size;
+      line-height: $h2-line-height;
+    }
   }
 
   &__content {
