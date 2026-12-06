@@ -1,0 +1,38 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/typography' as *;
+
+.page {
+  @include container;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 24px;
+
+  @include on-desktop {
+    padding-top: 40px;
+  }
+}
+
+.title {
+  @include h1;
+
+  margin-bottom: 16px;
+}
+
+.content {
+  display: grid;
+  gap: 32px;
+  align-items: start;
+
+  @include on-desktop {
+    grid-template-columns: 1fr 368px;
+    gap: 16px;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
