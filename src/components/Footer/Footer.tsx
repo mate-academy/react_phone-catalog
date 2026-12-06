@@ -22,7 +22,7 @@ export const Footer = () => {
         <Link to="/" className={style.logo}>
           <img
             src="/img/Logo.svg"
-            alt="Nice Gadets"
+            alt="Nice Gadgets"
             className={style.logo__img}
           />
         </Link>
