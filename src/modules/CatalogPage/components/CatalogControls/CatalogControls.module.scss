@@ -1,0 +1,18 @@
+@use '../../../../styles/mixins' as *;
+
+.controls {
+  display: flex;
+  gap: 16px;
+}
+
+.sort {
+  width: 136px;
+
+  @include on-tablet {
+    width: 187px;
+  }
+}
+
+.perPage {
+  width: 136px;
+}
