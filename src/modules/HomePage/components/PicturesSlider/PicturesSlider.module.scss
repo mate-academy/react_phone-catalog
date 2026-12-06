@@ -1,0 +1,188 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.main {
+  display: flex;
+  gap: 16px;
+  height: 320px;
+
+  @include on-tablet {
+    height: 189px;
+  }
+
+  @include on-desktop {
+    height: 400px;
+  }
+}
+
+.arrow {
+  @include reset-button;
+  @include smooth(border-color, background-color);
+
+  display: none;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  color: var(--color-primary);
+  background-color: var(--color-control-bg);
+  border: 1px solid var(--color-control-border);
+
+  @include on-tablet {
+    display: flex;
+  }
+
+  @include hover {
+    background-color: var(--color-control-hover-bg);
+    border-color: var(--color-control-hover-border);
+  }
+}
+
+.viewport {
+  flex-grow: 1;
+  overflow: hidden;
+
+  @include on-mobile-only {
+    margin: 0 -16px;
+  }
+}
+
+.track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  overflow: hidden;
+  color: #fff;
+
+  @include on-tablet {
+    flex-direction: row;
+    align-items: center;
+    padding: 24px 32px;
+  }
+
+  @include on-desktop {
+    padding: 48px 64px;
+  }
+}
+
+.violet {
+  background: linear-gradient(135deg, #1a1530 0%, #4d2a8a 60%, #905bff 100%);
+}
+
+.ocean {
+  background: linear-gradient(135deg, #0b2239 0%, #135c7a 55%, #3ac0c7 100%);
+}
+
+.sunset {
+  background: linear-gradient(135deg, #3a1020 0%, #a3324a 55%, #f6a15b 100%);
+}
+
+.info {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  max-width: 320px;
+
+  @include on-desktop {
+    gap: 16px;
+    max-width: 400px;
+  }
+}
+
+.title {
+  @include h2;
+
+  @include on-desktop {
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+.subtitle {
+  @include body-text;
+
+  opacity: 0.8;
+}
+
+.orderLink {
+  @include uppercase;
+  @include smooth(background-color, color);
+
+  margin-top: 8px;
+  padding: 12px 24px;
+  color: #fff;
+  border: 1px solid #fff;
+
+  @include hover {
+    color: #313237;
+    background-color: #fff;
+  }
+}
+
+.imageLink {
+  position: absolute;
+  right: 24px;
+  bottom: 0;
+  height: 52%;
+  overflow: hidden;
+
+  @include on-tablet {
+    position: static;
+    height: 100%;
+  }
+}
+
+.image {
+  @include smooth(transform);
+
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+
+  .imageLink:hover & {
+    transform: scale(1.1);
+  }
+}
+
+.dashes {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.dashButton {
+  @include reset-button;
+
+  display: flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 2px;
+}
+
+.dash {
+  @include smooth(background-color);
+
+  display: block;
+  width: 14px;
+  height: 4px;
+  background-color: var(--color-elements);
+}
+
+.dashActive {
+  background-color: var(--color-primary);
+}
