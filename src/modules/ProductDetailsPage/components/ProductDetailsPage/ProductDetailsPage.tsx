@@ -45,6 +45,10 @@ export const ProductDetailsPage = () => {
   const isWaitingForCurrentProduct = processedProductId !== productId;
 
   useEffect(() => {
+    document.title = `${productDetails?.name || 'Page not found'} | Nice Gadgets`;
+  }, [productDetails]);
+
+  useEffect(() => {
     const loadGoods = async () => {
       const products = await getAll();
 

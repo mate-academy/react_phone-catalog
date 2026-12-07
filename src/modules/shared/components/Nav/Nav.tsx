@@ -3,7 +3,7 @@ import styles from './Nav.module.scss';
 import { useContext, useMemo } from 'react';
 import { CartContext } from '../../../../contexts/CartContext';
 import { getTotalItems } from '../../../../utils/getTotalItems';
-import { FavouritesContext } from '../../../../contexts/FavouritesContext';
+import { FavoritesContext } from '../../../../contexts/FavoritesContext';
 import classNames from 'classnames';
 
 type Props = {
@@ -13,7 +13,7 @@ type Props = {
 
 export const Nav: React.FC<Props> = ({ isMenuOpen, closeMenu }) => {
   const { cartItems } = useContext(CartContext);
-  const { favouritesGoods } = useContext(FavouritesContext);
+  const { favoritesGoods } = useContext(FavoritesContext);
 
   const totalCartItems = useMemo(() => {
     return getTotalItems(cartItems);
@@ -73,10 +73,10 @@ export const Nav: React.FC<Props> = ({ isMenuOpen, closeMenu }) => {
           onClick={closeMenu}
         >
           <div className={styles.icon_container}>
-            <div className={styles.icon_favourites}></div>
+            <div className={styles.icon_favorites}></div>
 
-            {!!favouritesGoods.length && (
-              <div className={styles.quantity}>{favouritesGoods.length}</div>
+            {!!favoritesGoods.length && (
+              <div className={styles.quantity}>{favoritesGoods.length}</div>
             )}
           </div>
         </NavLink>

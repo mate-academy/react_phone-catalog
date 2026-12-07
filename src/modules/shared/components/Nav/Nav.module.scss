@@ -164,7 +164,7 @@
   position: relative;
 }
 
-.icon_favourites {
+.icon_favorites {
   @include icon-properties;
 
   background-image: url(/public/img/icons/heart.svg);
@@ -191,6 +191,4 @@
   font-size: 9px;
   line-height: 11px;
   color: white;
-
-  // display: none;
 }

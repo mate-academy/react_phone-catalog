@@ -9,6 +9,7 @@ import { FavoritesPage } from './modules/FavoritesPage/components/FavoritesPage'
 import { CartPage } from './modules/CartPage/components/CartPage';
 import { ScrollToTop } from './modules/shared/components/ScrollToTop';
 import { useEffect } from 'react';
+import { PageTitle } from './modules/shared/components/PageTitle';
 
 export const Root = () => {
   useEffect(() => {
@@ -22,6 +23,7 @@ export const Root = () => {
   return (
     <HashRouter>
       <ScrollToTop />
+      <PageTitle />
 
       <Routes>
         <Route path="/" element={<App />}>

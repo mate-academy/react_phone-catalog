@@ -3,12 +3,12 @@ import './App.scss';
 import { Header } from './modules/shared/components/Header';
 import { Footer } from './modules/shared/components/Footer';
 import { CartProvider } from './contexts/CartContext';
-import { FavouritesProvider } from './contexts/FavouritesContext';
+import { FavoritesProvider } from './contexts/FavoritesContext';
 
 export const App = () => (
   <div className="app">
     <CartProvider>
-      <FavouritesProvider>
+      <FavoritesProvider>
         <Header />
 
         <main className="app_container">
@@ -16,7 +16,7 @@ export const App = () => (
         </main>
 
         <Footer />
-      </FavouritesProvider>
+      </FavoritesProvider>
     </CartProvider>
   </div>
 );

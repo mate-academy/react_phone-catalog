@@ -22,7 +22,7 @@
   @include cards-container;
 }
 
-.empty_favourites_message {
+.empty_favorites_message {
   @include state-message;
 
   padding-top: 30px;
