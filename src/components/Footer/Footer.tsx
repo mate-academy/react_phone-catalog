@@ -36,7 +36,12 @@ export const Footer = () => {
         <ul className={style.list}>
           {FOOTER_LINKS.map(({ link, label }) => (
             <li key={link}>
-              <a href={link} className={style.list__link}>
+              <a
+                href={link}
+                className={style.list__link}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {label}
               </a>
             </li>
