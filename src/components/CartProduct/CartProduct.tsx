@@ -30,7 +30,7 @@ export const CartProduct: React.FC<Props> = ({ cartItem }) => {
         className={style.item__product}
       >
         <img
-          src={`/${cartItem.product.image}`}
+          src={`./${cartItem.product.image}`}
           alt="Product"
           className={style.item__productImg}
           aria-label="Product Image"

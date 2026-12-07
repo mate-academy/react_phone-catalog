@@ -210,7 +210,7 @@ export const ProductDetailsPage = () => {
                   onClick={() => setSelectedImage(index)}
                 >
                   <img
-                    src={`/${image}`}
+                    src={`./${image}`}
                     alt=""
                     className={style.itemDetail__img}
                   />
@@ -220,7 +220,7 @@ export const ProductDetailsPage = () => {
 
             <div className={style.itemDetail__photo}>
               <img
-                src={`/${productDetail.images[selectedImage]}`}
+                src={`./${productDetail.images[selectedImage]}`}
                 alt={productDetail.name}
                 className={style.itemDetail__photoImg}
               />
