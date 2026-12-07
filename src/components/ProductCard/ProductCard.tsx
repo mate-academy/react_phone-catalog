@@ -8,10 +8,14 @@ import { useCart } from '../../context/CartContext';
 
 type Props = {
   product: Product;
+  showDiscount?: boolean;
 };
 
-export const ProductCard: React.FC<Props> = ({ product }) => {
-  const hasDiscount = product.fullPrice > product.price;
+export const ProductCard: React.FC<Props> = ({
+  product,
+  showDiscount = true,
+}) => {
+  const hasDiscount = showDiscount && product.fullPrice > product.price;
   const { isFavorite, removeFromFavorites, addToFavorites } = useFavorites();
   const { isInCart, addToCart } = useCart();
 
@@ -30,8 +34,16 @@ export const ProductCard: React.FC<Props> = ({ product }) => {
       </Link>
 
       <div className={style.prices}>
-        <span className={style.price}>${product.price}</span>
-        {hasDiscount && (
+        {showDiscount ? (
+          <>
+            <span className={style.price}>${product.price}</span>
+            {hasDiscount && (
+              <span className={style.fullPrice__discount}>
+                ${product.fullPrice}
+              </span>
+            )}
+          </>
+        ) : (
           <span className={style.fullPrice}>${product.fullPrice}</span>
         )}
       </div>

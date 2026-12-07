@@ -70,10 +70,15 @@
 
 .fullPrice {
   font-size: $h3-font-size;
-  font-weight: 500;
+  font-weight: $h3-font-weight;
   line-height: $h3-line-height;
-  color: $secondary-color;
-  text-decoration: line-through;
+  color: $primary-color;
+
+  &__discount {
+    color: $secondary-color;
+    text-decoration: line-through;
+    font-weight: 500;
+  }
 }
 
 .divider {

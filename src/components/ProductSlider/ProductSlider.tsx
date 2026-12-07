@@ -9,9 +9,14 @@ import { ProductCard } from '../ProductCard';
 type Props = {
   title: string;
   products: Product[];
+  showDiscount?: boolean;
 };
 
-export const ProductSlider: React.FC<Props> = ({ title, products }) => {
+export const ProductSlider: React.FC<Props> = ({
+  title,
+  products,
+  showDiscount = true,
+}) => {
   const swiperRef = useRef<SwiperType | null>(null);
   const [isBeginning, setIsBeginning] = useState(true);
   const [isEnd, setIsEnd] = useState(false);
@@ -67,7 +72,7 @@ export const ProductSlider: React.FC<Props> = ({ title, products }) => {
         >
           {products.map(product => (
             <SwiperSlide key={product.id} className={style.slide}>
-              <ProductCard product={product} />
+              <ProductCard product={product} showDiscount={showDiscount} />
             </SwiperSlide>
           ))}
         </Swiper>

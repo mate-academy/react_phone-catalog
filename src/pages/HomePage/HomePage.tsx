@@ -23,10 +23,7 @@ export const HomePage = () => {
   }, []);
 
   const brandNewProducts = useMemo(
-    () =>
-      products
-        .filter(product => product.price === product.fullPrice)
-        .sort((product1, product2) => product2.year - product1.year),
+    () => products.sort((product1, product2) => product2.year - product1.year),
     [products],
   );
   const hotPricesProducts = useMemo(
@@ -59,6 +56,7 @@ export const HomePage = () => {
         <ProductSlider
           title={BRAND_NEW_MODELS_TITLE}
           products={brandNewProducts}
+          showDiscount={false}
         />
       )}
       <ShopByCategory products={products} />
