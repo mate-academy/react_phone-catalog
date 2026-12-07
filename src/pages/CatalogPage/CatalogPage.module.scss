@@ -67,6 +67,8 @@
     padding: 0 36px 0 12px;
     appearance: none;
     background-color: $white-color;
+    -webkit-appearance: none;
+    -moz-appearance: none;
     background-image: url('/img/ArrowDown.png');
     background-size: 16px;
     background-repeat: no-repeat;
