@@ -1,0 +1,88 @@
+@use 'globalVariables.scss' as *;
+@use './globalColors.scss' as *;
+@use './globalTextStyles.scss' as *;
+
+@mixin on-tablet {
+  @media (max-width: 1200px) {
+    @content;
+  }
+}
+
+@mixin on-mobile {
+  @media (max-width: 640px) {
+    @content;
+  }
+}
+
+@mixin hover($propety, $toValue) {
+  transition: #{$propety} 0.3s;
+
+  &:hover {
+    #{$propety}: $toValue;
+  }
+}
+
+@mixin hover-undeline($color: $primary-color, $height: 3px) {
+  &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: $height;
+      background-color: $color;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform $transition-base-duration cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    &:not(&--active):hover {
+      color: $color;
+
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+
+    &--active {
+      color: $color;
+      transition: none;
+
+      &::after {
+        transform: scaleX(1);
+        transition: none;
+      }
+    }
+}
+
+@mixin page-grid {
+  --columns: 24;
+
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  column-gap: 16px;
+
+  @include on-tablet {
+    --columns: 12;
+  }
+
+  @include on-mobile {
+    --columns: 4;
+  }
+}
+
+@mixin page-container {
+  --padding: 32px;
+
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: var(--padding);
+
+  @include on-tablet {
+    --padding: 24px;
+  }
+
+  @include on-mobile {
+    --padding: 16px;
+  }
+}

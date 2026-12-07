@@ -1,0 +1,132 @@
+.catalog {
+  @include page-container;
+
+  padding-top: 24px;
+  padding-bottom: 80px;
+
+  &__titles {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 40px;
+
+    @include on-mobile {
+      padding-bottom: 32px;
+    }
+  }
+
+  &__title {
+    font-size: $h1-font-size;
+    font-weight: $h1-font-weight;
+    line-height: $h1-line-height;
+    letter-spacing: $h1-letter-spacing;
+    color: $primary-color;
+
+    @include on-mobile {
+      font-size: $h2-font-size;
+      line-height: $h2-line-height;
+    }
+  }
+
+  &__models {
+    font-size: $bt-font-size;
+    font-weight: $bt-font-weight;
+    line-height: $bt-line-height;
+    letter-spacing: $bt-letter-spacing;
+    color: $secondary-color;
+  }
+
+  &__filters {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  &__filter {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @include on-mobile {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  &__label {
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    letter-spacing: $st-letter-spacing;
+    line-height: $st-line-height;
+    color: $secondary-color;
+  }
+
+  &__select {
+    display: block;
+    box-sizing: border-box;
+    height: 40px;
+    padding: 0 36px 0 12px;
+    appearance: none;
+    background-color: $white-color;
+    background-image: url('/img/ArrowDown.png');
+    background-size: 16px;
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    border: 1px solid $icons-color;
+    font-size: $btn-font-size;
+    font-weight: $btn-font-weight;
+    letter-spacing: $btn-letter-spacing;
+    line-height: 38px;
+    color: $primary-color;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.3s;
+
+    &:hover {
+      border-color: $primary-color;
+    }
+
+    &:focus {
+      border-color: $primary-color;
+    }
+
+    &--sort {
+      width: 176px;
+
+      @include on-mobile {
+        width: 100%;
+      }
+    }
+
+    &--items {
+      width: 128px;
+
+      @include on-mobile {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.error {
+  &__button {
+    text-align: center;
+    background-color: $primary-color;
+    width: 60px;
+    height: 41px;
+    color: $white-color;
+    font-size: $btn-font-size;
+    line-height: $btn-line-height;
+    font-weight: $btn-font-weight;
+    letter-spacing: $btn-letter-spacing;
+    border-radius: 10px;
+  }
+
+  &__text {
+    font-size: $bt-font-size;
+    font-weight: 700;
+    line-height: $bt-line-height;
+    letter-spacing: $bt-letter-spacing;
+    color: $primary-color;
+  }
+}

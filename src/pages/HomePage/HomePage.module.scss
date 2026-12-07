@@ -1,0 +1,22 @@
+.container {
+  @include page-container;
+}
+
+.title {
+  font-size: $h1-font-size;
+  font-weight: $h1-font-weight;
+  letter-spacing: $h1-letter-spacing;
+  line-height: $h1-line-height;
+  color: $primary-color;
+  padding: 56px 0;
+
+  @include on-tablet {
+    padding: 32px 0;
+  }
+
+  @include on-mobile {
+    padding: 24px 0;
+    font-size: $h2-font-size;
+    line-height: $h2-line-height;
+  }
+}

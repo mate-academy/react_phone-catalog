@@ -1,0 +1,237 @@
+.header {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 101;
+  align-items: stretch;
+  height: 64px;
+  width: auto;
+  border-bottom: 1px solid $elements-color;
+  background-color: $background-color;
+
+  @include on-tablet {
+    height: 48px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  padding: 18px 24px;
+  flex-shrink: 0;
+
+  &__img {
+    display: block;
+    height: 28px;
+    width: auto;
+
+    @include on-tablet {
+      height: 22px;
+      width: auto;
+    }
+  }
+
+  @include on-tablet {
+    padding: 13px 16px;
+  }
+}
+
+.nav {
+  display: flex;
+  align-self: stretch;
+  margin-left: 24px;
+
+  &__list {
+    display: flex;
+    align-items: stretch;
+    gap: 64px;
+
+    @include on-tablet {
+      gap: 32px;
+    }
+  }
+
+  &__link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: $uc-font-size;
+    line-height: $uc-line-height;
+    letter-spacing: $uc-letter-spacing;
+    font-weight: $uc-font-weight;
+    color: $secondary-color;
+    transition: $transition-base-behavior $transition-base-duration;
+
+    @include hover-undeline;
+
+    @include on-mobile {
+      padding-bottom: 8px;
+    }
+  }
+
+  @include on-tablet {
+    margin-left: 16px;
+  }
+
+  @include on-mobile {
+    display: none;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: stretch;
+  margin-left: auto;
+  border-left: 1px solid $elements-color;
+  flex-shrink: 0;
+
+  @include on-mobile {
+    display: none;
+  }
+}
+
+.iconLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid $elements-color;
+  padding: 24px;
+
+  @include hover-undeline;
+
+  &:last-child {
+    border-right: none;
+  }
+
+  &__wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__img {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+
+  &__badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 14px;
+    height: 14px;
+    padding: 0 3px;
+
+    font-size: 9px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: $white-color;
+
+    background-color: #EB5757;
+    border: 1px solid $white-color;
+    border-radius: 50%;
+  }
+
+  @include on-tablet {
+    padding: 16px;
+  }
+}
+
+.burgerButton {
+  display: none;
+
+  @include on-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    width: 48px;
+    height: 48px;
+    border-left: 1px solid $elements-color;
+    cursor: pointer;
+  }
+
+  &__img {
+    height: 16px;
+    width: 16px;
+  }
+}
+
+.mobileMenu {
+  position: fixed;
+  inset: 48px 0 0;
+  z-index: 100;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+  background-color: $background-color;
+
+  @include on-mobile {
+    display: flex;
+  }
+
+  &__nav {
+    padding: 24px 16px 0;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    position: relative;
+    display: block;
+    padding: 8px 0;
+    font-size: $uc-font-size;
+    font-weight: $uc-font-weight;
+    line-height: $uc-line-height;
+    letter-spacing: $uc-letter-spacing;
+    color: $secondary-color;
+    transition: $transition-base-behavior $transition-base-duration;
+
+    @include hover-undeline($height: 2px);
+  }
+
+  &__tabs {
+    display: flex;
+    flex-shrink: 0;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+    border-top: 1px solid $elements-color;
+  }
+
+  &__tab {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 63px;
+    border-bottom: 2px solid transparent;
+    transition: border-color $transition-base-duration;
+
+    & + & {
+      border-left: 1px solid $elements-color;
+    }
+
+    &--active {
+      border-bottom-color: $primary-color;
+    }
+  }
+}

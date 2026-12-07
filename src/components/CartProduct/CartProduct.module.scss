@@ -1,0 +1,159 @@
+.item {
+  display: flex;
+  border: 1px solid $elements-color;
+  height: 128px;
+  width: 100%;
+  align-items: center;
+
+  @include on-mobile {
+    display: grid;
+    grid-template-columns: 16px 80px 1fr;
+    grid-template-rows: auto auto;
+    gap: 16px;
+    height: auto;
+    padding: 16px;
+  }
+
+  &__product {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+
+    @include on-mobile {
+      grid-column: 2;
+      grid-row: 1;
+    }
+  }
+
+  &__productImg {
+    width: 66px;
+    height: 66px;
+    object-fit: contain;
+  }
+
+  &__delete {
+    display: flex;
+    align-items: center;
+    width: 16px;
+    height: 16px;
+    margin: 0 24px;
+    cursor: pointer;
+
+    @include on-tablet {
+      margin: 0 16px;
+    }
+
+    @include on-mobile {
+      margin: 0;
+      grid-column: 1;
+      grid-row: 1;
+    }
+  }
+
+  &__deleteImg {
+    opacity: 0.5;
+    transition: opacity 0.3s ease-in-out;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+
+  &__title {
+    flex: 1;
+    margin: 0 24px;
+
+    @include on-tablet {
+      margin: 0 16px;
+    }
+
+    @include on-mobile {
+      margin: 0;
+      grid-column: 3;
+      grid-row: 1;
+    }
+  }
+
+  &__titleText {
+    font-size: $bt-font-size;
+    font-weight: $bt-font-weight;
+    line-height: $bt-line-height;
+    letter-spacing: $bt-letter-spacing;
+    color: $primary-color;
+  }
+
+  &__quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 96px;
+    height: 32px;
+
+    @include on-mobile {
+      grid-column: 1 / span 2;
+      grid-row: 2;
+    }
+  }
+
+  &__quantityButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid $icons-color;
+    cursor: pointer;
+    transition: border-color 0.3s ease-in-out;
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    &:hover:not(:disabled) {
+      border-color: $primary-color;
+    }
+  }
+
+  &__quantityImg {
+    width: 16px;
+    height: 16px;
+  }
+
+  &__quantityText {
+    font-size: $bt-font-size;
+    font-weight: 600;
+    letter-spacing: $bt-letter-spacing;
+    line-height: $bt-line-height;
+  }
+
+  &__price {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    width: 80px;
+    height: 31px;
+    margin: 0 24px;
+
+    @include on-tablet {
+      margin: 0 16px;
+    }
+
+    @include on-mobile {
+      margin: 0;
+      width: auto;
+      grid-column: 3;
+      grid-row: 2;
+      justify-self: end;
+    }
+  }
+
+  &__priceText {
+    font-size: $h3-font-size;
+    font-weight: $h3-font-weight;
+    line-height: 140%;
+    letter-spacing: $h3-letter-spacing;
+  }
+}

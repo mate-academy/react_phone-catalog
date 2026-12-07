@@ -1,0 +1,90 @@
+.footer {
+  border-top: 1px solid $elements-color;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  padding: 32px 0;
+
+  @include page-container;
+
+  @include on-mobile {
+    grid-auto-rows: auto;
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+    padding: 32px 16px;
+  }
+}
+
+.logo {
+  justify-self: start;
+
+  @include on-mobile {
+    justify-self: start;
+  }
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+
+  &__link {
+    font-size: $uc-font-size;
+    font-weight: $uc-font-weight;
+    letter-spacing: $uc-letter-spacing;
+    color: $secondary-color;
+
+    @include hover(color, $primary-color)
+  }
+
+  @include on-mobile {
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+  }
+}
+
+.backToTop {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  font-size: $st-font-size;
+  font-weight: $st-font-weight;
+  line-height: $st-line-height;
+  letter-spacing: $st-letter-spacing;
+  color: $secondary-color;
+  transition: $transition-base-behavior $transition-base-duration;
+
+  @include on-mobile {
+    justify-self: center;
+  }
+
+  &__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid $icons-color;
+    transition: border-color $transition-base-duration;
+  }
+
+  &__img {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+
+  &:hover {
+    color: $primary-color;
+  }
+
+  &:hover &__arrow {
+    border-color: $primary-color;
+  }
+}
+

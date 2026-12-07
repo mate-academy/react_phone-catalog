@@ -1,0 +1,97 @@
+.slider {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+
+  &__main {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    width: 100%;
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    flex-shrink: 0;
+    border: 1px solid $icons-color;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+
+    &:hover {
+      border-color: $primary-color;
+    }
+
+    &--prev .slider__icon {
+      transform: rotate(-90deg);
+    }
+
+    &--next .slider__icon {
+      transform: rotate(90deg);
+    }
+
+    @include on-mobile {
+      display: none;
+    }
+  }
+
+  &__viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 1040 / 400;
+
+    @include on-mobile {
+      aspect-ratio: 1 / 1;
+    }
+  }
+
+  &__swiper,
+  &__slide {
+    height: 100%;
+  }
+
+  &__banner {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: $primary-color;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__dots {
+    display: flex;
+    justify-content: center;
+  }
+
+  &__dot {
+    width: 14px;
+    height: 4px;
+    background-color: $elements-color;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: $primary-color;
+    }
+
+    &--active {
+      background-color: $primary-color;
+    }
+  }
+}
+
+.container {
+  display: flex;
+  gap: 14px;
+  padding: 14px 0;
+}

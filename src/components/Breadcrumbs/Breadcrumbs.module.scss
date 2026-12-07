@@ -1,0 +1,37 @@
+.breadcrumbs {
+  display: flex;
+  gap: 8px;
+  padding-bottom: 40px;
+  align-items: center;
+
+  @include on-mobile {
+    padding-bottom: 24px;
+  }
+
+  &__text {
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    letter-spacing: $st-letter-spacing;
+    line-height: 16px;
+    height: 16px;
+    color: $primary-color;
+    display: block;
+    transform: translateY(1px);
+  }
+
+  &__productText {
+    font-size: $st-font-size;
+    font-weight: $st-font-weight;
+    line-height: $st-line-height;
+    letter-spacing: $st-letter-spacing;
+    color: $secondary-color;
+    display: block;
+    transform: translateY(1px);
+  }
+
+  &__img {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+}
