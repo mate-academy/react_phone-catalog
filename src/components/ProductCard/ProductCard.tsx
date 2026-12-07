@@ -59,7 +59,11 @@ export const ProductCard: React.FC<Props> = ({ product }) => {
         <button
           type="button"
           className={style.addButton}
-          onClick={() => isInCart(product.id) ?? addToCart(product)}
+          onClick={() => {
+            if (!isInCart(product.id)) {
+              addToCart(product);
+            }
+          }}
           disabled={isInCart(product.id)}
         >
           {isInCart(product.id) ? 'Added to cart' : 'Add to cart'}
