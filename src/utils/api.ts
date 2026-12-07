@@ -2,7 +2,7 @@ import { Category } from '../types/Category';
 import { Product } from '../types/Product';
 import { ProductDetails } from '../types/ProductDetails';
 
-const API_URL = '/api';
+const API_URL = './api';
 
 function wait(delay: number) {
   return new Promise(resolve => setTimeout(resolve, delay));
