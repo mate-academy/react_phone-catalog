@@ -7,8 +7,14 @@ const FOOTER_LINKS = [
     link: 'https://github.com/denys-venzyk/react_phone-catalog',
     label: 'GITHUB',
   },
-  { link: '#', label: 'CONTACTS' },
-  { link: '', label: 'RIGHTS' },
+  {
+    link: 'https://github.com/denys-venzyk/react_phone-catalog',
+    label: 'CONTACTS',
+  },
+  {
+    link: 'https://github.com/denys-venzyk/react_phone-catalog',
+    label: 'RIGHTS',
+  },
 ];
 
 export const Footer = () => {
