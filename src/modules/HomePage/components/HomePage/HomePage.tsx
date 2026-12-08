@@ -48,7 +48,7 @@ export const HomePage = () => {
     <div>
       <h1 className={styles.hidden_title}>Product Catalog</h1>
 
-      <h1 className={styles.title}>Welcome to Nice Gadgets store!</h1>
+      <h2 className={styles.title}>Welcome to Nice Gadgets store!</h2>
 
       <div className={styles.slider}>
         <Slider />
