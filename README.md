@@ -49,7 +49,7 @@ Nice Gadgets is an educational e-commerce project that demonstrates practical fr
 
 ### Shopping Cart
 
-![Shopping Cart](screenshots/cart.png)
+![Shopping Cart](screenshots/cart%20%282%29.png)
 
 ### Favorites
 
