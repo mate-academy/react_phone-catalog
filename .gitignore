@@ -13,3 +13,7 @@ raw_reports
 reports
 cypress/screenshots
 cypress/videos
+# Environment variables
+.env
+.env.*
+!.env.example
