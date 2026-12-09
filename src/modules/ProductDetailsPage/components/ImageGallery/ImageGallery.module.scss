@@ -1,0 +1,87 @@
+@use '../../../../styles/mixins' as *;
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @include on-tablet {
+    flex-direction: row-reverse;
+  }
+}
+
+.main {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  max-height: 464px;
+
+  @include on-tablet {
+    max-height: 288px;
+  }
+
+  @include on-desktop {
+    max-height: 464px;
+  }
+}
+
+.mainImage {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.thumbs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+
+  @include on-tablet {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  @include on-desktop {
+    gap: 16px;
+  }
+}
+
+.thumb {
+  @include reset-button;
+  @include smooth(border-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  padding: 4px;
+  background-color: #fff;
+  border: 1px solid var(--color-elements);
+
+  @include on-tablet {
+    width: 35px;
+    height: 35px;
+  }
+
+  @include on-desktop {
+    width: 80px;
+    height: 80px;
+    padding: 8px;
+  }
+
+  @include hover {
+    border-color: var(--color-icons);
+  }
+}
+
+.thumbActive,
+.thumbActive:hover {
+  border-color: var(--color-selected);
+}
+
+.thumbImage {
+  max-height: 100%;
+  object-fit: contain;
+}

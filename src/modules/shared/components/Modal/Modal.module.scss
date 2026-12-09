@@ -1,0 +1,65 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: var(--color-overlay);
+}
+
+.dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-elements);
+}
+
+.text {
+  @include h4;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.cancel,
+.confirm {
+  @include reset-button;
+  @include button-text;
+  @include smooth(background-color, border-color, box-shadow);
+
+  flex: 1;
+  height: 40px;
+  border: 1px solid var(--color-accent);
+}
+
+.cancel {
+  color: var(--color-primary);
+  background-color: transparent;
+  border-color: var(--color-icons);
+
+  @include hover {
+    background-color: var(--color-control-hover-bg);
+    border-color: var(--color-control-hover-border);
+  }
+}
+
+.confirm {
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+
+  @include hover {
+    background-color: var(--color-accent-hover);
+    box-shadow: var(--color-accent-shadow);
+  }
+}

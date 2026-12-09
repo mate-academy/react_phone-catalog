@@ -1,0 +1,31 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.error {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  padding: 64px 0;
+  text-align: center;
+}
+
+.text {
+  @include h3;
+}
+
+.button {
+  @include reset-button;
+  @include button-text;
+  @include smooth(box-shadow, background-color);
+
+  width: 160px;
+  height: 40px;
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+
+  @include hover {
+    background-color: var(--color-accent-hover);
+    box-shadow: var(--color-accent-shadow);
+  }
+}

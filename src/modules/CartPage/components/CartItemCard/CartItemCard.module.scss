@@ -1,0 +1,130 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+
+  @include on-tablet {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px;
+  }
+}
+
+.product {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+  @include on-tablet {
+    gap: 24px;
+  }
+}
+
+.remove {
+  @include reset-button;
+  @include smooth(color);
+
+  display: flex;
+  flex-shrink: 0;
+  color: var(--color-icons);
+
+  @include hover {
+    color: var(--color-primary);
+  }
+}
+
+.imageLink {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+}
+
+.image {
+  @include smooth(transform);
+
+  max-height: 100%;
+  object-fit: contain;
+
+  .imageLink:hover & {
+    transform: scale(1.1);
+  }
+}
+
+.name {
+  @include body-text;
+  @include smooth(color);
+
+  @include hover {
+    color: var(--color-secondary);
+  }
+}
+
+.controls {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  @include on-tablet {
+    gap: 42px;
+  }
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+}
+
+.quantityButton {
+  @include reset-button;
+  @include smooth(border-color, background-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: var(--color-primary);
+  background-color: var(--color-control-bg);
+  border: 1px solid var(--color-control-border);
+
+  @include hover {
+    background-color: var(--color-control-hover-bg);
+    border-color: var(--color-control-hover-border);
+  }
+
+  &:disabled,
+  &:disabled:hover {
+    color: var(--color-icons);
+    background-color: var(--color-control-disabled-bg);
+    border-color: var(--color-elements);
+    cursor: default;
+  }
+}
+
+.count {
+  @include body-text;
+
+  width: 32px;
+  text-align: center;
+}
+
+.price {
+  @include h3;
+
+  min-width: 80px;
+  text-align: right;
+}

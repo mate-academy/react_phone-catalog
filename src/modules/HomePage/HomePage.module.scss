@@ -1,0 +1,35 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/typography' as *;
+
+.page {
+  @include container;
+
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  padding-top: 24px;
+
+  @include on-tablet {
+    gap: 64px;
+    padding-top: 32px;
+  }
+
+  @include on-desktop {
+    gap: 80px;
+    padding-top: 56px;
+  }
+}
+
+.visuallyHidden {
+  @include visually-hidden;
+}
+
+.title {
+  @include h1;
+
+  margin-bottom: -32px;
+
+  @include on-desktop {
+    margin-bottom: -24px;
+  }
+}

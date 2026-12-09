@@ -1,0 +1,72 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.title {
+  @include h2;
+
+  margin-bottom: 24px;
+}
+
+.list {
+  display: grid;
+  gap: 32px;
+
+  @include on-tablet {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+}
+
+.imageBox {
+  display: block;
+  margin-bottom: 24px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.phones {
+  background-color: #6d6474;
+}
+
+.tablets {
+  background-color: #8d8d92;
+}
+
+.accessories {
+  background-color: #973d5f;
+}
+
+.image {
+  @include smooth(transform);
+
+  width: 100%;
+  height: 100%;
+  padding: 12%;
+  object-fit: contain;
+
+  .link:hover & {
+    transform: scale(1.05);
+  }
+}
+
+.name {
+  @include h4;
+  @include smooth(color);
+
+  margin-bottom: 4px;
+
+  .link:hover & {
+    color: var(--color-secondary);
+  }
+}
+
+.count {
+  @include body-text;
+
+  color: var(--color-secondary);
+}

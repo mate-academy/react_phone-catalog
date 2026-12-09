@@ -1,0 +1,56 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/typography' as *;
+
+.page {
+  @include container;
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 24px;
+
+  @include on-desktop {
+    gap: 40px;
+  }
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @include on-desktop {
+    gap: 40px;
+  }
+}
+
+.title {
+  @include h2;
+
+  margin-top: -16px;
+}
+
+.top {
+  display: grid;
+  gap: 40px;
+
+  @include on-tablet {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  @include on-desktop {
+    grid-template-columns: 560px 320px;
+    gap: 64px;
+  }
+}
+
+.info {
+  display: grid;
+  gap: 56px;
+
+  @include on-desktop {
+    grid-template-columns: 560px 1fr;
+    gap: 64px;
+  }
+}

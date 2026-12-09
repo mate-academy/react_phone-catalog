@@ -1,0 +1,40 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/typography' as *;
+
+.page {
+  @include container;
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.title {
+  @include h1;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;
+}
+
+.link {
+  @include button-text;
+  @include smooth(background-color, box-shadow);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 48px;
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+
+  @include hover {
+    background-color: var(--color-accent-hover);
+    box-shadow: var(--color-accent-shadow);
+  }
+}

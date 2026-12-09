@@ -1,0 +1,17 @@
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.button {
+  @include reset-button;
+  @include small-text;
+  @include smooth(color);
+
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  color: var(--color-secondary);
+
+  @include hover {
+    color: var(--color-primary);
+  }
+}

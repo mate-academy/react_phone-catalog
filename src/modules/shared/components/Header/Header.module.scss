@@ -1,0 +1,208 @@
+@use '../../../../styles/variables' as *;
+@use '../../../../styles/mixins' as *;
+@use '../../../../styles/typography' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-bg);
+
+  @include smooth(background-color);
+}
+
+.bar {
+  display: flex;
+  align-items: stretch;
+  height: $header-height-mobile;
+  border-bottom: 1px solid var(--color-elements);
+
+  @include on-desktop {
+    height: $header-height-desktop;
+  }
+}
+
+.logo {
+  flex-shrink: 0;
+  padding: 0 16px;
+
+  @include on-tablet {
+    padding: 0 16px 0 24px;
+  }
+}
+
+.nav {
+  display: none;
+
+  @include on-tablet {
+    display: flex;
+    margin-left: 16px;
+  }
+
+  @include on-desktop {
+    margin-left: 32px;
+  }
+}
+
+.navList {
+  display: flex;
+  gap: 32px;
+
+  @include on-desktop {
+    gap: 64px;
+  }
+}
+
+.navLink {
+  @include uppercase;
+  @include smooth(color);
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  color: var(--color-secondary);
+
+  &::after {
+    @include smooth(transform);
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    content: '';
+    background-color: var(--color-selected);
+    transform: scaleX(0);
+  }
+
+  @include hover {
+    color: var(--color-primary);
+  }
+}
+
+.navLinkActive {
+  color: var(--color-primary);
+
+  &::after {
+    transform: scaleX(1);
+  }
+}
+
+.actions {
+  display: flex;
+  margin-left: auto;
+}
+
+.search {
+  display: none;
+
+  @include on-desktop {
+    display: flex;
+    width: 280px;
+    border-left: 1px solid var(--color-elements);
+  }
+}
+
+.mobileSearch {
+  height: 48px;
+  border-bottom: 1px solid var(--color-elements);
+
+  @include on-desktop {
+    display: none;
+  }
+}
+
+.iconButton {
+  @include reset-button;
+  @include smooth(background-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: $header-height-mobile;
+  color: var(--color-primary);
+  border-left: 1px solid var(--color-elements);
+
+  @include on-desktop {
+    width: $header-height-desktop;
+  }
+
+  @include hover {
+    background-color: var(--color-hover-bg);
+  }
+}
+
+.desktopCell {
+  display: none;
+
+  @include on-tablet {
+    display: flex;
+    width: $header-height-mobile;
+    border-left: 1px solid var(--color-elements);
+  }
+
+  @include on-desktop {
+    width: $header-height-desktop;
+  }
+}
+
+.menuButton {
+  @include on-tablet {
+    display: none;
+  }
+}
+
+.menu {
+  position: fixed;
+  inset: $header-height-mobile 0 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--color-bg);
+  animation: slide-in $transition-duration ease;
+
+  @include on-tablet {
+    display: none;
+  }
+}
+
+.menuList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  padding-top: 24px;
+
+  .navLink {
+    height: auto;
+    padding-bottom: 8px;
+  }
+}
+
+.menuFooter {
+  display: flex;
+  height: 64px;
+  border-top: 1px solid var(--color-elements);
+}
+
+.menuCell {
+  flex: 1;
+
+  & + & {
+    border-left: 1px solid var(--color-elements);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
