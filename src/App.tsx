@@ -1,3 +1,4 @@
+import './App.scss';
 import {
   createContext,
   ReactNode,
@@ -20,6 +21,11 @@ import {
 } from 'react-router-dom';
 
 type Category = 'phones' | 'tablets' | 'accessories';
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const assetUrl = (path: string) => `${baseUrl}${path.replace(/^\/+/, '')}`;
+
 type IconName =
   | 'heart'
   | 'bag'
@@ -162,7 +168,7 @@ function useCatalogProducts() {
   useEffect(() => {
     let active = true;
 
-    fetch('/api/products.json')
+    fetch(assetUrl('api/products.json'))
       .then(response => {
         if (!response.ok) {
           throw new Error(`Products request failed: ${response.status}`);
@@ -390,7 +396,7 @@ function ProductCard({ product }: { product: CatalogProduct }) {
         to={`/product/${product.itemId}`}
         aria-label={`View ${product.name}`}
       >
-        <img src={`/${product.image}`} alt={product.name} loading="lazy" />
+        <img src={assetUrl(product.image)} alt={product.name} loading="lazy" />
       </Link>
       <Link className="product-name" to={`/product/${product.itemId}`}>
         {product.name}
@@ -479,10 +485,14 @@ function ProductSlider({
 }
 
 const banners = [
-  { image: '/img/banner-phones.png', title: 'Phones', to: '/phones' },
-  { image: '/img/banner-tablets.png', title: 'Tablets', to: '/tablets' },
+  { image: assetUrl('img/banner-phones.png'), title: 'Phones', to: '/phones' },
   {
-    image: '/img/banner-accessories.png',
+    image: assetUrl('img/banner-tablets.png'),
+    title: 'Tablets',
+    to: '/tablets',
+  },
+  {
+    image: assetUrl('img/banner-accessories.png'),
     title: 'Accessories',
     to: '/accessories',
   },
@@ -499,21 +509,21 @@ function CategorySection() {
     {
       title: 'Mobile phones',
       count: '124 models',
-      image: '/img/category-phones.webp',
+      image: assetUrl('img/category-phones.webp'),
       to: '/phones',
       tone: 'category-lilac',
     },
     {
       title: 'Tablets',
       count: '36 models',
-      image: '/img/category-tablets.webp',
+      image: assetUrl('img/category-tablets.webp'),
       to: '/tablets',
       tone: 'category-peach',
     },
     {
       title: 'Accessories',
       count: '34 models',
-      image: '/img/category-accessories.webp',
+      image: assetUrl('img/category-accessories.webp'),
       to: '/accessories',
       tone: 'category-blue',
     },
@@ -656,7 +666,7 @@ function NotFoundPage() {
   return (
     <PageFrame>
       <div className="empty-state not-found-state">
-        <img src="/img/page-not-found.png" alt="" />
+        <img src={assetUrl('img/page-not-found.png')} alt="" />
         <h1>Page not found</h1>
         <Link className="button button-primary" to="/">
           Go to home
@@ -823,7 +833,7 @@ function CategoryPage() {
             </>
           ) : (
             <div className="empty-state">
-              <img src="/img/product-not-found.png" alt="" />
+              <img src={assetUrl('img/product-not-found.png')} alt="" />
               <h2>
                 {query
                   ? `There are no ${currentCategory} matching the query`
@@ -899,7 +909,7 @@ function CartPage() {
       <h1>Cart</h1>
       {cart.length === 0 ? (
         <div className="empty-state cart-empty">
-          <img src="/img/cart-is-empty.png" alt="" />
+          <img src={assetUrl('img/cart-is-empty.png')} alt="" />
           <h2>Your cart is empty</h2>
           <Link className="button button-primary" to="/phones">
             Continue shopping
@@ -921,7 +931,7 @@ function CartPage() {
                   to={`/product/${product.itemId}`}
                   className="cart-product-image"
                 >
-                  <img src={`/${product.image}`} alt={product.name} />
+                  <img src={assetUrl(product.image)} alt={product.name} />
                 </Link>
                 <Link
                   className="cart-product-name"
@@ -999,7 +1009,7 @@ function ProductDetailsPage() {
 
     let active = true;
 
-    fetch(`/api/${catalogProduct.category}.json`)
+    fetch(assetUrl(`api/${catalogProduct.category}.json`))
       .then(response => {
         if (!response.ok) {
           throw new Error(`Product details request failed: ${response.status}`);
@@ -1049,7 +1059,7 @@ function ProductDetailsPage() {
     return (
       <PageFrame>
         <div className="empty-state product-missing">
-          <img src="/img/product-not-found.png" alt="" />
+          <img src={assetUrl('img/product-not-found.png')} alt="" />
           <h1>Product was not found</h1>
           <Link className="button button-primary" to="/">
             Back to home
@@ -1062,7 +1072,7 @@ function ProductDetailsPage() {
   const isFavorite = favoriteIds.includes(productId);
   const isAdded = cart.some(item => item.product.itemId === productId);
   const detailImage = (image: string) =>
-    `/${image.replace(`/${details.color}/`, `/${selectedColor}/`)}`;
+    assetUrl(image.replace(`/${details.color}/`, `/${selectedColor}/`));
   const techSpecs = [
     ['Screen', details.screen],
     ['Resolution', details.resolution],
@@ -1245,7 +1255,7 @@ function AppRoutes() {
 }
 
 export const App = () => (
-  <BrowserRouter>
+  <BrowserRouter basename={baseUrl}>
     <StoreProvider>
       <AppRoutes />
     </StoreProvider>
