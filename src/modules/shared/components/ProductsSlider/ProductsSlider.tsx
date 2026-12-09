@@ -44,10 +44,13 @@ export const ProductsSlider: React.FC<Props> = ({
 
     track.scrollLeft = 0;
     updateButtons();
-    window.addEventListener('resize', updateButtons);
 
-    return () => window.removeEventListener('resize', updateButtons);
-  }, [products, updateButtons]);
+    const observer = new ResizeObserver(updateButtons);
+
+    observer.observe(track);
+
+    return () => observer.disconnect();
+  }, [products, isLoading, updateButtons]);
 
   const scroll = (direction: 1 | -1) => {
     const track = trackRef.current;

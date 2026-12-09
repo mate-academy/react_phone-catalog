@@ -22,7 +22,6 @@
   justify-content: center;
   height: 196px;
   margin-bottom: 24px;
-  overflow: hidden;
 
   @include on-mobile-only {
     height: 128px;
@@ -32,11 +31,12 @@
 .image {
   @include smooth(transform);
 
-  max-height: 100%;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
 
   .imageLink:hover & {
-    transform: scale(1.1);
+    transform: scale(1.05);
   }
 }
 
