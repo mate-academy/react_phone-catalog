@@ -4,6 +4,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { CategoryPage } from './components/CategoryPage';
 import { HomePage } from './components/HomePage';
+import { FavoritesPage } from './components/FavoritesPage';
 import { getProducts } from './services/products';
 import { useEffect, useState } from 'react';
 import { Product } from './types/Product';
@@ -50,7 +51,10 @@ export const App = () => {
                 element={<ProductPage products={productsList} />}
               />
 
-              <Route path="favorites" element={<h1>Favorites</h1>} />
+              <Route
+                path="favorites"
+                element={<FavoritesPage products={productsList} />}
+              />
               <Route path="cart" element={<h1>Cart</h1>} />
 
               <Route path="*" element={<h1>Page not found</h1>} />

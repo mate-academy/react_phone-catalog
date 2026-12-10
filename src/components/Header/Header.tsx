@@ -4,6 +4,7 @@ import classNames from 'classnames';
 import { CATEGORIES } from '../../utils/categories';
 import { capitalize } from '../../utils/capitalize';
 import styles from './Header.module.scss';
+import { useFavorites } from '../../context/FavoritesContext';
 
 const getNavLinkClass = ({ isActive }: { isActive: boolean }) =>
   classNames(styles.navLink, { [styles.navLinkActive]: isActive });
@@ -15,6 +16,10 @@ export const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const closeMenu = () => setIsMenuOpen(false);
+
+  const { favorites } = useFavorites();
+  const favoritesCount = favorites.length;
+  const cartCount = 0;
 
   return (
     <header
@@ -65,7 +70,13 @@ export const Header: React.FC = () => {
             aria-label="Favorites"
             onClick={closeMenu}
           >
-            <i className="fa-regular fa-heart" />
+            <span className={styles.icon}>
+              <i className="fa-regular fa-heart" />
+
+              {favoritesCount > 0 && (
+                <span className={styles.badge}>{favoritesCount}</span>
+              )}
+            </span>
           </NavLink>
 
           <NavLink
@@ -74,7 +85,13 @@ export const Header: React.FC = () => {
             aria-label="Cart"
             onClick={closeMenu}
           >
-            <i className="fa-solid fa-bag-shopping" />
+            <span className={styles.icon}>
+              <i className="fa-solid fa-bag-shopping" />
+
+              {cartCount > 0 && (
+                <span className={styles.badge}>{cartCount}</span>
+              )}
+            </span>
           </NavLink>
         </div>
       </div>

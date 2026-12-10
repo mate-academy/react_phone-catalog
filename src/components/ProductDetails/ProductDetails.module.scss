@@ -278,6 +278,10 @@
   }
 }
 
+.favoriteButtonSelected {
+  color: $color-red;
+}
+
 .specs {
   display: flex;
   flex-direction: column;

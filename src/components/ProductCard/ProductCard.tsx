@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import classNames from 'classnames';
 import { Product } from '../../types/Product';
 import styles from './ProductCard.module.scss';
+import { useFavorites } from '../../context/FavoritesContext';
 
 type Props = {
   product: Product;
@@ -16,9 +17,9 @@ export const ProductCard: React.FC<Props> = ({
   const { category, itemId, name, fullPrice, price, screen, capacity, ram } =
     product;
 
-  // TODO: take these from cart / favorites state
   const isInCart = false;
-  const isFavorite = false;
+  const { isFavorite, toggleFavorite } = useFavorites();
+  const isFavorited = isFavorite(product.itemId);
 
   const productLink = `/${category}/${itemId}`;
 
@@ -74,14 +75,17 @@ export const ProductCard: React.FC<Props> = ({
         <button
           type="button"
           className={classNames(styles.favoriteButton, {
-            [styles.favoriteButtonSelected]: isFavorite,
+            [styles.favoriteButtonSelected]: isFavorited,
           })}
-          aria-label={isFavorite ? 'Remove from favorites' : 'Add to favorites'}
+          aria-label={
+            isFavorited ? 'Remove from favorites' : 'Add to favorites'
+          }
+          onClick={() => toggleFavorite(product.itemId)}
         >
           <i
             className={classNames('fa-heart', {
-              'fa-solid': isFavorite,
-              'fa-regular': !isFavorite,
+              'fa-solid': isFavorited,
+              'fa-regular': !isFavorited,
             })}
           />
         </button>

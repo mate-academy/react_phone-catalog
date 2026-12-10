@@ -9,6 +9,7 @@ import {
 } from '../../utils/productOptions';
 import styles from './ProductDetails.module.scss';
 import { useNavigate } from 'react-router-dom';
+import { useFavorites } from '../../context/FavoritesContext';
 
 type Props = {
   product: ProductDetail;
@@ -35,6 +36,9 @@ export const ProductDetails: React.FC<Props> = ({ product }) => {
 
   const baseUrl = import.meta.env.BASE_URL;
   const navigate = useNavigate();
+
+  const { isFavorite, toggleFavorite } = useFavorites();
+  const isFavorited = isFavorite(product.id);
 
   const [selectedIndex, setSelectedIndex] = useState(0);
 
@@ -151,10 +155,20 @@ export const ProductDetails: React.FC<Props> = ({ product }) => {
 
               <button
                 type="button"
-                className={styles.favoriteButton}
-                aria-label="Add to favorites"
+                className={classNames(styles.favoriteButton, {
+                  [styles.favoriteButtonSelected]: isFavorited,
+                })}
+                aria-label={
+                  isFavorited ? 'Remove from favorites' : 'Add to favorites'
+                }
+                onClick={() => toggleFavorite(product.id)}
               >
-                <i className="fa-regular fa-heart" />
+                <i
+                  className={classNames('fa-heart', {
+                    'fa-solid': isFavorited,
+                    'fa-regular': !isFavorited,
+                  })}
+                />
               </button>
             </div>
 
