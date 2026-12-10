@@ -13,11 +13,19 @@
   color: $color-white;
 }
 
+.link {
+  color: $color-white;
+}
+
 .arrow {
+  flex-shrink: 0;
   font-size: 8px;
   color: $color-icons;
 }
 
 .current {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   color: $color-secondary;
 }

@@ -1,7 +1,6 @@
 import React from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { CATEGORY_TITLES, isCategory } from '../../utils/categories';
-import { capitalize } from '../../utils/capitalize';
 import { Breadcrumbs } from '../Breadcrumbs';
 import { Product } from '../../types/Product';
 import {
@@ -98,7 +97,7 @@ export const CategoryPage: React.FC<Props> = ({ products }) => {
 
   return (
     <section className={styles.page}>
-      <Breadcrumbs category={capitalize(category)} />
+      <Breadcrumbs category={category} />
       <h1 className={`title-h1 ${styles.title}`}>
         {CATEGORY_TITLES[category]}
       </h1>

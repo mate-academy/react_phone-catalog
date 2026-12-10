@@ -1,0 +1,61 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  padding-block: 24px 56px;
+
+  @include tablet {
+    padding-block: 24px 64px;
+  }
+
+  @include desktop {
+    padding-block: 24px 80px;
+  }
+}
+
+.back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+  color: $color-white;
+  cursor: pointer;
+  transition: color 0.2s;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+.title {
+  margin-top: 16px;
+  font-size: 22px;
+  line-height: 31px;
+
+  @include tablet {
+    font-size: 32px;
+    line-height: 41px;
+  }
+}
+
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.notFoundImage {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+}

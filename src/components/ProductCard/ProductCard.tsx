@@ -6,8 +6,6 @@ import styles from './ProductCard.module.scss';
 
 type Props = {
   product: Product;
-  // the old (crossed out) price is shown in "Hot prices" and in catalogs,
-  // but not in "Brand new models"
   showFullPrice?: boolean;
 };
 

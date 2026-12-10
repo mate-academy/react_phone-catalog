@@ -9,6 +9,7 @@ import { useEffect, useState } from 'react';
 import { Product } from './types/Product';
 import { Loader } from './components/Loader';
 import { ErrorMessage } from './components/ErrorMessage';
+import { ProductPage } from './components/ProductPage/ProductPage';
 
 export const App = () => {
   const [productsList, setProductsList] = useState<Product[]>([]);
@@ -44,7 +45,10 @@ export const App = () => {
                 path=":category"
                 element={<CategoryPage products={productsList} />}
               />
-              <Route path="/:category/:productId" element={<h1>Element </h1>} />
+              <Route
+                path="/:category/:productId"
+                element={<ProductPage products={productsList} />}
+              />
 
               <Route path="favorites" element={<h1>Favorites</h1>} />
               <Route path="cart" element={<h1>Cart</h1>} />

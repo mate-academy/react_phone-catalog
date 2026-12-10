@@ -1,9 +1,11 @@
 import { Product } from '../types/Product';
+import { ProductDetail } from '../types/ProductDetail';
 import { Category } from './categories';
 import { SortType } from './sort';
 
 const BRAND_NEW_LIMIT = 21;
 const HOT_PRICES_LIMIT = 20;
+const SUGGESTED_LIMIT = 10;
 
 export const getBrandNewProducts = (products: Product[]): Product[] => {
   const result = [...products].sort((a, b) => b.year - a.year);
@@ -52,4 +54,15 @@ export const getPaginatedProducts = (
   const end = perPage * page;
 
   return [...products].slice(start, end);
+};
+
+export const getSuggestedProducts = (
+  products: Product[],
+  product: ProductDetail,
+): Product[] => {
+  return [...products]
+    .filter(x => x.category === product.category)
+    .filter(item => item.itemId !== product.id)
+    .sort(() => Math.random() - 0.5)
+    .slice(0, SUGGESTED_LIMIT);
 };

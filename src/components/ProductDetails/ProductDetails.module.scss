@@ -1,0 +1,392 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// Figma: mobile 1 column; tablet 12-col grid (gallery 1-7, info 8-12);
+// desktop 24-col grid (gallery 1-12, info 14-24, blocks max 322px)
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  margin-top: 32px;
+
+  @include tablet {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  @include desktop {
+    grid-template-columns: repeat(24, minmax(0, 1fr));
+  }
+}
+
+// ---------- gallery ----------
+
+.gallery {
+  display: grid;
+  grid-template-areas:
+    'main'
+    'thumbs';
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+
+  @include tablet {
+    grid-column: 1 / 8;
+    grid-template-areas: 'thumbs main';
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+  }
+
+  @include desktop {
+    grid-column: 1 / 13;
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+}
+
+.mainImage {
+  grid-area: main;
+  height: 274px;
+
+  @include tablet {
+    height: 319px;
+  }
+
+  @include desktop {
+    height: 464px;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.thumbs {
+  display: grid;
+  grid-area: thumbs;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+
+  @include desktop {
+    gap: 16px;
+  }
+}
+
+.thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid $color-elements;
+  background: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+
+  &:hover {
+    border-color: $color-icons;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.thumbActive,
+.thumbActive:hover {
+  border-color: $color-white;
+}
+
+// ---------- info ----------
+
+.info {
+  display: flex;
+  flex-direction: column;
+
+  @include tablet {
+    grid-column: 8 / 13;
+  }
+
+  @include desktop {
+    grid-column: 14 / 25;
+  }
+}
+
+.block {
+  max-width: 322px;
+  padding-block: 0 24px;
+  border-bottom: 1px solid $color-elements;
+
+  & + & {
+    padding-top: 24px;
+  }
+}
+
+.label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+  color: $color-secondary;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.option {
+  position: relative;
+  cursor: pointer;
+}
+
+.input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+// colour swatch: 32px ring with a coloured circle inside
+.swatch {
+  display: block;
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background-clip: content-box;
+  padding: 3px;
+  transition: border-color 0.2s;
+}
+
+.option:hover .swatch {
+  border-color: $color-icons;
+}
+
+.input:checked + .swatch {
+  border-color: $color-white;
+}
+
+.capacity {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid $color-icons;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  transition: border-color 0.2s;
+}
+
+.option:hover .capacity {
+  border-color: $color-white;
+}
+
+.input:checked + .capacity {
+  border-color: $color-white;
+  background-color: $color-white;
+  color: $color-black;
+}
+
+.input:focus-visible + .swatch,
+.input:focus-visible + .capacity {
+  outline: 2px solid $color-accent;
+  outline-offset: 2px;
+}
+
+// ---------- price, buttons, short specs ----------
+
+.buy {
+  max-width: 322px;
+  padding-top: 24px;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+}
+
+.price {
+  font-size: 32px;
+  line-height: 41px;
+  font-weight: 700;
+}
+
+.fullPrice {
+  font-size: 22px;
+  line-height: 31px;
+  font-weight: 600;
+  text-decoration: line-through;
+  color: $color-secondary;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.addButton {
+  flex: 1;
+  height: 48px;
+  border: 0;
+  background-color: $color-accent;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-accent-hover;
+  }
+}
+
+.favoriteButton {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background-color: $color-elements;
+  color: $color-white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-icons;
+  }
+}
+
+.specs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 32px 0 0;
+}
+
+.specsRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+
+  dt {
+    color: $color-secondary;
+  }
+
+  dd {
+    margin: 0;
+    text-align: right;
+    color: $color-white;
+  }
+}
+
+// ---------- About / Tech specs ----------
+
+.sections {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 56px;
+  margin-top: 56px;
+
+  @include tablet {
+    gap: 64px;
+    margin-top: 64px;
+  }
+
+  @include desktop {
+    grid-template-columns: repeat(24, minmax(0, 1fr));
+    column-gap: 16px;
+    margin-top: 80px;
+  }
+}
+
+.about {
+  @include desktop {
+    grid-column: 1 / 13;
+  }
+}
+
+.tech {
+  @include desktop {
+    grid-column: 14 / 25;
+  }
+}
+
+.sectionTitle {
+  padding-bottom: 16px;
+  border-bottom: 1px solid $color-elements;
+  font-size: 22px;
+  line-height: 31px;
+}
+
+.article {
+  margin-top: 32px;
+}
+
+.articleTitle {
+  margin-bottom: 16px;
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+}
+
+.text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+  color: $color-secondary;
+
+  & + & {
+    margin-top: 21px;
+  }
+}
+
+.techList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 24px 0 0;
+}
+
+.techRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 14px;
+  line-height: 21px;
+
+  dt {
+    color: $color-secondary;
+  }
+
+  dd {
+    margin: 0;
+    text-align: right;
+    font-weight: 600;
+    color: $color-white;
+  }
+}
