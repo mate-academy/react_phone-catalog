@@ -20,6 +20,8 @@ export const Footer = () => {
           <li className={styles.nav_item}>
             <a
               href="https://github.com/Oleksandr-Vol/react_phone-catalog"
+              target="_blank"
+              rel="noreferrer"
               className={styles.nav_link}
             >
               Github
@@ -27,24 +29,29 @@ export const Footer = () => {
           </li>
 
           <li className={styles.nav_item}>
-            <Link className={styles.nav_link} to="#">
+            <Link
+              className={styles.nav_link}
+              to="https://github.com/Oleksandr-Vol"
+              target="_blank"
+              rel="noreferrer"
+            >
               Contacts
             </Link>
           </li>
 
           <li className={styles.nav_item}>
-            <Link className={styles.nav_link} to="#">
+            <Link className={styles.nav_link} to="rights">
               Rights
             </Link>
           </li>
         </ul>
       </nav>
 
-      <Link to="#" onClick={scrollToTop} className={styles.button_container}>
+      <button onClick={scrollToTop} className={styles.button_container}>
         <div className={styles.link}>Back to top</div>
 
         <div className={styles.button}></div>
-      </Link>
+      </button>
     </footer>
   );
 };

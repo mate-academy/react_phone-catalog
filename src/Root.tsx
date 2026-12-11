@@ -3,13 +3,14 @@ import { HashRouter, Route, Routes } from 'react-router-dom';
 import { App } from './App';
 import { HomePage } from './modules/HomePage/components/HomePage';
 import { ProductPage } from './modules/ProductPage/components/ProductPage';
-import { NotFound } from './modules/shared/components/NotFound';
 import { ProductDetailsPage } from './modules/ProductDetailsPage/components/ProductDetailsPage';
 import { FavoritesPage } from './modules/FavoritesPage/components/FavoritesPage';
 import { CartPage } from './modules/CartPage/components/CartPage';
 import { ScrollToTop } from './modules/shared/components/ScrollToTop';
 import { useEffect } from 'react';
 import { PageTitle } from './modules/shared/components/PageTitle';
+import { PageNotFound } from './pages/PageNotFound';
+import { RightsPage } from './pages/RightsPage';
 
 export const Root = () => {
   useEffect(() => {
@@ -47,7 +48,9 @@ export const Root = () => {
           <Route path="favorites" element={<FavoritesPage />} />
           <Route path="cart" element={<CartPage />} />
 
-          <Route path="*" element={<NotFound />} />
+          <Route path="*" element={<PageNotFound />} />
+
+          <Route path="rights" element={<RightsPage />} />
         </Route>
       </Routes>
     </HashRouter>

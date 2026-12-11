@@ -29,6 +29,10 @@
 
   &:hover {
     transform: scale(1.1);
+
+    @include on-desktop {
+      transform: scale(1.05);
+    }
   }
 }
 
