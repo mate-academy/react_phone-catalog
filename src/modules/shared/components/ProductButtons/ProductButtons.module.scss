@@ -1,0 +1,64 @@
+.container {
+  display: flex;
+  gap: 8px;
+}
+
+.add_to_cart {
+  @include blue-buttons;
+
+  flex: 1;
+
+  &_product_card {
+    height: 40px;
+  }
+
+  &_added {
+    transition: none;
+    border: 1px solid $gray-elements;
+    background-color: inherit;
+    color: $blue-buttons;
+    cursor: default;
+
+    &:hover {
+      box-shadow: none;
+    }
+  }
+}
+
+.add_to_favorites {
+  width: 48px;
+  height: 48px;
+  transition: 0.3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid $gray-icons;
+  border-radius: 50%;
+
+  &_product_card {
+    width: 40px;
+    height: 40px;
+  }
+
+  &:hover {
+    border-color: $black-color;
+  }
+
+  &_added {
+    border-color: $gray-elements;
+
+    &:hover {
+      border-color: $gray-elements;
+    }
+  }
+}
+
+.heart {
+  @include icon-properties;
+
+  background-image: url(/public/img/icons/heart.svg);
+
+  &_red {
+    background-image: url(/public/img/icons/heart-red.svg);
+  }
+}

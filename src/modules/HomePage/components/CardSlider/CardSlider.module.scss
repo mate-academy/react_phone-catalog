@@ -1,0 +1,43 @@
+.title_container {
+  @include content-padding-inline;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 25px;
+}
+
+.title {
+  @include page-title-second;
+}
+
+.buttons_container {
+  display: flex;
+  justify-content: space-between;
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.button {
+  @include button-arrow;
+
+  transform: rotate(180deg);
+
+  &_disabled {
+    background-image: url(/public/img/buttons/button_arrow-disabled.svg);
+    pointer-events: none;
+  }
+
+  &_right {
+    transform: initial;
+  }
+}
+
+.cards {
+  @include content-padding-inline;
+
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+}

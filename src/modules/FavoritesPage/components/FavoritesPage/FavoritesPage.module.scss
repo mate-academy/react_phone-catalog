@@ -1,0 +1,33 @@
+.container {
+  @include content-padding-inline;
+
+  width: 100%;
+}
+
+.title {
+  @include page-title;
+
+  margin-bottom: 8px;
+}
+
+.items_quantity {
+  margin-bottom: 32px;
+
+  @include on-tablet {
+    margin-bottom: 40px;
+  }
+}
+
+.cards {
+  @include cards-container;
+}
+
+.empty_favorites_message {
+  @include state-message;
+
+  padding-top: 30px;
+
+   @media (min-width: 768px) {
+    padding-top: 70px;
+  }
+}

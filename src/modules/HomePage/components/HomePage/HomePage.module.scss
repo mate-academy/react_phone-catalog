@@ -1,0 +1,66 @@
+.hidden_title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.title {
+  @include content-padding-inline;
+  @include page-title;
+
+  padding-bottom: 24px;
+
+  @include on-tablet {
+    padding-block: 8px 32px;
+  }
+
+  @include on-desktop {
+    padding-block: 32px 56px;
+  }
+}
+
+.slider {
+  margin-bottom: 56px;
+
+  @include on-tablet {
+    margin-bottom: 64px;
+  }
+
+  @include on-desktop {
+    margin-bottom: 80px;
+  }
+}
+
+.card_slider {
+  margin-bottom: 56px;
+
+  @include on-tablet {
+    margin-bottom: 64px;
+  }
+
+  @include on-desktop {
+    margin-bottom: 80px;
+  }
+
+  &_bottom {
+    margin-bottom: 0;
+  }
+}
+
+.categories {
+  @include content-padding-inline;
+
+  margin-bottom: 56px;
+  scroll-margin-top: $header-height + 20px;
+
+  @include on-tablet {
+    margin-bottom: 64px;
+  }
+
+  @include on-desktop {
+    margin-bottom: 80px;
+  }
+}

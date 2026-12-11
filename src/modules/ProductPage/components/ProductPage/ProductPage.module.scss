@@ -1,0 +1,65 @@
+.container {
+  @include content-padding-inline;
+
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+}
+
+.title {
+  @include page-title;
+
+  margin-bottom: 8px;
+}
+
+.models_quantity {
+  margin-bottom: 32px;
+
+  @include on-tablet {
+    margin-bottom: 40px;
+  }
+}
+
+.error_container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.system_message {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: $black-color;
+  margin-bottom: 16px;
+  text-align: center;
+
+  @include on-tablet {
+    font-size: 20px;
+    line-height: 26px;
+  }
+}
+
+.error_button {
+  @include blue-buttons;
+
+  width: 120px;
+  height: 40px;
+
+
+  @include on-tablet {
+    width: 150px;
+    height: 48px;
+  }
+}
+
+.cards {
+  @include cards-container;
+
+  margin-bottom: 24px;
+
+  @include on-tablet {
+    margin-bottom: 40px;
+  }
+}
