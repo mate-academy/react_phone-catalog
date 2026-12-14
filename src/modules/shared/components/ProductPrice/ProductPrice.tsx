@@ -14,14 +14,20 @@ export const ProductPrice = ({
   fullPrice,
   showDiscount = false,
   variant = 'card',
-}: ProductPriceProps) => (
-  <div
-    className={classNames(s.prices, {
-      [s.details]: variant === 'details',
-    })}
-  >
-    <p className={s.price}>${showDiscount ? price : fullPrice}</p>
+}: ProductPriceProps) => {
+  const hasDiscount = price < fullPrice;
 
-    {showDiscount && <p className={s.oldPrice}>${fullPrice}</p>}
-  </div>
-);
+  return (
+    <div
+      className={classNames(s.prices, {
+        [s.details]: variant === 'details',
+      })}
+    >
+      <p className={s.price}>${price}</p>
+
+      {showDiscount && hasDiscount && (
+        <p className={s.oldPrice}>${fullPrice}</p>
+      )}
+    </div>
+  );
+};
