@@ -1,19 +1,5 @@
 :root {
-  /* Backgrounds */
-  --bg-color: #fff;
-
   /* Typography */
-  --text-primary: #121212;
-
-  /* Borders */
-  --border-color: #e2e8f0;
-
-  /* Slider */
-  --slider-arrow-bg: var(--border-color);
-  --slider-bullet-inactive: var(--border-color);
-  --slider-bullet-active: var(--text-primary);
-
-  /* Font */
   --font-family:
     Mont, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
     Arial, sans-serif;
@@ -21,28 +7,38 @@
   --font-weight: 600;
   --font-size: 14px;
   --line-height: 21px;
-}
-
-[data-theme='dark'] {
-  /* UI Kit — Neutral palette */
+  --text-primary: #f1f2f9;
   --text-secondary: #75767f;
   --gray-icons: #4a4d58;
   --elements: #3b3e4a;
   --surface2: #323542;
   --surface1: #161827;
   --bg-color: #0f1121;
-  --text-primary: #f1f2f9;
 
-  /* UI Kit — Colors */
+  /* Brand colors */
   --accent-color: #905bff;
+  --accent-hover-color: #a278ff;
   --green: #27ae60;
   --red: #eb5757;
 
   /* Interactive states */
-  --accent-hover-color: #a278ff;
+  --on-accent: #f1f2f9;
+  --hover-bg: var(--surface2);
 
-  /* Component backgrounds */
+  /* Primary button */
+  --button-hover-shadow: none;
+  --cart-added-bg: var(--surface2);
+  --cart-added-text: var(--text-primary);
+  --cart-added-border: transparent;
+
+  /* Controls */
+  --control-border: transparent;
+  --control-hover-bg: var(--gray-icons);
+  --control-hover-border: transparent;
+
+  /* Product Card */
   --bg-product-card-color: var(--surface1);
+  --product-card-border: transparent;
 
   /* Borders */
   --border-color: var(--elements);
@@ -50,11 +46,56 @@
   /* Header */
   --icon-header-color: var(--gray-icons);
   --mobile-menu-link-color: var(--text-secondary);
+  --header-hover-bg: rgb(255 255 255 / 10%);
 
   /* Slider */
   --slider-arrow-bg: var(--elements);
   --slider-bullet-inactive: var(--elements);
   --slider-bullet-active: var(--text-primary);
+
+  /* Dark palette — default */
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  /* Light palette */
+  --text-primary: #313237;
+  --text-secondary: #89939a;
+  --gray-icons: #b4bdc3;
+  --elements: #e2e6e9;
+  --surface2: #fff;
+  --surface1: #fff;
+  --bg-color: #fafbfc;
+
+  /* Brand colors */
+  --accent-color: #313237;
+  --accent-hover-color: #313237;
+
+  /* Interactive states */
+  --on-accent: #fff;
+  --hover-bg: #fafbfc;
+
+  /* Primary button */
+  --button-hover-shadow: 0 3px 13px rgb(23 32 49 / 26%);
+  --cart-added-bg: #fff;
+  --cart-added-text: var(--green);
+  --cart-added-border: var(--elements);
+
+  /* Controls */
+  --control-border: var(--gray-icons);
+  --control-hover-bg: #fff;
+  --control-hover-border: var(--text-primary);
+
+  /* Product Card */
+  --product-card-border: var(--elements);
+
+  /* Header */
+  --header-hover-bg: #fafbfc;
+
+  /* Slider */
+  --slider-arrow-bg: #fff;
+
+  color-scheme: light;
 }
 
 body {
