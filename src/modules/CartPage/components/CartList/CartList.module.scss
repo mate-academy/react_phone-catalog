@@ -1,0 +1,8 @@
+.cartList {
+  @include reset-list;
+
+  display: flex;
+  flex-direction: column;
+  gap: $space-16;
+  min-width: 0;
+}

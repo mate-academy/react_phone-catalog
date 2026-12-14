@@ -1,0 +1,59 @@
+.quantityControl {
+  display: flex;
+  align-items: center;
+  width: max-content;
+}
+
+.button {
+  cursor: pointer;
+
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  width: $control-size-sm;
+  height: $control-size-sm;
+  border: $border-width-default solid var(--control-border);
+
+  color: var(--text-primary);
+
+  background-color: var(--surface2);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    border-color $transition-speed $transition-func;
+
+  &:disabled {
+    cursor: not-allowed;
+    border-color: var(--elements);
+    color: var(--gray-icons);
+    background-color: transparent;
+  }
+
+  &:focus-visible {
+    outline: $focus-outline-width solid var(--accent-color);
+    outline-offset: 2px;
+  }
+
+  &:not(:disabled):hover {
+    border-color: var(--control-hover-border);
+    background-color: var(--control-hover-bg);
+  }
+}
+
+.quantity {
+  min-width: $control-size-sm;
+  padding-inline: $space-4;
+
+  font-size: $font-size-body;
+  font-variant-numeric: tabular-nums;
+  line-height: $line-height-body;
+  text-align: center;
+}
+
+.icon {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+}

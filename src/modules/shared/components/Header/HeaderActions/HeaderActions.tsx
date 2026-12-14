@@ -1,6 +1,10 @@
 import cn from 'classnames';
 import { memo } from 'react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
+
+import { useAppSelector } from '@store/hooks';
+import { selectCartTotalItems } from '@store/selectors/cartSelectors';
+
 import styles from './HeaderActions.module.scss';
 
 const actions = [
@@ -12,28 +16,43 @@ const getLinkClass = ({ isActive }: { isActive: boolean }): string =>
   cn(styles.actionBlock, { [styles.isActive]: isActive });
 
 export const HeaderActions = memo(() => {
+  const { pathname, state } = useLocation();
+  const cartCount = useAppSelector(selectCartTotalItems);
+
   return (
     <div className={styles.actions}>
       <nav className={styles.desktopActions} aria-label="User Actions">
         <ul className={styles.actionsList}>
-          {actions.map(action => (
-            <li className={styles.actionItem} key={action.to}>
-              <NavLink
-                to={action.to}
-                className={getLinkClass}
-                aria-label={action.label}
-              >
-                <svg
-                  className={styles[`${action.icon}Icon`]}
-                  aria-hidden="true"
+          {actions.map(action => {
+            const count = action.icon === 'cart' ? cartCount : 0;
+
+            return (
+              <li className={styles.actionItem} key={action.to}>
+                <NavLink
+                  to={action.to}
+                  className={getLinkClass}
+                  aria-label={
+                    count > 0 ? `${action.label}: ${count} items` : action.label
+                  }
+                  state={pathname === action.to ? state : { fromApp: true }}
                 >
-                  <use
-                    href={`${import.meta.env.BASE_URL}/img/sprite.svg#icon-${action.icon}`}
-                  />
-                </svg>
-              </NavLink>
-            </li>
-          ))}
+                  <span className={styles.iconWrapper}>
+                    <svg className={styles.icon} aria-hidden="true">
+                      <use
+                        href={`${import.meta.env.BASE_URL}img/sprite.svg#icon-${action.icon}`}
+                      />
+                    </svg>
+
+                    {count > 0 && (
+                      <span className={styles.counter} aria-hidden="true">
+                        {count > 99 ? '99+' : count}
+                      </span>
+                    )}
+                  </span>
+                </NavLink>
+              </li>
+            );
+          })}
         </ul>
       </nav>
     </div>

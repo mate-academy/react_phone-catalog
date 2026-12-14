@@ -1,0 +1,111 @@
+.cartItem {
+  display: grid;
+  grid-template-columns: $icon-size $space-80 minmax(0, 1fr);
+  gap: $space-16;
+  align-items: center;
+
+  min-width: 0;
+  min-height: 160px;
+  padding: $space-16;
+
+  background-color: var(--surface1);
+
+  @include on-tablet {
+    grid-template-columns:
+      $icon-size
+      $space-80
+      minmax(0, 1fr)
+      max-content
+      minmax($space-80, max-content);
+    gap: $space-24;
+    min-height: 128px;
+    padding: $space-24;
+  }
+}
+
+.removeButton {
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: $icon-size;
+  height: $icon-size;
+
+  color: var(--gray-icons);
+
+  transition: color $transition-speed $transition-func;
+
+  &:focus-visible {
+    outline: $focus-outline-width solid var(--accent-color);
+    outline-offset: $space-4;
+  }
+
+  &:hover {
+    color: var(--text-primary);
+  }
+}
+
+.removeIcon {
+  width: 10px;
+  height: 10px;
+  fill: currentColor;
+}
+
+.imageLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: $space-80;
+  height: $space-80;
+}
+
+.image {
+  display: block;
+  width: $space-64;
+  height: $space-64;
+  object-fit: contain;
+
+  @include hover-scale-img;
+}
+
+.name {
+  font-size: $font-size-body;
+  font-weight: 400;
+  line-height: $line-height-body;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+
+  transition: color $transition-speed $transition-func;
+
+  &:hover {
+    color: var(--accent-color);
+  }
+}
+
+.quantity {
+  grid-column: 1 / 3;
+
+  @include on-tablet {
+    grid-column: auto;
+  }
+}
+
+.price {
+  grid-column: 3 / -1;
+  justify-self: end;
+
+  font-size: $font-size-heading-md;
+  font-weight: $font-weight-extrabold;
+  font-variant-numeric: tabular-nums;
+  line-height: $line-height-heading-md;
+  color: var(--text-primary);
+  text-align: right;
+  overflow-wrap: anywhere;
+
+  @include on-tablet {
+    grid-column: auto;
+  }
+}

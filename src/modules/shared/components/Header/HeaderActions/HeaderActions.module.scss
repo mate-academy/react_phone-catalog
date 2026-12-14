@@ -17,15 +17,15 @@
 .actionItem {
   display: flex;
   flex: 1;
-  align-items: center;
-  justify-content: center;
+  min-width: 0;
 
   &:not(:last-child) {
     border-right: 1px solid var(--border-color);
   }
 
   @include on-tablet {
-    flex: 0;
+    flex: 0 0 auto;
+
     &:not(:last-child) {
       border-left: 1px solid var(--border-color);
     }
@@ -35,33 +35,79 @@
 .actionBlock {
   cursor: pointer;
 
-  display: block;
+  position: relative;
 
-  padding-block: 24px;
-  padding-inline: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-  transition: background-color 0.2s ease;
+  width: 100%;
+  height: $header-height-lg;
+
+  transition: background-color $transition-speed $transition-func;
 
   @include on-tablet {
-    padding-block: 16px;
-    padding-inline: 16px;
+    width: $header-height-sm;
+    height: $header-height-sm;
+  }
+
+  @include on-desktop {
+    width: $header-height-lg;
+    height: $header-height-lg;
+  }
+
+  &:focus-visible {
+    z-index: 1;
+    outline: $focus-outline-width solid var(--accent-color);
+    outline-offset: -$focus-outline-width;
   }
 
   &:hover {
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: var(--header-hover-bg);
   }
 }
 
-.heartIcon,
-.cartIcon {
+.iconWrapper {
+  position: relative;
   display: block;
-  width: 16px;
-  height: 16px;
+  width: $icon-size;
+  height: $icon-size;
+}
+
+.icon {
+  display: block;
+  width: $icon-size;
+  height: $icon-size;
   fill: var(--text-primary);
 }
 
+.counter {
+  pointer-events: none;
+
+  position: absolute;
+  top: -5px;
+  left: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  min-width: 14px;
+  height: 14px;
+  padding-inline: 2px;
+  border: 1px solid var(--bg-color);
+  border-radius: 999px;
+
+  font-size: 9px;
+  font-weight: $font-weight-bold;
+  line-height: 1;
+  color: #fff;
+
+  background-color: var(--red);
+}
+
 .isActive {
-  position: relative;
   color: var(--text-primary);
 }
 

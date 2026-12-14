@@ -1,5 +1,6 @@
 import { skipToken } from '@reduxjs/toolkit/query';
 import { isValidCategory } from '@shared/constants/categories';
+import { useBackNavigation } from '@shared/hooks';
 import {
   useGetProductDetailsQuery,
   useGetProductsQuery,
@@ -11,7 +12,7 @@ import { getSuggestedProducts } from '../utils/getSuggestedProducts';
 
 export const useProductDetails = () => {
   const { productId } = useParams();
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   const navigate = useNavigate();
 
   const category = pathname.split('/')[1];
@@ -46,9 +47,9 @@ export const useProductDetails = () => {
     [products, productId, category],
   );
 
-  const handleBack = () => {
-    navigate(-1);
-  };
+  const handleBack = useBackNavigation(
+    isValidCategory(category) ? `/${category}` : '/',
+  );
 
   const handleVariantChange = (color: string, capacity: string) => {
     if (!product) {
@@ -65,6 +66,7 @@ export const useProductDetails = () => {
 
     navigate(`/${category}/${nextProduct.id}`, {
       replace: true,
+      state,
     });
   };
 

@@ -1,5 +1,5 @@
 import { Product } from '@shared/types';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import s from './ProductCard.module.scss';
 
 import { ProductActions } from '@shared/components/ProductActions';
@@ -26,14 +26,19 @@ export const ProductCard: React.FC<ProductCardProps> = ({
     category,
   } = product;
 
+  const { pathname, state } = useLocation();
+
   const productUrl = `/${category}/${itemId}`;
+
+  const navigationState = pathname === productUrl ? state : { fromApp: true };
 
   return (
     <article className={s.productCard}>
-      <Link to={productUrl} className={s.imageLink}>
+      <Link to={productUrl} state={navigationState} className={s.imageLink}>
         <img src={image} alt={name} className={s.productImage} loading="lazy" />
       </Link>
-      <Link to={productUrl}>
+
+      <Link to={productUrl} state={navigationState}>
         <p className={s.productName}>{name}</p>
       </Link>
       <div className={s.prices}>

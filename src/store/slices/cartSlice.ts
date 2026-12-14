@@ -22,22 +22,25 @@ export const cartSlice = createSlice({
         item => item.id === action.payload.id,
       );
 
+      if (!existingItem) {
+        state.items.push({
+          ...action.payload,
+          quantity: 1,
+        });
+      }
+    },
+    incrementQuantity: (state, action: PayloadAction<number>) => {
+      const existingItem = state.items.find(item => item.id === action.payload);
+
       if (existingItem) {
         existingItem.quantity += 1;
-      } else {
-        state.items.push({ ...action.payload, quantity: 1 });
       }
     },
     decrementQuantity: (state, action: PayloadAction<number>) => {
       const existingItem = state.items.find(item => item.id === action.payload);
 
-      if (existingItem) {
-        if (existingItem.quantity === 1) {
-          // eslint-disable-next-line no-param-reassign
-          state.items = state.items.filter(item => item.id !== action.payload);
-        } else {
-          existingItem.quantity -= 1;
-        }
+      if (existingItem && existingItem.quantity > 1) {
+        existingItem.quantity -= 1;
       }
     },
     removeFromCart: (state, action: PayloadAction<number>) => {
@@ -51,7 +54,12 @@ export const cartSlice = createSlice({
   },
 });
 
-export const { addToCart, decrementQuantity, removeFromCart, clearCart } =
-  cartSlice.actions;
+export const {
+  addToCart,
+  incrementQuantity,
+  decrementQuantity,
+  removeFromCart,
+  clearCart,
+} = cartSlice.actions;
 
 export default cartSlice.reducer;
