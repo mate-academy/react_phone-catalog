@@ -1,1 +1,54 @@
-// comment
+.breadcrumbs {
+  margin-top: $space-24;
+}
+
+.content {
+  padding-block: 22px $space-64;
+
+  @include on-tablet {
+    padding-block-start: $space-40;
+  }
+
+  @include on-desktop {
+    padding-block-end: $space-80;
+  }
+}
+
+.title {
+  margin-bottom: 10px;
+
+  font-size: $h1-font-size;
+  font-weight: $h1-font-weight;
+  line-height: $h1-line-height;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+
+  @include on-tablet {
+    margin-bottom: $space-8;
+    font-size: $h1-font-size-desktop;
+    line-height: $h1-line-height-desktop;
+  }
+}
+
+.count {
+  margin-bottom: $space-32;
+
+  font-size: $font-size-body;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-body;
+  color: var(--text-secondary);
+
+  @include on-tablet {
+    margin-bottom: $space-40;
+  }
+}
+
+.content .list {
+  row-gap: $space-40;
+}
+
+.emptyMessage {
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: var(--text-secondary);
+}

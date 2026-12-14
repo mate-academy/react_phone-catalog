@@ -1,7 +1,7 @@
 import cn from 'classnames';
 import { memo } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
-
+import { selectFavoritesCount } from '@store/selectors/favoritesSelectors';
 import { useAppSelector } from '@store/hooks';
 import { selectCartTotalItems } from '@store/selectors/cartSelectors';
 
@@ -18,13 +18,14 @@ const getLinkClass = ({ isActive }: { isActive: boolean }): string =>
 export const HeaderActions = memo(() => {
   const { pathname, state } = useLocation();
   const cartCount = useAppSelector(selectCartTotalItems);
+  const favoritesCount = useAppSelector(selectFavoritesCount);
 
   return (
     <div className={styles.actions}>
       <nav className={styles.desktopActions} aria-label="User Actions">
         <ul className={styles.actionsList}>
           {actions.map(action => {
-            const count = action.icon === 'cart' ? cartCount : 0;
+            const count = action.icon === 'cart' ? cartCount : favoritesCount;
 
             return (
               <li className={styles.actionItem} key={action.to}>
