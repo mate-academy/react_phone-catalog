@@ -6,6 +6,7 @@ export { Footer } from './Footer';
 export { Header } from './Header';
 export { Layout } from './Layout';
 export { Loader } from './Loader';
+export { NotFoundState } from './NotFoundState';
 export { Pagination } from './Pagination';
 export { ProductActions } from './ProductActions';
 export { ProductCard } from './ProductCard';

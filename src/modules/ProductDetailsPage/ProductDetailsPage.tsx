@@ -3,6 +3,7 @@ import {
   Breadcrumbs,
   Container,
   Loader,
+  NotFoundState,
   ProductsSlider,
 } from '@shared/components';
 
@@ -44,7 +45,14 @@ export const ProductDetailsPage = () => {
   }
 
   if (!product) {
-    return <p>Product was not found</p>;
+    return (
+      <NotFoundState
+        title="Product was not found"
+        image="img/product-not-found.png"
+        linkTo={`/${category}`}
+        linkLabel="Back to category"
+      />
+    );
   }
 
   return (
