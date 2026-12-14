@@ -14,7 +14,12 @@ createRoot(document.getElementById('root') as HTMLElement).render(
     <Provider store={store}>
       <PersistGate loading={<Loader />} persistor={persistor}>
         <ThemeProvider>
-          <RouterProvider router={router} />
+          <RouterProvider
+            router={router}
+            future={{
+              v7_startTransition: true,
+            }}
+          />
         </ThemeProvider>
       </PersistGate>
     </Provider>

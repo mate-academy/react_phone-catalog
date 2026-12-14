@@ -1,6 +1,6 @@
-import { createHashRouter, Navigate } from 'react-router-dom';
-import { Layout, ErrorBoundary } from '@shared/components';
+import { ErrorBoundary, Layout } from '@shared/components';
 import { lazyImport } from '@shared/utils';
+import { createHashRouter, Navigate } from 'react-router-dom';
 
 const HomePage = lazyImport(
   () => import('./modules/HomePage/HomePage'),
@@ -27,40 +27,47 @@ const NotFoundPage = lazyImport(
   'NotFoundPage',
 );
 
-export const router = createHashRouter([
+export const router = createHashRouter(
+  [
+    {
+      path: '/',
+      element: <Layout />,
+      errorElement: <ErrorBoundary />,
+      children: [
+        { index: true, element: <HomePage /> },
+        { path: 'home', element: <Navigate to="/" replace /> },
+
+        {
+          path: 'phones',
+          children: [
+            { index: true, element: <ProductPage /> },
+            { path: ':productId', element: <ProductDetailsPage /> },
+          ],
+        },
+        {
+          path: 'tablets',
+          children: [
+            { index: true, element: <ProductPage /> },
+            { path: ':productId', element: <ProductDetailsPage /> },
+          ],
+        },
+        {
+          path: 'accessories',
+          children: [
+            { index: true, element: <ProductPage /> },
+            { path: ':productId', element: <ProductDetailsPage /> },
+          ],
+        },
+
+        { path: 'favorites', element: <FavouritesPage /> },
+        { path: 'cart', element: <CartPage /> },
+        { path: '*', element: <NotFoundPage /> },
+      ],
+    },
+  ],
   {
-    path: '/',
-    element: <Layout />,
-    errorElement: <ErrorBoundary />,
-    children: [
-      { index: true, element: <HomePage /> },
-      { path: 'home', element: <Navigate to="/" replace /> },
-
-      {
-        path: 'phones',
-        children: [
-          { index: true, element: <ProductPage /> },
-          { path: ':productId', element: <ProductDetailsPage /> },
-        ],
-      },
-      {
-        path: 'tablets',
-        children: [
-          { index: true, element: <ProductPage /> },
-          { path: ':productId', element: <ProductDetailsPage /> },
-        ],
-      },
-      {
-        path: 'accessories',
-        children: [
-          { index: true, element: <ProductPage /> },
-          { path: ':productId', element: <ProductDetailsPage /> },
-        ],
-      },
-
-      { path: 'favorites', element: <FavouritesPage /> },
-      { path: 'cart', element: <CartPage /> },
-      { path: '*', element: <NotFoundPage /> },
-    ],
+    future: {
+      v7_relativeSplatPath: true,
+    },
   },
-]);
+);
