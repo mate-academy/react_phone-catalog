@@ -264,6 +264,14 @@
   }
 }
 
+.addButtonSelected,
+.addButtonSelected:hover {
+  border: 1px solid $color-elements;
+  background-color: $color-surface-2;
+  color: $color-secondary;
+  cursor: default;
+}
+
 .favoriteButton {
   width: 48px;
   height: 48px;

@@ -5,6 +5,7 @@ import { CATEGORIES } from '../../utils/categories';
 import { capitalize } from '../../utils/capitalize';
 import styles from './Header.module.scss';
 import { useFavorites } from '../../context/FavoritesContext';
+import { useCart } from '../../context/CartContext';
 
 const getNavLinkClass = ({ isActive }: { isActive: boolean }) =>
   classNames(styles.navLink, { [styles.navLinkActive]: isActive });
@@ -19,7 +20,8 @@ export const Header: React.FC = () => {
 
   const { favorites } = useFavorites();
   const favoritesCount = favorites.length;
-  const cartCount = 0;
+
+  const { totalCount: cartCount } = useCart();
 
   return (
     <header

@@ -19,6 +19,7 @@ import {
   PER_PAGE_OPTIONS,
 } from '../../utils/pagination';
 import { Pagination } from '../Pagination';
+import { NotFoundPage } from '../NotFoundPage';
 
 type Props = {
   products: Product[];
@@ -28,7 +29,7 @@ export const CategoryPage: React.FC<Props> = ({ products }) => {
   const [searchParams, setSearchParams] = useSearchParams();
 
   if (!isCategory(category)) {
-    return <h1>Page not found</h1>;
+    return <NotFoundPage />;
   }
 
   const categoryProductsList = getCategoryProducts(products, category);

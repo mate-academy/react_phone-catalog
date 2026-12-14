@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import classNames from 'classnames';
 import { ProductDetail } from '../../types/ProductDetail';
+import { Product } from '../../types/Product';
 import {
   COLOR_HEX,
   DEFAULT_COLOR_HEX,
@@ -10,12 +11,17 @@ import {
 import styles from './ProductDetails.module.scss';
 import { useNavigate } from 'react-router-dom';
 import { useFavorites } from '../../context/FavoritesContext';
+import { useCart } from '../../context/CartContext';
 
 type Props = {
   product: ProductDetail;
+  catalogProduct?: Product;
 };
 
-export const ProductDetails: React.FC<Props> = ({ product }) => {
+export const ProductDetails: React.FC<Props> = ({
+  product,
+  catalogProduct,
+}) => {
   const {
     images,
     color,
@@ -36,6 +42,9 @@ export const ProductDetails: React.FC<Props> = ({ product }) => {
 
   const baseUrl = import.meta.env.BASE_URL;
   const navigate = useNavigate();
+
+  const { isInCart, addToCart } = useCart();
+  const isAdded = isInCart(product.id);
 
   const { isFavorite, toggleFavorite } = useFavorites();
   const isFavorited = isFavorite(product.id);
@@ -149,8 +158,15 @@ export const ProductDetails: React.FC<Props> = ({ product }) => {
             </p>
 
             <div className={styles.buttons}>
-              <button type="button" className={styles.addButton}>
-                Add to cart
+              <button
+                type="button"
+                className={classNames(styles.addButton, {
+                  [styles.addButtonSelected]: isAdded,
+                })}
+                disabled={isAdded || !catalogProduct}
+                onClick={() => catalogProduct && addToCart(catalogProduct)}
+              >
+                {isAdded ? 'Added' : 'Add to cart'}
               </button>
 
               <button

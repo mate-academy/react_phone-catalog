@@ -4,6 +4,7 @@ import classNames from 'classnames';
 import { Product } from '../../types/Product';
 import styles from './ProductCard.module.scss';
 import { useFavorites } from '../../context/FavoritesContext';
+import { useCart } from '../../context/CartContext';
 
 type Props = {
   product: Product;
@@ -17,9 +18,11 @@ export const ProductCard: React.FC<Props> = ({
   const { category, itemId, name, fullPrice, price, screen, capacity, ram } =
     product;
 
-  const isInCart = false;
+  const { isInCart, addToCart } = useCart();
+  const isAdded = isInCart(itemId);
+
   const { isFavorite, toggleFavorite } = useFavorites();
-  const isFavorited = isFavorite(product.itemId);
+  const isFavorited = isFavorite(itemId);
 
   const productLink = `/${category}/${itemId}`;
 
@@ -66,10 +69,12 @@ export const ProductCard: React.FC<Props> = ({
         <button
           type="button"
           className={classNames(styles.addButton, {
-            [styles.addButtonSelected]: isInCart,
+            [styles.addButtonSelected]: isAdded,
           })}
+          disabled={isAdded}
+          onClick={() => addToCart(product)}
         >
-          {isInCart ? 'Added' : 'Add to cart'}
+          {isAdded ? 'Added' : 'Add to cart'}
         </button>
 
         <button

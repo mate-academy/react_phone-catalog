@@ -73,6 +73,8 @@ export const ProductPage: React.FC<Props> = ({ products }) => {
     );
   }
 
+  const catalogProduct = products.find(item => item.itemId === product.id);
+
   return (
     <section className={styles.page}>
       <Breadcrumbs category={product.category} productName={product.name} />
@@ -87,7 +89,7 @@ export const ProductPage: React.FC<Props> = ({ products }) => {
       </button>
 
       <h1 className={styles.title}>{product.name}</h1>
-      <ProductDetails product={product} />
+      <ProductDetails product={product} catalogProduct={catalogProduct} />
       <ProductsSlider title="You may also like" products={suggestedProducts} />
     </section>
   );

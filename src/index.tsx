@@ -4,11 +4,14 @@ import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import { HashRouter as Router } from 'react-router-dom';
 import { FavoritesProvider } from './context/FavoritesContext';
+import { CartProvider } from './context/CartContext';
 
 const Root = () => (
   <Router>
     <FavoritesProvider>
-      <App />
+      <CartProvider>
+        <App />
+      </CartProvider>
     </FavoritesProvider>
   </Router>
 );

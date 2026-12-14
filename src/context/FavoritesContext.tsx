@@ -2,7 +2,7 @@ import { createContext, useContext } from 'react';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 
 type FavoritesContextType = {
-  favorites: string[]; // масив itemId
+  favorites: string[];
   toggleFavorite: (itemId: string) => void;
   isFavorite: (itemId: string) => boolean;
 };

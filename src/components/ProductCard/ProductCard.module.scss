@@ -116,8 +116,10 @@
 
 .addButtonSelected,
 .addButtonSelected:hover {
-  background-color: $color-surface-2;
   border: 1px solid $color-elements;
+  background-color: $color-surface-2;
+  color: $color-secondary;
+  cursor: default;
 }
 
 .favoriteButton {

@@ -1,0 +1,145 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// Mobile: 2 rows — [x image title] / [quantity price]
+.item {
+  display: grid;
+  grid-template-columns: 16px 80px 1fr;
+  grid-template-areas:
+    'remove image title'
+    'quantity quantity price';
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background-color: $color-surface-1;
+
+  @include tablet {
+    grid-template-columns: 16px 80px 1fr auto 104px;
+    grid-template-areas: 'remove image title quantity price';
+    column-gap: 24px;
+    min-height: 128px;
+    padding: 24px;
+  }
+
+  @include desktop {
+    column-gap: 32px;
+  }
+}
+
+.remove {
+  grid-area: remove;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 16px;
+  color: $color-icons;
+  cursor: pointer;
+  transition: color 0.2s;
+
+  &:hover {
+    color: $color-white;
+  }
+}
+
+.imageLink {
+  grid-area: image;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.title {
+  grid-area: title;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  text-decoration: none;
+  transition: color 0.2s;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+.quantity {
+  grid-area: quantity;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  @include tablet {
+    gap: 0;
+  }
+}
+
+.count {
+  min-width: 16px;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  text-align: center;
+  color: $color-white;
+
+  @include tablet {
+    min-width: 32px;
+  }
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid $color-elements;
+  background-color: $color-surface-1;
+  font-size: 12px;
+  color: $color-white;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+
+  &:disabled {
+    color: $color-elements;
+    cursor: default;
+  }
+
+  &:hover:not(:disabled) {
+    border-color: $color-secondary;
+  }
+}
+
+.stepPlus {
+  border-color: $color-elements;
+  background-color: $color-elements;
+
+  &:hover:not(:disabled) {
+    border-color: $color-secondary;
+    background-color: $color-icons;
+  }
+}
+
+.price {
+  grid-area: price;
+  font-size: 22px;
+  line-height: 31px;
+  font-weight: 700;
+  text-align: right;
+  color: $color-white;
+}
