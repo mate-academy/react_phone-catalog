@@ -1,6 +1,6 @@
 import './App.scss';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 
 import {
   BrowserRouter,
@@ -53,6 +53,7 @@ type ProductDescription = {
 
 type ProductDetails = {
   id: string;
+  namespaceId?: string;
   name: string;
   category?: string;
   images?: string[];
@@ -450,11 +451,13 @@ function Details() {
   const { productId = '' } = useParams();
 
   const [products, setProducts] = useState<Product[]>([]);
+  const [allDetails, setAllDetails] = useState<ProductDetails[]>([]);
   const [details, setDetails] = useState<ProductDetails | null>(null);
   const [pic, setPic] = useState(0);
   const [loading, setLoading] = useState(true);
 
   const navigate = useNavigate();
+  const suggestedRef = useRef<HTMLDivElement>(null);
 
   const { cart, favorites, addCart, toggleFavorite } = useShop();
 
@@ -469,9 +472,12 @@ function Details() {
       load<ProductDetails[]>('/api/accessories.json'),
     ])
       .then(([allProducts, ...categories]) => {
-        setProducts(allProducts);
+        const all = categories.flat();
 
-        const found = categories.flat().find(item => item.id === productId);
+        setProducts(allProducts);
+        setAllDetails(all);
+
+        const found = all.find(item => item.id === productId);
 
         setDetails(found || null);
       })
@@ -494,6 +500,40 @@ function Details() {
   const isFavorite = product
     ? favorites.some(item => item.id === product.id)
     : false;
+
+  const selectVariant = (color: string, capacity: string) => {
+    if (!details) {
+      return;
+    }
+
+    const variants = allDetails.filter(
+      item =>
+        item.namespaceId === details.namespaceId &&
+        item.category === details.category,
+    );
+
+    const target =
+      variants.find(
+        item => item.color === color && item.capacity === capacity,
+      ) ||
+      variants.find(
+        item => item.color === color && item.capacity === details.capacity,
+      ) ||
+      variants.find(
+        item => item.capacity === capacity && item.color === details.color,
+      );
+
+    if (target) {
+      navigate(`/product/${target.id}`);
+    }
+  };
+
+  const scrollSuggested = (direction: number) => {
+    suggestedRef.current?.scrollBy({
+      left: direction * 280,
+      behavior: 'smooth',
+    });
+  };
 
   if (loading) {
     return <main className="container page">Loading...</main>;
@@ -565,51 +605,48 @@ function Details() {
         <div className="product-purchase">
           <div className="details-option-heading">
             <h3>Available colors</h3>
-
             <span className="product-id">ID: {details?.id || productId}</span>
           </div>
 
           <div className="color-options">
             {(details?.colorsAvailable || []).map((color: string) => (
-              <div className="choice color-choice" key={color} title={color}>
-                <input
-                  type="radio"
-                  name="color"
-                  aria-label={`Choose ${color}`}
-                  defaultChecked={color === details?.color}
-                />
-
+              <button
+                type="button"
+                className={`choice color-choice ${
+                  color === details?.color ? 'selected' : ''
+                }`}
+                key={color}
+                title={color}
+                aria-label={`Choose ${color}`}
+                aria-pressed={color === details?.color}
+                onClick={() => selectVariant(color, details?.capacity || '')}
+              >
                 <span
                   className="color-swatch"
                   style={{
                     backgroundColor: colorValues[color.toLowerCase()] || color,
                   }}
                 />
-              </div>
+              </button>
             ))}
           </div>
 
-          <h3>Capacity</h3>
+          <h3>Select capacity</h3>
 
           <div className="capacity-options">
-            {(details?.capacityAvailable || []).map((capacity: string) => {
-              const inputId = `capacity-${capacity}`;
-
-              return (
-                <div className="choice capacity-choice" key={capacity}>
-                  <input
-                    type="radio"
-                    name="capacity"
-                    id={inputId}
-                    defaultChecked={capacity === details?.capacity}
-                  />
-
-                  <label htmlFor={inputId}>
-                    <span>{capacity}</span>
-                  </label>
-                </div>
-              );
-            })}
+            {(details?.capacityAvailable || []).map((capacity: string) => (
+              <button
+                type="button"
+                className={`capacity-button ${
+                  capacity === details?.capacity ? 'selected' : ''
+                }`}
+                key={capacity}
+                aria-pressed={capacity === details?.capacity}
+                onClick={() => selectVariant(details?.color || '', capacity)}
+              >
+                {capacity}
+              </button>
+            ))}
           </div>
 
           <div className="details-price">
@@ -634,7 +671,7 @@ function Details() {
               aria-label="Toggle favorite"
               aria-pressed={isFavorite}
             >
-              <HeartIcon />
+              <HeartIcon filled={isFavorite} />
             </button>
           </div>
 
@@ -719,13 +756,35 @@ function Details() {
       </section>
 
       <section className="suggested-products">
-        <h2>You may also like</h2>
+        <div className="suggested-heading">
+          <h2>You may also like</h2>
 
-        <ProductsList
-          products={products
-            .filter(item => item.id !== product?.id)
-            .slice(0, 8)}
-        />
+          <div className="suggested-controls">
+            <button
+              type="button"
+              aria-label="Previous products"
+              onClick={() => scrollSuggested(-1)}
+            >
+              ←
+            </button>
+
+            <button
+              type="button"
+              aria-label="Next products"
+              onClick={() => scrollSuggested(1)}
+            >
+              →
+            </button>
+          </div>
+        </div>
+
+        <div className="suggested-products-track" ref={suggestedRef}>
+          <ProductsList
+            products={products
+              .filter(item => item.id !== product?.id)
+              .slice(0, 20)}
+          />
+        </div>
       </section>
     </main>
   );

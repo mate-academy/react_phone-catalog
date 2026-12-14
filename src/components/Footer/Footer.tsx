@@ -21,6 +21,7 @@ export const Footer = () => (
 
       <button
         className="back-to-top"
+        type="button"
         onClick={() =>
           window.scrollTo({
             top: 0,
@@ -28,8 +29,10 @@ export const Footer = () => (
           })
         }
       >
-        Back to top
-        <span aria-hidden="true">↑</span>
+        <span className="back-to-top-text">Back to top</span>
+        <span className="back-to-top-icon" aria-hidden="true">
+          ↑
+        </span>
       </button>
     </div>
   </footer>
