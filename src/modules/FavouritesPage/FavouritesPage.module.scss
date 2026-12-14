@@ -15,7 +15,7 @@
 }
 
 .title {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 
   font-size: $h1-font-size;
   font-weight: $h1-font-weight;
@@ -24,7 +24,6 @@
   letter-spacing: -0.01em;
 
   @include on-tablet {
-    margin-bottom: $space-8;
     font-size: $h1-font-size-desktop;
     line-height: $h1-line-height-desktop;
   }
@@ -44,7 +43,11 @@
 }
 
 .content .list {
-  row-gap: $space-40;
+  gap: $space-36 $space-16;
+
+  @include on-tablet {
+    row-gap: $space-40;
+  }
 }
 
 .emptyMessage {
