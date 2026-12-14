@@ -34,6 +34,11 @@
   height: 100%;
   object-fit: cover;
   object-position: right center; // on mobile the right part of the banner stays visible
+  transition: transform 0.3s;
+}
+
+.slide:hover .slideImg {
+  transform: scale(1.1);
 }
 
 .arrow {

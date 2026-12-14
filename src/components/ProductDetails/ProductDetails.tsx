@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import classNames from 'classnames';
 import { ProductDetail } from '../../types/ProductDetail';
 import { Product } from '../../types/Product';
@@ -12,6 +12,8 @@ import styles from './ProductDetails.module.scss';
 import { useNavigate } from 'react-router-dom';
 import { useFavorites } from '../../context/FavoritesContext';
 import { useCart } from '../../context/CartContext';
+
+const SWIPE_THRESHOLD = 50;
 
 type Props = {
   product: ProductDetail;
@@ -50,6 +52,21 @@ export const ProductDetails: React.FC<Props> = ({
   const isFavorited = isFavorite(product.id);
 
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const touchStartX = useRef(0);
+
+  const handleTouchStart = (event: React.TouchEvent) => {
+    touchStartX.current = event.touches[0].clientX;
+  };
+
+  const handleTouchEnd = (event: React.TouchEvent) => {
+    const distance = touchStartX.current - event.changedTouches[0].clientX;
+
+    if (distance > SWIPE_THRESHOLD) {
+      setSelectedIndex(current => Math.min(current + 1, images.length - 1));
+    } else if (distance < -SWIPE_THRESHOLD) {
+      setSelectedIndex(current => Math.max(current - 1, 0));
+    }
+  };
 
   // Short list near the price and the full "Tech specs" list
   const mainSpecs = [
@@ -88,11 +105,15 @@ export const ProductDetails: React.FC<Props> = ({
             ))}
           </ul>
 
-          <div className={styles.mainImage}>
+          <div
+            className={styles.mainImage}
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleTouchEnd}
+          >
             <img
               src={`${baseUrl}${images[selectedIndex]}`}
               alt={product.name}
-            />{' '}
+            />
           </div>
         </div>
 
@@ -166,7 +187,7 @@ export const ProductDetails: React.FC<Props> = ({
                 disabled={isAdded || !catalogProduct}
                 onClick={() => catalogProduct && addToCart(catalogProduct)}
               >
-                {isAdded ? 'Added' : 'Add to cart'}
+                {isAdded ? 'Added to cart' : 'Add to cart'}
               </button>
 
               <button

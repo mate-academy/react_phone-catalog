@@ -74,7 +74,7 @@ export const ProductCard: React.FC<Props> = ({
           disabled={isAdded}
           onClick={() => addToCart(product)}
         >
-          {isAdded ? 'Added' : 'Add to cart'}
+          {isAdded ? 'Added to cart' : 'Add to cart'}
         </button>
 
         <button

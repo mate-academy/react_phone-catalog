@@ -48,11 +48,16 @@ $header-height-desktop: 64px;
 .logoImg {
   width: 64px;
   height: 22px;
+  transition: transform 0.3s;
 
   @include desktop {
     width: 80px;
     height: 28px;
   }
+}
+
+.logo:hover .logoImg {
+  transform: scale(1.1);
 }
 
 .burger {

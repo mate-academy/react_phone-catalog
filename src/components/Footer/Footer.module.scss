@@ -29,6 +29,11 @@
 .logoImg {
   width: 80px;
   height: 28px;
+  transition: transform 0.3s;
+}
+
+.logo:hover .logoImg {
+  transform: scale(1.1);
 }
 
 .links {
