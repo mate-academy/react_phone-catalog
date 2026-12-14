@@ -14,10 +14,12 @@ export type Product = {
   price: number;
   fullPrice?: number;
   image?: string;
+  images?: string[];
   year?: number;
   screen?: string;
   capacity?: string;
   ram?: string;
+  color?: string;
 };
 
 type CartLine = {

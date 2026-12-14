@@ -70,6 +70,26 @@ type ProductDetails = {
   camera?: string;
   zoom?: string;
   description?: ProductDescription[];
+  year?: number;
+  itemId?: string;
+};
+
+type RawProduct = {
+  id: string | number;
+  itemId?: string;
+  name: string;
+  category: string;
+  price?: number;
+  fullPrice?: number;
+  priceRegular?: number;
+  priceDiscount?: number;
+  image?: string;
+  images?: string[];
+  year?: number;
+  screen?: string;
+  capacity?: string;
+  ram?: string;
+  color?: string;
 };
 
 const load = async <T,>(path: string): Promise<T> => {
@@ -81,6 +101,13 @@ const load = async <T,>(path: string): Promise<T> => {
 
   return response.json() as Promise<T>;
 };
+
+const normalizeProduct = (product: RawProduct): Product => ({
+  ...product,
+  price: product.priceDiscount ?? product.price ?? product.priceRegular ?? 0,
+  fullPrice: product.priceRegular ?? product.fullPrice,
+  image: product.images?.[0] ?? product.image,
+});
 
 // HOME
 
@@ -95,8 +122,8 @@ function Home() {
   ];
 
   useEffect(() => {
-    load('/api/products.json')
-      .then(setProducts)
+    load<RawProduct[]>('/api/products.json')
+      .then(data => setProducts(data.map(normalizeProduct)))
       .catch(() => setProducts([]));
   }, []);
 
@@ -113,12 +140,12 @@ function Home() {
     .slice(0, 8);
 
   const hot = [...products]
-    .sort(
-      (a, b) =>
-        (b.fullPrice || b.price) -
-        b.price -
-        ((a.fullPrice || a.price) - a.price),
-    )
+    .sort((a, b) => {
+      const discountA = (a.fullPrice ?? a.price) - a.price;
+      const discountB = (b.fullPrice ?? b.price) - b.price;
+
+      return discountB - discountA;
+    })
     .slice(0, 8);
 
   return (
@@ -145,6 +172,7 @@ function Home() {
 
       <section>
         <h2>Brand new models</h2>
+
         <ProductsList products={newest} />
       </section>
 
@@ -159,7 +187,9 @@ function Home() {
           ].map(([label, url, img]) => (
             <Link to={`/${url}`} key={url}>
               <img src={`/img/${img}`} alt={label} />
+
               <h3>{label}</h3>
+
               <span>
                 {products.filter(product => product.category === url).length}
                 {' models'}
@@ -171,6 +201,7 @@ function Home() {
 
       <section>
         <h2>Hot prices</h2>
+
         <ProductsList products={hot} />
       </section>
     </main>
@@ -192,15 +223,15 @@ function Catalog() {
     setLoading(true);
     setError(false);
 
-    load(`/api/${type}.json`)
-      .then(setAll)
+    load<RawProduct[]>(`/api/${type}.json`)
+      .then(data => setAll(data.map(normalizeProduct)))
       .catch(() => setError(true))
       .finally(() => setLoading(false));
   }, [type]);
 
   const sort = params.get('sort') || 'age';
   const per = params.get('perPage') || 'all';
-  const page = Number(params.get('page') || 1);
+  const page = Math.max(1, Number(params.get('page') || 1));
 
   const sorted = useMemo(
     () =>
@@ -216,7 +247,7 @@ function Catalog() {
 
   const size = per === 'all' ? sorted.length : Number(per);
 
-  const pages = Math.max(1, Math.ceil(sorted.length / size));
+  const pages = Math.max(1, Math.ceil(sorted.length / (size || 1)));
 
   const shown =
     per === 'all' ? sorted : sorted.slice((page - 1) * size, page * size);
@@ -246,7 +277,23 @@ function Catalog() {
   return (
     <main className="container page">
       <div className="crumb">
-        <Link to="/">Home</Link> / {label}
+        <Link to="/" aria-label="Home" className="home-breadcrumb">
+          <HomeIcon />
+        </Link>
+
+        <span className="breadcrumb-chevron" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path
+              d="M6 3L11 8L6 13"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </span>
+
+        <span>{label}</span>
       </div>
 
       <h1>{label} page</h1>
@@ -266,6 +313,7 @@ function Catalog() {
         <>
           <div className="filters">
             <label htmlFor="sort-select">Sort by</label>
+
             <select
               id="sort-select"
               value={sort}
@@ -277,6 +325,7 @@ function Catalog() {
             </select>
 
             <label htmlFor="per-page-select">Items on page</label>
+
             <select
               id="per-page-select"
               value={per}
@@ -331,9 +380,25 @@ function Favorites() {
   const { favorites } = useShop();
 
   return (
-    <main className="container page">
-      <div className="crumb">
-        <Link to="/">Home</Link> / Favorites
+    <main className="container page favorites-page">
+      <div className="crumb favorites-breadcrumb">
+        <Link to="/" aria-label="Home" className="home-breadcrumb">
+          <HomeIcon />
+        </Link>
+
+        <span className="breadcrumb-chevron" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path
+              d="M6 3L11 8L6 13"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </span>
+
+        <span>Favorites</span>
       </div>
 
       <h1>Favorites</h1>
@@ -374,6 +439,7 @@ function Cart() {
       {!cart.length ? (
         <div className="empty">
           <img src="/img/cart-is-empty.png" alt="Empty cart" />
+
           <h2>Your cart is empty</h2>
         </div>
       ) : (
@@ -466,7 +532,7 @@ function Details() {
     setPic(0);
 
     Promise.all([
-      load<Product[]>('/api/products.json'),
+      load<RawProduct[]>('/api/products.json'),
       load<ProductDetails[]>('/api/phones.json'),
       load<ProductDetails[]>('/api/tablets.json'),
       load<ProductDetails[]>('/api/accessories.json'),
@@ -474,7 +540,7 @@ function Details() {
       .then(([allProducts, ...categories]) => {
         const all = categories.flat();
 
-        setProducts(allProducts);
+        setProducts(allProducts.map(normalizeProduct));
         setAllDetails(all);
 
         const found = all.find(item => item.id === productId);
@@ -543,6 +609,7 @@ function Details() {
     return (
       <main className="container page">
         <h1>Product was not found</h1>
+
         <Link to="/">Home</Link>
       </main>
     );
@@ -605,6 +672,7 @@ function Details() {
         <div className="product-purchase">
           <div className="details-option-heading">
             <h3>Available colors</h3>
+
             <span className="product-id">ID: {details?.id || productId}</span>
           </div>
 
@@ -650,9 +718,11 @@ function Details() {
           </div>
 
           <div className="details-price">
-            <strong>${details?.priceDiscount || product?.price}</strong>
+            <strong>${details?.priceDiscount ?? product?.price ?? 0}</strong>
 
-            {details?.priceRegular && <del>${details.priceRegular}</del>}
+            {details?.priceRegular != null && (
+              <del>${details.priceRegular}</del>
+            )}
           </div>
 
           <div className="details-actions">
