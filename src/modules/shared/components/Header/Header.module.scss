@@ -1,5 +1,11 @@
 .header {
+  position: sticky;
+  z-index: $z-index-header;
+  top: 0;
+
   border-bottom: 1px solid var(--border-color);
+
+  background-color: var(--bg-color);
   box-shadow: -1px var(--border-color);
 }
 
