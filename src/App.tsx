@@ -20,6 +20,48 @@ import { ProductsList } from './components/ProductsList/ProductsList';
 
 import { HomeIcon, HeartIcon } from './components/Header/Header';
 
+type BreadcrumbItem = {
+  label: string;
+  to?: string;
+};
+
+function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
+  return (
+    <nav className="app-breadcrumb" aria-label="Breadcrumb">
+      <Link to="/" aria-label="Home" className="app-breadcrumb__home">
+        <HomeIcon />
+      </Link>
+
+      {items.map((item, index) => (
+        <div className="app-breadcrumb__item" key={`${item.label}-${index}`}>
+          <svg
+            className="app-breadcrumb__chevron"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M6 3L11 8L6 13"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+
+          {item.to ? (
+            <Link to={item.to}>{item.label}</Link>
+          ) : (
+            <span aria-current="page">{item.label}</span>
+          )}
+        </div>
+      ))}
+    </nav>
+  );
+}
+
 const colorValues: Record<string, string> = {
   black: '#1f2024',
   blue: '#215e9e',
@@ -109,6 +151,60 @@ const normalizeProduct = (product: RawProduct): Product => ({
   image: product.images?.[0] ?? product.image,
 });
 
+function HomeProductsCarousel({
+  title,
+  products,
+}: {
+  title: string;
+  products: Product[];
+}) {
+  const trackRef = useRef<HTMLDivElement>(null);
+
+  const scroll = (direction: -1 | 1) => {
+    const track = trackRef.current;
+    const card = track?.querySelector<HTMLElement>('.product-card');
+
+    if (!track || !card) {
+      return;
+    }
+
+    track.scrollBy({
+      left: direction * (card.getBoundingClientRect().width + 16),
+      behavior: 'smooth',
+    });
+  };
+
+  return (
+    <section className="home-products-section">
+      <div className="home-products-heading">
+        <h2>{title}</h2>
+
+        <div className="home-products-controls">
+          <button
+            type="button"
+            aria-label={`Previous ${title}`}
+            onClick={() => scroll(-1)}
+          >
+            ‹
+          </button>
+
+          <button
+            type="button"
+            aria-label={`Next ${title}`}
+            onClick={() => scroll(1)}
+          >
+            ›
+          </button>
+        </div>
+      </div>
+
+      <div className="home-products-track" ref={trackRef}>
+        <ProductsList products={products} />
+      </div>
+    </section>
+  );
+}
+
 // HOME
 
 function Home() {
@@ -128,12 +224,12 @@ function Home() {
   }, []);
 
   useEffect(() => {
-    const timer = setInterval(() => {
-      setSlide(current => (current + 1) % 3);
+    const timer = window.setInterval(() => {
+      setSlide(current => (current + 1) % banners.length);
     }, 5000);
 
-    return () => clearInterval(timer);
-  }, []);
+    return () => window.clearInterval(timer);
+  }, [banners.length]);
 
   const newest = [...products]
     .sort((a, b) => (b.year || 0) - (a.year || 0))
@@ -150,43 +246,62 @@ function Home() {
 
   return (
     <main className="container home">
-      <h1 className="visually-hidden">Product Catalog</h1>
+      <h1 className="home-welcome">Welcome to Nice Gadgets store!</h1>
 
       <section className="hero">
-        <button onClick={() => setSlide((slide + 2) % 3)}>‹</button>
+        <button
+          type="button"
+          className="hero-prev"
+          aria-label="Previous banner"
+          onClick={() => setSlide(current => (current + 2) % banners.length)}
+        >
+          ‹
+        </button>
 
         <img src={banners[slide]} alt="Featured collection" />
 
-        <button onClick={() => setSlide((slide + 1) % 3)}>›</button>
+        <button
+          type="button"
+          className="hero-next"
+          aria-label="Next banner"
+          onClick={() => setSlide(current => (current + 1) % banners.length)}
+        >
+          ›
+        </button>
       </section>
 
       <div className="dots">
         {banners.map((_, index) => (
           <button
+            type="button"
             key={index}
             className={slide === index ? 'active' : ''}
+            aria-label={`Show banner ${index + 1}`}
+            aria-pressed={slide === index}
             onClick={() => setSlide(index)}
           />
         ))}
       </div>
 
-      <section>
-        <h2>Brand new models</h2>
-
-        <ProductsList products={newest} />
-      </section>
+      <HomeProductsCarousel title="Brand new models" products={newest} />
 
       <section className="categories">
         <h2>Shop by category</h2>
 
         <div>
           {[
-            ['Phones', 'phones', 'category-phones.webp'],
-            ['Tablets', 'tablets', 'category-tablets.webp'],
-            ['Accessories', 'accessories', 'category-accessories.webp'],
+            ['Phones', 'phones', 'MobilePhone.png'],
+            ['Tablets', 'tablets', 'category-tablets.png'],
+            ['Accessories', 'accessories', 'category-accessories.png'],
           ].map(([label, url, img]) => (
-            <Link to={`/${url}`} key={url}>
-              <img src={`/img/${img}`} alt={label} />
+            <Link
+              to={`/${url}`}
+              key={url}
+              className={`category-card category-card--${url}`}
+            >
+              <div className="category-card__image">
+                <img src={`/img/${img}`} alt={label} />
+              </div>
 
               <h3>{label}</h3>
 
@@ -199,11 +314,7 @@ function Home() {
         </div>
       </section>
 
-      <section>
-        <h2>Hot prices</h2>
-
-        <ProductsList products={hot} />
-      </section>
+      <HomeProductsCarousel title="Hot prices" products={hot} />
     </main>
   );
 }
@@ -276,25 +387,7 @@ function Catalog() {
 
   return (
     <main className="container page">
-      <div className="crumb">
-        <Link to="/" aria-label="Home" className="home-breadcrumb">
-          <HomeIcon />
-        </Link>
-
-        <span className="breadcrumb-chevron" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path
-              d="M6 3L11 8L6 13"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </span>
-
-        <span>{label}</span>
-      </div>
+      <Breadcrumb items={[{ label: label }]} />
 
       <h1>{label} page</h1>
 
@@ -311,32 +404,38 @@ function Catalog() {
         <p>There are no {type} yet</p>
       ) : (
         <>
-          <div className="filters">
-            <label htmlFor="sort-select">Sort by</label>
+          <div className="catalog-filters">
+            <div className="catalog-filter catalog-filter--sort">
+              <label htmlFor="sort-select">Sort by</label>
 
-            <select
-              id="sort-select"
-              value={sort}
-              onChange={event => update('sort', event.target.value)}
-            >
-              <option value="age">Newest</option>
-              <option value="title">Alphabetically</option>
-              <option value="price">Cheapest</option>
-            </select>
+              <select
+                id="sort-select"
+                className="catalog-select catalog-select--sort"
+                value={sort}
+                onChange={event => update('sort', event.target.value)}
+              >
+                <option value="age">Newest</option>
+                <option value="title">Alphabetically</option>
+                <option value="price">Cheapest</option>
+              </select>
+            </div>
 
-            <label htmlFor="per-page-select">Items on page</label>
+            <div className="catalog-filter catalog-filter--per-page">
+              <label htmlFor="per-page-select">Items on page</label>
 
-            <select
-              id="per-page-select"
-              value={per}
-              onChange={event => update('perPage', event.target.value)}
-            >
-              {['4', '8', '16', 'all'].map(value => (
-                <option key={value} value={value}>
-                  {value}
-                </option>
-              ))}
-            </select>
+              <select
+                id="per-page-select"
+                className="catalog-select catalog-select--per-page"
+                value={per}
+                onChange={event => update('perPage', event.target.value)}
+              >
+                {['4', '8', '16', 'all'].map(value => (
+                  <option key={value} value={value}>
+                    {value}
+                  </option>
+                ))}
+              </select>
+            </div>
           </div>
 
           <ProductsList products={shown} />
@@ -381,25 +480,7 @@ function Favorites() {
 
   return (
     <main className="container page favorites-page">
-      <div className="crumb favorites-breadcrumb">
-        <Link to="/" aria-label="Home" className="home-breadcrumb">
-          <HomeIcon />
-        </Link>
-
-        <span className="breadcrumb-chevron" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path
-              d="M6 3L11 8L6 13"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </span>
-
-        <span>Favorites</span>
-      </div>
+      <Breadcrumb items={[{ label: 'Favorites' }]} />
 
       <h1>Favorites</h1>
 
@@ -430,9 +511,7 @@ function Cart() {
 
   return (
     <main className="container page">
-      <div className="crumb">
-        <Link to="/">Home</Link> / Cart
-      </div>
+      <Breadcrumb items={[{ label: 'Cart' }]} />
 
       <h1>Cart</h1>
 
@@ -624,19 +703,12 @@ function Details() {
 
   return (
     <main className="container page details-page">
-      <div className="crumb details-breadcrumbs">
-        <Link to="/" aria-label="Home" className="home-breadcrumb">
-          <HomeIcon />
-        </Link>
-
-        <span>/</span>
-
-        <Link to={`/${category}`}>{category}</Link>
-
-        <span>/</span>
-
-        <span className="current-crumb">{productName}</span>
-      </div>
+      <Breadcrumb
+        items={[
+          { label: category || '', to: `/${category}` },
+          { label: productName || '' },
+        ]}
+      />
 
       <button className="back" onClick={() => navigate(-1)}>
         ← Back

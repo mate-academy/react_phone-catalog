@@ -1,3 +1,4 @@
+import './ProductCard.scss';
 import { Link } from 'react-router-dom';
 import { Product, useShop } from '../../context/ShopContext';
 import { HeartIcon } from '../Header/Header';
@@ -7,17 +8,24 @@ export const ProductCard = ({ product }: { product: Product }) => {
 
   const added = cart.some(item => item.product.id === product.id);
   const favorite = favorites.some(item => item.id === product.id);
-  const image = `/${product.image || 'img/product-not-found.png'}`;
-  const id = product.itemId || product.id;
 
+  const images = (
+    product.images?.length
+      ? product.images
+      : [product.image || 'img/product-not-found.png']
+  ).map(src => `/${src.replace(/^\/+/, '')}`);
+
+  const id = product.itemId || product.id;
   const price = Number(product.price);
   const fullPrice = Number(product.fullPrice);
 
   return (
     <article className="product-card">
-      <Link to={`/product/${id}`} className="product-image">
-        <img src={image} alt={product.name} />
-      </Link>
+      <div className="product-gallery">
+        <Link to={`/product/${id}`} className="product-image">
+          <img src={images[0]} alt={product.name} />
+        </Link>
+      </div>
 
       <Link to={`/product/${id}`} className="product-title">
         {product.name}

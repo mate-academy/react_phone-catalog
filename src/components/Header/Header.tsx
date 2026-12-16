@@ -1,3 +1,4 @@
+import './Header.scss';
 import { useEffect, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { useShop } from '../../context/ShopContext';
