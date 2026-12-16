@@ -27,7 +27,13 @@ export const useProductDetails = () => {
     isValidCategory(category) && productId ? category : skipToken,
   );
 
-  const { data: products } = useGetProductsQuery();
+  const {
+    data: products,
+    isLoading: isCatalogLoading,
+    isFetching: isCatalogFetching,
+    isError: isCatalogError,
+    refetch: refetchCatalog,
+  } = useGetProductsQuery();
 
   const catalogProduct = products?.find(
     item => item.itemId === productId && item.category === category,
@@ -50,6 +56,16 @@ export const useProductDetails = () => {
   const handleBack = useBackNavigation(
     isValidCategory(category) ? `/${category}` : '/',
   );
+
+  const handleReload = () => {
+    if (isError) {
+      void refetch();
+    }
+
+    if (isCatalogError) {
+      void refetchCatalog();
+    }
+  };
 
   const handleVariantChange = (color: string, capacity: string) => {
     if (!product) {
@@ -75,9 +91,13 @@ export const useProductDetails = () => {
     product,
     catalogProduct,
     suggestedProducts,
-    isLoading: isLoading || (isFetching && !categoryProducts),
-    isError,
-    refetch,
+    isLoading:
+      isLoading ||
+      (isFetching && !categoryProducts) ||
+      isCatalogLoading ||
+      (isCatalogFetching && !products),
+    isError: isError || isCatalogError,
+    refetch: handleReload,
     handleBack,
     handleVariantChange,
   };

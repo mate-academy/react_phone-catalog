@@ -48,11 +48,13 @@ export const ProductPurchasePanel = ({
         />
       </div>
 
-      {catalogProduct && (
-        <div className={s.actions}>
+      <div className={s.actions}>
+        {catalogProduct ? (
           <ProductActions product={catalogProduct} variant="details" />
-        </div>
-      )}
+        ) : (
+          <p>This product is currently unavailable</p>
+        )}
+      </div>
 
       <div className={s.shortSpecs}>
         <ProductSpecs
