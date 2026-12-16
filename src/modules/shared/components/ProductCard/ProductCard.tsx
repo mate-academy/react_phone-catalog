@@ -7,9 +7,14 @@ import { Link } from 'react-router-dom';
 type Props = {
   good: Good;
   catalog?: boolean;
+  productDetailsPage?: boolean;
 };
 
-export const ProductCard: React.FC<Props> = ({ good, catalog }) => {
+export const ProductCard: React.FC<Props> = ({
+  good,
+  catalog,
+  productDetailsPage = false,
+}) => {
   const {
     name,
     fullPrice,
@@ -28,12 +33,14 @@ export const ProductCard: React.FC<Props> = ({ good, catalog }) => {
         [styles.container_catalog]: catalog,
       })}
     >
-      <Link to={`/${category}/${itemId}`} className={styles.image_container}>
+      <Link
+        to={`/${category}/${itemId}`}
+        className={styles.link}
+        state={productDetailsPage}
+      >
         <img src={image} alt={name} className={styles.image} />
-      </Link>
 
-      <Link to={`/${category}/${itemId}`} className={styles.name}>
-        {name}
+        <p className={styles.name}>{name}</p>
       </Link>
 
       <div className={styles.price_container}>

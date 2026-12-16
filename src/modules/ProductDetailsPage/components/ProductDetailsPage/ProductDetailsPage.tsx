@@ -34,11 +34,17 @@ export const ProductDetailsPage = () => {
 
   const timerLoaderByIdRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const timerLoaderByOptionsRef = useRef<ReturnType<typeof setTimeout> | null>(
-    null,
+  const isPageReload = useRef(
+    (
+      performance.getEntriesByType('navigation')[0] as
+        | PerformanceNavigationTiming
+        | undefined
+    )?.type === 'reload',
   );
 
   const navigate = useNavigate();
+
+  const isFromSuggestedProducts = state === true;
 
   const productFromNavigation = state?.product;
 
@@ -59,22 +65,17 @@ export const ProductDetailsPage = () => {
   }, []);
 
   useEffect(() => {
-    setIsLoading(true);
-
-    if (productFromNavigation?.id === productId) {
+    if (productFromNavigation?.id === productId && !isPageReload.current) {
+      setIsLoading(false);
       setProductDetails(productFromNavigation);
       setProcessedProductId(productId);
 
-      timerLoaderByOptionsRef.current = setTimeout(() => {
-        setIsLoading(false);
-      }, 500);
-
-      return () => {
-        if (timerLoaderByOptionsRef.current) {
-          clearTimeout(timerLoaderByOptionsRef.current);
-        }
-      };
+      return;
     }
+
+    isPageReload.current = false;
+
+    setIsLoading(true);
 
     const loadProductById = async () => {
       if (!productId) {
@@ -97,10 +98,20 @@ export const ProductDetailsPage = () => {
 
         setProductDetails(data);
       } finally {
-        timerLoaderByIdRef.current = setTimeout(() => {
+        if (isFromSuggestedProducts) {
           setIsLoading(false);
           setProcessedProductId(productId);
-        }, 500);
+
+          window.scrollTo({
+            top: 0,
+            behavior: 'smooth',
+          });
+        } else {
+          timerLoaderByIdRef.current = setTimeout(() => {
+            setIsLoading(false);
+            setProcessedProductId(productId);
+          }, 500);
+        }
       }
     };
 
@@ -126,6 +137,7 @@ export const ProductDetailsPage = () => {
     );
 
     navigate(`/${data?.category}/${data?.id}`, {
+      replace: true,
       state: { product: data },
     });
   };
@@ -152,7 +164,11 @@ export const ProductDetailsPage = () => {
             onOptionChange={loadProductByOptions}
           />
 
-          <CardSlider title="You may also like" goods={suggestedProducts} />
+          <CardSlider
+            title="You may also like"
+            goods={suggestedProducts}
+            productDetailsPage
+          />
         </>
       ) : (
         <div className={styles.error}>Product was not found</div>

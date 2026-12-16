@@ -4,12 +4,10 @@
   -webkit-line-clamp: 2;
   line-clamp: 2;
   overflow: hidden;
-  text-decoration: none;
   font-size: 14px;
   line-height: $product-name-line-hight;
   font-weight: 500;
   color: $black-color;
-  margin-bottom: 8px;
   min-height: $product-name-line-hight * 2;
 }
 
@@ -47,19 +45,22 @@
   }
 }
 
-.image_container {
+.link {
   display: flex;
-  justify-content: center;
-  margin-bottom: 24px;
+  flex-direction: column;
+  text-decoration: none;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+
+.image {
+  height: 129px;
+  align-self: center;
   transition: 0.3s;
 
   &:hover {
     transform: scale(1.1);
   }
-}
-
-.image {
-  height: 129px;
 
   @include on-tablet {
     height: 202px;

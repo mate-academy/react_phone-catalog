@@ -9,12 +9,14 @@ type Props = {
   title: string;
   goods: Good[];
   isLoading?: boolean;
+  productDetailsPage?: boolean;
 };
 
 export const CardSlider: React.FC<Props> = ({
   title,
   goods,
   isLoading = false,
+  productDetailsPage = false,
 }) => {
   const sliderRef = useRef<HTMLDivElement>(null);
 
@@ -88,7 +90,11 @@ export const CardSlider: React.FC<Props> = ({
       </div>
 
       <div className={styles.cards} ref={sliderRef} onScroll={handleScroll}>
-        {isLoading ? <Loader /> : <ProductList goods={goods} />}
+        {isLoading ? (
+          <Loader />
+        ) : (
+          <ProductList goods={goods} productDetailsPage={productDetailsPage} />
+        )}
       </div>
     </section>
   );

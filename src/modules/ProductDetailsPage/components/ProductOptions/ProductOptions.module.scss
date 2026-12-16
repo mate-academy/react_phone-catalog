@@ -22,12 +22,16 @@
   border-radius: 50%;
   cursor: pointer;
 
-  &_selected {
-    border-color: $black-color;
-  }
-
   &:hover {
     border-color: $gray-icons;
+  }
+
+  &_selected {
+    border-color: $black-color;
+
+    &:hover {
+      border-color: $black-color;
+    }
   }
 }
 
@@ -39,6 +43,12 @@
   height: 26px;
   border-radius: 50%;
   cursor: pointer;
+}
+
+.small_text {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 15px;
 }
 
 .capacity_container {
