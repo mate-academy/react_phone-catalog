@@ -2,28 +2,19 @@ import { useMemo } from 'react';
 
 import { Container } from '@shared/components/Container';
 import { ProductsSlider } from '@shared/components/ProductsSlider';
-import { useGetProductsQuery } from '@store/api/catalogApi';
+import type { Product } from '@shared/types';
 
 import styles from './BrandNewModels.module.scss';
 
-export const BrandNewModels = () => {
-  const { data: products, isLoading, isError } = useGetProductsQuery();
+interface BrandNewModelsProps {
+  products: Product[];
+}
 
-  const newestProducts = useMemo(() => {
-    if (!products) {
-      return [];
-    }
-
-    return [...products].sort((a, b) => b.year - a.year);
-  }, [products]);
-
-  if (isLoading) {
-    return <p>Loading products...</p>;
-  }
-
-  if (isError) {
-    return <p>Failed to load products.</p>;
-  }
+export const BrandNewModels = ({ products }: BrandNewModelsProps) => {
+  const newestProducts = useMemo(
+    () => [...products].sort((a, b) => b.year - a.year),
+    [products],
+  );
 
   return (
     <section className={styles.section}>

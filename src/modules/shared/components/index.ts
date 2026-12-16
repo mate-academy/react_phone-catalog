@@ -2,6 +2,7 @@ export { BackButton } from './BackButton';
 export { Breadcrumbs } from './Breadcrumbs';
 export { Container } from './Container';
 export { ErrorBoundary } from './ErrorBoundary';
+export { ErrorState } from './ErrorState';
 export { Footer } from './Footer';
 export { Header } from './Header';
 export { Layout } from './Layout';

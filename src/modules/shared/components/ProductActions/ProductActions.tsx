@@ -27,6 +27,8 @@ export const ProductActions = ({
     selectFavoritesItems(state).some(item => item.id === product.id),
   );
 
+  const heartIcon = isFavorite ? 'icon-heart-filled' : 'icon-heart';
+
   const handleAddToCart = () => {
     if (!isInCart) {
       dispatch(addToCart(product));
@@ -62,7 +64,9 @@ export const ProductActions = ({
         aria-pressed={isFavorite}
       >
         <svg className={s.heartIcon} aria-hidden="true">
-          <use href={`${import.meta.env.BASE_URL}img/sprite.svg#icon-heart`} />
+          <use
+            href={`${import.meta.env.BASE_URL}img/sprite.svg#${heartIcon}`}
+          />
         </svg>
       </button>
     </div>

@@ -1,18 +1,21 @@
 import { Navigate, useLocation } from 'react-router-dom';
 
-import { Breadcrumbs } from '@shared/components/Breadcrumbs';
-import { Container } from '@shared/components/Container';
-import { ProductsList } from '@shared/components/ProductsList';
-import { Select } from '@shared/components/Select';
+import {
+  Breadcrumbs,
+  Container,
+  ErrorState,
+  Loader,
+  Pagination,
+  ProductsList,
+  Select,
+} from '@shared/components';
 import { CATEGORY_CONFIG, isValidCategory } from '@shared/constants/categories';
 
+import { PER_PAGE_OPTIONS, type PerPage } from './constants/perPageOptions';
 import { SORT_OPTIONS, type SortBy } from './constants/sortOptions';
 import { useCatalog } from './hooks/useCatalog';
 
-import { Loader } from '@shared/components';
-import { Pagination } from '@shared/components/Pagination';
 import s from './ProductPage.module.scss';
-import { PER_PAGE_OPTIONS, PerPage } from './constants/perPageOptions';
 
 export const ProductPage = () => {
   const { pathname } = useLocation();
@@ -47,24 +50,19 @@ export const ProductPage = () => {
 
       <section className={s.products}>
         <h1 className={s.productTitle}>{title} page</h1>
+
         {isLoading && <Loader />}
 
-        {!isLoading && isError && (
-          <div role="alert">
-            <p>Something went wrong</p>
-
-            <button type="button" onClick={() => refetch()}>
-              Reload
-            </button>
-          </div>
-        )}
+        {!isLoading && isError && <ErrorState onRetry={refetch} />}
 
         {!isLoading && !isError && totalCount === 0 && (
           <p>There are no {category} yet</p>
         )}
+
         {!isLoading && !isError && totalCount > 0 && (
           <>
             <p className={s.productCount}>{totalCount} models</p>
+
             <div className={s.catalogControls}>
               <div className={s.sortControl}>
                 <Select<SortBy>
@@ -84,6 +82,7 @@ export const ProductPage = () => {
                 />
               </div>
             </div>
+
             <div className={s.catalog}>
               <ProductsList products={products} />
 

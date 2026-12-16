@@ -2,30 +2,22 @@ import { useMemo } from 'react';
 
 import { Container } from '@shared/components/Container';
 import { ProductsSlider } from '@shared/components/ProductsSlider';
-import { useGetProductsQuery } from '@store/api/catalogApi';
+import type { Product } from '@shared/types';
 
 import s from './HotPrices.module.scss';
 
-export const HotPrices = () => {
-  const { data: products, isLoading, isError } = useGetProductsQuery();
+interface HotPricesProps {
+  products: Product[];
+}
 
-  const hotProducts = useMemo(() => {
-    if (!products) {
-      return [];
-    }
-
-    return products
-      .filter(product => product.fullPrice > product.price)
-      .sort((a, b) => b.fullPrice - b.price - (a.fullPrice - a.price));
-  }, [products]);
-
-  if (isLoading) {
-    return <p>Loading products...</p>;
-  }
-
-  if (isError) {
-    return <p>Failed to load products.</p>;
-  }
+export const HotPrices = ({ products }: HotPricesProps) => {
+  const hotProducts = useMemo(
+    () =>
+      products
+        .filter(product => product.fullPrice > product.price)
+        .sort((a, b) => b.fullPrice - b.price - (a.fullPrice - a.price)),
+    [products],
+  );
 
   return (
     <section className={s.section}>

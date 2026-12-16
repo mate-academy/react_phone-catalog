@@ -1,15 +1,17 @@
-import type { Category } from '@shared/types/Product';
-import { useGetProductsQuery } from '@store/api/catalogApi';
+import type { Category, Product } from '@shared/types/Product';
 import { useMemo } from 'react';
+
 import { categories } from './categories';
 import { CategoryCard } from './CategoryCard';
 
 import { Container } from '@shared/components/Container';
 import s from './ShopByCategory.module.scss';
 
-export const ShopByCategory = () => {
-  const { data: products, isLoading, isError } = useGetProductsQuery();
+interface ShopByCategoryProps {
+  products: Product[];
+}
 
+export const ShopByCategory = ({ products }: ShopByCategoryProps) => {
   const categoryCounts = useMemo(() => {
     const counts: Record<Category, number> = {
       phones: 0,
@@ -17,20 +19,12 @@ export const ShopByCategory = () => {
       accessories: 0,
     };
 
-    for (const product of products ?? []) {
+    for (const product of products) {
       counts[product.category] += 1;
     }
 
     return counts;
   }, [products]);
-
-  if (isLoading) {
-    return <p>Loading products...</p>;
-  }
-
-  if (isError) {
-    return <p>Failed to load products.</p>;
-  }
 
   return (
     <section className={s.shopByCategory}>

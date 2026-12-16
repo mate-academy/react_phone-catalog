@@ -2,6 +2,7 @@ import {
   BackButton,
   Breadcrumbs,
   Container,
+  ErrorState,
   Loader,
   NotFoundState,
   ProductsSlider,
@@ -34,13 +35,10 @@ export const ProductDetailsPage = () => {
 
   if (isError) {
     return (
-      <Container>
-        <p>Something went wrong</p>
-
-        <button type="button" onClick={() => refetch()}>
-          Reload
-        </button>
-      </Container>
+      <ErrorState
+        onRetry={refetch}
+        message="We couldn't load the product. Please try again."
+      />
     );
   }
 
