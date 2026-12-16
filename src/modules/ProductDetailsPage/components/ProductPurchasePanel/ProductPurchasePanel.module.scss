@@ -1,0 +1,28 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+}
+
+.colors,
+.capacity {
+  padding-bottom: $product-purchase-panel-selector-spacing;
+  border-bottom: $product-purchase-panel-divider-width solid var(--elements);
+}
+
+.capacity {
+  padding-top: $product-purchase-panel-selector-spacing;
+}
+
+.price {
+  margin-top: $product-purchase-panel-price-margin-top;
+}
+
+.actions {
+  margin-top: $product-purchase-panel-actions-margin-top;
+}
+
+.shortSpecs {
+  margin-top: $product-purchase-panel-specs-margin-top;
+}

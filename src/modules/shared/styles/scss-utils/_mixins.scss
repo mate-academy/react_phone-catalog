@@ -1,0 +1,74 @@
+@use 'breakpoints' as *;
+@use 'variables' as *;
+
+@mixin hover-scale-img {
+  will-change: transform;
+  transition: transform var(--transition-speed, 0.3s) ease;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+@mixin reset-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@mixin on-tablet {
+  @media (min-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin on-desktop {
+  @media (min-width: $bp-desktop) {
+    @content;
+  }
+}
+
+@mixin page-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+
+  @include on-tablet {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  @include on-desktop {
+    grid-template-columns: repeat(24, 32px);
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+@mixin section-title {
+  font-size: $section-title-font-size;
+  font-weight: $section-title-font-weight;
+  line-height: $section-title-line-height;
+  color: var(--text-primary);
+
+  @include on-tablet {
+    font-size: $section-title-font-size-desktop;
+    line-height: $section-title-line-height-desktop;
+  }
+}
+
+@mixin product-info-title {
+  margin: 0;
+  margin-bottom: $product-info-title-margin-bottom;
+  padding-bottom: $product-info-title-padding-bottom;
+  border-bottom: $product-info-title-border-width solid var(--elements);
+
+  font-size: $product-info-title-font-size;
+  font-weight: $product-info-title-font-weight;
+  line-height: $product-info-title-line-height;
+  color: var(--text-primary);
+
+  @include on-tablet {
+    font-size: $product-info-title-font-size-desktop;
+    line-height: $product-info-title-line-height-desktop;
+  }
+}

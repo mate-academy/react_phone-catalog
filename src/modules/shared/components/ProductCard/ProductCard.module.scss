@@ -1,0 +1,121 @@
+.productCard {
+  display: flex;
+  flex-direction: column;
+  gap: $product-card-gap;
+
+  width: 100%;
+  height: 100%;
+  padding: $product-card-padding;
+
+  background-color: var(--bg-product-card-color);
+  box-shadow: inset 0 0 0 1px var(--product-card-border);
+}
+
+.productImage {
+  display: block;
+  width: 100%;
+  height: $product-card-image-height-mobile;
+  object-fit: contain;
+
+  @include hover-scale-img;
+
+  @include on-tablet {
+    height: $product-card-image-height-tablet;
+  }
+
+  @include on-desktop {
+    height: $product-card-image-height-desktop;
+  }
+}
+
+.productName {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  min-height: (
+    $product-card-title-line-height-mobile * $product-card-title-lines
+  );
+
+  font-size: $product-card-title-font-size;
+  font-weight: $product-card-title-font-weight;
+  line-height: $product-card-title-line-height-mobile;
+  color: var(--text-primary);
+
+  @include on-tablet {
+    min-height: $title-min-height-tablet;
+    line-height: $product-card-title-line-height-tablet;
+  }
+
+  @include on-desktop {
+    min-height: $title-min-height-desktop;
+  }
+}
+
+.prices {
+  padding-bottom: $product-card-gap;
+  border-bottom: $product-card-divider-width solid var(--elements);
+}
+
+.productSpecs {
+  @include on-tablet {
+    padding-block: $product-card-gap;
+  }
+}
+
+.productSpec {
+  display: flex;
+  justify-content: space-between;
+
+  font-size: $product-card-spec-font-size;
+  font-weight: $product-card-spec-font-weight;
+  line-height: $product-card-spec-line-height;
+  color: var(--text-secondary);
+}
+
+.productSpecValue {
+  color: var(--text-primary);
+  text-align: right;
+}
+
+.productCardButtons {
+  display: flex;
+  gap: $product-card-gap;
+  margin-top: auto;
+}
+
+.addToCart {
+  flex: 1;
+
+  // width: $product-card-cart-button-width;
+  height: $product-card-button-height;
+
+  font-size: $product-card-button-font-size;
+  font-weight: $product-card-button-font-weight;
+  line-height: $product-card-button-line-height;
+  color: var(--text-primary);
+  text-align: center;
+
+  background: var(--accent-color);
+}
+
+.iconHeart {
+  cursor: pointer;
+
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+
+  width: $product-card-favorite-button-size;
+  height: $product-card-button-height;
+
+  color: var(--text-primary);
+
+  background-color: var(--surface2);
+}
+
+.heartIcon {
+  width: $product-card-heart-icon-size;
+  height: $product-card-heart-icon-size;
+  fill: currentColor;
+}

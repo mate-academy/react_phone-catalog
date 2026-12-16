@@ -1,0 +1,65 @@
+.pagination {
+  display: flex;
+  gap: $pagination-gap;
+  align-items: center;
+  justify-content: center;
+}
+
+.pageLink,
+.arrow,
+.breakLink {
+  cursor: pointer;
+
+  display: grid;
+  place-items: center;
+
+  width: $pagination-button-size;
+  height: $pagination-button-size;
+
+  transition:
+    background-color $transition-speed $transition-func,
+    border-color $transition-speed $transition-func,
+    color $transition-speed $transition-func;
+}
+
+.pageLink,
+.breakLink {
+  border: $pagination-border-width solid var(--product-card-border);
+  color: var(--text-primary);
+  background-color: var(--surface1);
+  &:not(.activeLink):hover {
+    background-color: var(--elements);
+  }
+}
+
+.activeLink {
+  border-color: transparent;
+  color: var(--on-accent);
+  background-color: var(--accent-color);
+}
+
+.previous {
+  margin-inline-end: $pagination-arrow-margin;
+}
+
+.next {
+  margin-inline-start: $pagination-arrow-margin;
+}
+
+.arrow {
+  border: $pagination-border-width solid var(--control-border);
+  color: var(--text-primary);
+  background-color: var(--surface2);
+
+  &:not(.disabledLink):hover {
+    border-color: var(--control-hover-border);
+    background-color: var(--control-hover-bg);
+  }
+
+  &.disabledLink {
+    cursor: not-allowed;
+    border-color: var(--elements);
+    color: var(--gray-icons);
+    background-color: transparent;
+  }
+}

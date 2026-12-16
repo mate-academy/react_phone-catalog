@@ -1,0 +1,41 @@
+.button {
+  cursor: pointer;
+
+  display: inline-flex;
+  gap: $back-button-gap;
+  align-items: center;
+
+  padding: 0;
+  border: 0;
+
+  font-family: inherit;
+  font-size: $back-button-font-size;
+  font-weight: $back-button-font-weight;
+  line-height: $back-button-line-height;
+  color: var(--text-primary);
+
+  background-color: transparent;
+
+  transition: color $transition-speed $transition-func;
+
+  &:hover {
+    color: var(--accent-color);
+  }
+
+  &:focus-visible {
+    outline: $back-button-focus-width solid var(--text-primary);
+    outline-offset: $back-button-focus-offset;
+  }
+}
+
+.icon {
+  flex-shrink: 0;
+
+  box-sizing: border-box;
+  width: $icon-size;
+  height: $icon-size;
+  padding-block: $chevron-padding-block;
+  padding-inline: $chevron-padding-inline;
+
+  fill: currentColor;
+}

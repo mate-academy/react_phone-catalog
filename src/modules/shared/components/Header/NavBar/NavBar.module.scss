@@ -1,0 +1,71 @@
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: $space-16;
+
+  @include on-tablet {
+    flex-direction: row;
+    gap: $space-32;
+  }
+
+  @include on-desktop {
+    gap: $space-64;
+  }
+}
+
+.navItem {
+  text-align: center;
+}
+
+.navLink {
+  position: relative;
+
+  display: block;
+
+  padding-block: $space-8;
+
+  font-size: $font-size-small;
+  font-weight: $font-weight-extrabold;
+  line-height: 11px;
+  color: var(--mobile-menu-link-color);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  transition: color $transition-speed $transition-func;
+
+  @include on-tablet {
+    padding-block: 18.5px;
+  }
+
+  @include on-desktop {
+    padding-block: 26.5px;
+  }
+
+  &::after {
+    content: '';
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+
+    height: 2px;
+
+    background-color: var(--text-primary);
+
+    transition: transform $transition-speed $transition-func;
+  }
+
+  &:hover,
+  &:focus-visible,
+  &.isActive {
+    color: var(--text-primary);
+  }
+
+  &:hover::after,
+  &:focus-visible::after,
+  &.isActive::after {
+    transform: scaleX(1);
+  }
+}

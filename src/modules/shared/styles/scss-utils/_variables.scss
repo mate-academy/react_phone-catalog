@@ -1,0 +1,539 @@
+@use 'sass:list';
+
+// ========================================
+// FOUNDATION TOKENS
+// ========================================
+
+// Spacing
+
+$space-4: 4px;
+$space-8: 8px;
+$space-16: 16px;
+$space-24: 24px;
+$space-32: 32px;
+$space-36: 36px;
+$space-40: 40px;
+$space-56: 56px;
+$space-64: 64px;
+$space-80: 80px;
+
+// Font family
+
+$main-font-family: Mont;
+$main-font-style: normal;
+
+// Font sizes
+
+$font-size-small: 12px;
+$font-size-body: 14px;
+$font-size-base: 16px;
+$font-size-heading-sm: 20px;
+$font-size-heading-md: 22px;
+$font-size-heading-lg: 32px;
+$font-size-heading-xl: 48px;
+
+// Font weights
+
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+// Line heights
+
+$line-height-small: 15px;
+$line-height-base: 20px;
+$line-height-body: 21px;
+$line-height-heading-sm: 26px;
+$line-height-heading-md: 31px;
+$line-height-heading-lg: 41px;
+$line-height-heading-xl: 56px;
+
+// Controls
+
+$control-size-sm: 32px;
+$control-size-md: 40px;
+$control-size-lg: 48px;
+
+// Borders
+
+$border-width-default: 1px;
+$focus-outline-width: 2px;
+
+// Icons
+
+$icon-size: 16px;
+$chevron-icon-width: 5.33px;
+$chevron-icon-height: 9.33px;
+$chevron-padding-inline: 5.33px;
+$chevron-padding-block: 3.33px;
+
+// Animations
+
+$transition-speed: 0.3s;
+$transition-func: ease-in-out;
+
+// Z-Index
+
+$z-index-base: 1;
+$z-index-header: 100;
+$z-index-modal: 1000;
+
+// ========================================
+// GLOBAL LAYOUT
+// ========================================
+
+// Breakpoints
+
+$mobile-min-width: 320px;
+$tablet-min-width: 640px;
+$desktop-min-width: 1200px;
+
+// Container
+
+$max-content-width: 1200px;
+$padd-inline--sm: $space-16;
+$padd-inline--md: $space-24;
+$padd-inline--lg: $space-32;
+
+// Sections
+
+$section-gap: $space-24;
+$section-gap-tablet: $space-32;
+$section-gap-desktop: $space-56;
+
+// ========================================
+// GLOBAL TYPOGRAPHY
+// ========================================
+
+// Base
+
+$basic-font-size: $font-size-base;
+$main-font-weight: $font-weight-semibold;
+$main-font-size: $font-size-body;
+$main-line-height: $line-height-body;
+
+// H1
+
+$h1-font-weight: $font-weight-extrabold;
+$h1-font-size: $font-size-heading-lg;
+$h1-line-height: $line-height-heading-lg;
+$h1-font-size-desktop: $font-size-heading-xl;
+$h1-line-height-desktop: $line-height-heading-xl;
+
+// Section titles
+
+$section-title-font-weight: $font-weight-extrabold;
+$section-title-font-size: $font-size-heading-md;
+$section-title-line-height: $line-height-heading-md;
+$section-title-font-size-desktop: $font-size-heading-lg;
+$section-title-line-height-desktop: $line-height-heading-lg;
+
+// ========================================
+// SHARED COMPONENTS
+// ========================================
+
+// Header
+
+$header-height-sm: 48px;
+$header-height-lg: 64px;
+
+// Legacy alias
+$header-height: $header-height-lg;
+
+// Logo
+
+$logo-font-size-sm: $font-size-base;
+$logo-letter-spacing-sm: -0.5px;
+$logo-width-sm: 64px;
+$logo-height-sm: 22px;
+$logo-width-lg: 80px;
+$logo-height-lg: 26px;
+
+// Breadcrumbs
+
+$breadcrumbs-gap: $space-8;
+$breadcrumbs-font-size: $font-size-small;
+$breadcrumbs-font-weight: $font-weight-semibold;
+$breadcrumbs-line-height: $line-height-small;
+
+// Back Button
+
+$back-button-gap: $space-4;
+$back-button-font-size: $font-size-small;
+$back-button-font-weight: $font-weight-semibold;
+$back-button-line-height: $line-height-small;
+$back-button-focus-width: $focus-outline-width;
+$back-button-focus-offset: $space-4;
+
+// Back To Top
+
+$back-to-top-gap: $space-16;
+$back-to-top-font-weight: $font-weight-bold;
+$back-to-top-font-size: $font-size-small;
+$back-to-top-line-height: $line-height-small;
+$back-to-top-button-width: $control-size-sm;
+$back-to-top-button-height: $control-size-sm;
+$back-to-top-icon-width: 9.33px;
+$back-to-top-icon-height: 5.33px;
+
+// Select
+
+$select-gap: $space-4;
+$select-height: $control-size-md;
+$select-padding-inline: 12px;
+$select-padding-end: $space-32;
+$select-border-width: $border-width-default;
+$select-label-font-size: $font-size-small;
+$select-label-line-height: $line-height-small;
+$select-label-font-weight: $font-weight-bold;
+$select-icon-width: 10px;
+$select-icon-height: 6px;
+$select-icon-offset: 15px;
+
+// Pagination
+
+$pagination-button-size: $control-size-sm;
+$pagination-gap: $space-8;
+$pagination-arrow-margin: $space-8;
+$pagination-border-width: $border-width-default;
+
+// Radio Group
+
+// Layout
+$radio-group-gap: $space-8;
+
+// Legend
+$radio-group-legend-font-size: $font-size-small;
+$radio-group-legend-font-weight: $font-weight-semibold;
+$radio-group-legend-line-height: $line-height-small;
+
+// Option
+$radio-group-option-height: $control-size-sm;
+$radio-group-option-border-width: $border-width-default;
+$radio-group-option-padding-inline: $space-8;
+
+// Text variant
+$radio-group-text-font-size: $font-size-body;
+$radio-group-text-line-height: $line-height-body;
+
+// Swatch variant
+$radio-group-swatch-size: $control-size-sm;
+$radio-group-swatch-padding: 2px;
+
+// Accessibility
+$radio-group-focus-width: $focus-outline-width;
+$radio-group-focus-offset: 2px;
+
+// ========================================
+// SHARED PRODUCT COMPONENTS
+// ========================================
+
+// Product Price
+
+// Layout
+$product-price-gap: $space-8;
+
+// Default price
+$product-price-font-size: $font-size-heading-md;
+$product-price-font-weight: $font-weight-extrabold;
+$product-price-line-height: $line-height-heading-md;
+
+// Old price
+$product-price-old-font-size: $font-size-heading-md;
+$product-price-old-font-weight: $font-weight-semibold;
+$product-price-old-line-height: 28px;
+
+// Details variant
+$product-price-details-font-size: $font-size-heading-lg;
+$product-price-details-line-height: $line-height-heading-lg;
+
+// Product Actions
+
+// Layout
+$product-actions-gap: $space-8;
+$product-actions-size-card: $control-size-md;
+$product-actions-size-details: $control-size-lg;
+$product-actions-border-width: $border-width-default;
+
+// Typography
+$product-actions-font-size: $font-size-body;
+$product-actions-font-weight: $font-weight-bold;
+$product-actions-line-height: $line-height-body;
+
+// Icons
+$product-actions-icon-size: $icon-size;
+
+// Accessibility
+$product-actions-focus-width: $focus-outline-width;
+$product-actions-focus-offset: $space-4;
+
+// Product Specs
+
+// Layout
+$product-specs-gap: $space-8;
+
+// Compact variant
+$product-specs-font-size: $font-size-small;
+$product-specs-font-weight: $font-weight-bold;
+$product-specs-line-height: $line-height-small;
+
+// Full variant
+$product-specs-full-font-size: $font-size-body;
+$product-specs-full-font-weight: $font-weight-semibold;
+$product-specs-full-line-height: $line-height-body;
+
+// Product Card
+
+// Layout
+$product-card-padding: $space-32;
+$product-card-gap: $space-8;
+$product-card-width-mobile: 212px;
+$product-card-width-tablet: 237px;
+$product-card-width-desktop: 272px;
+
+// Image
+$product-card-image-height-mobile: 129px;
+$product-card-image-height-tablet: 181px;
+$product-card-image-height-desktop: 196px;
+
+// Product name
+$product-card-title-font-size: $font-size-body;
+$product-card-title-font-weight: $font-weight-semibold;
+$product-card-title-line-height-mobile: 19.33px;
+$product-card-title-line-height-tablet: $line-height-body;
+$product-card-title-lines: 3;
+$title-min-height-tablet: 79px;
+$title-min-height-desktop: 58px;
+
+// Divider
+$product-card-divider-width: $border-width-default;
+
+// Price — legacy aliases
+$product-card-price-font-size: $product-price-font-size;
+$product-card-price-font-weight: $product-price-font-weight;
+$product-card-price-line-height: $product-price-line-height;
+$product-card-old-price-font-weight: $product-price-old-font-weight;
+$product-card-old-price-line-height: $product-price-old-line-height;
+
+// Specifications — legacy aliases
+$product-card-spec-font-size: $product-specs-font-size;
+$product-card-spec-font-weight: $product-specs-font-weight;
+$product-card-spec-line-height: $product-specs-line-height;
+
+// Buttons — legacy aliases
+$product-card-cart-button-width: 100px;
+$product-card-button-height: $product-actions-size-card;
+$product-card-favorite-button-size: $product-actions-size-card;
+
+// Button typography — legacy aliases
+$product-card-button-font-size: $product-actions-font-size;
+$product-card-button-font-weight: $product-actions-font-weight;
+$product-card-button-line-height: $product-actions-line-height;
+
+// Icons — legacy alias
+$product-card-heart-icon-size: $product-actions-icon-size;
+
+// Products Slider
+
+// Header
+$products-slider-header-gap: 72px;
+$products-slider-header-margin-bottom: $space-24;
+
+// Slides
+$products-slider-slide-gap: $space-16;
+
+// Navigation
+$products-slider-navigation-gap: $space-16;
+$products-slider-navigation-button-size: $control-size-sm;
+$products-slider-navigation-border-width: $border-width-default;
+
+// Navigation icons
+$products-slider-navigation-icon-width: 6px;
+$products-slider-navigation-icon-height: 9px;
+
+// Accessibility
+$products-slider-navigation-focus-width: $focus-outline-width;
+$products-slider-navigation-focus-offset: $space-4;
+
+// ========================================
+// HOME PAGE COMPONENTS
+// ========================================
+
+// Banner Slider
+
+$slider-arrow-gutter: 51px;
+$slider-arrow-gutter-desktop: 48px;
+$slider-arrow-width: $control-size-sm;
+$slider-pagination-height: $control-size-sm;
+$slider-bullet-width: 14px;
+$slider-bullet-height: $space-4;
+$slider-arrow-icon-width: 6px;
+$slider-arrow-icon-height: 10px;
+
+// Shop By Category
+
+$shop-by-category-list-gap-phone: $space-32;
+$shop-by-category-list-gap-tablet: 15px;
+$shop-by-category-title-margin-bottom: $space-24;
+
+// Category Card
+
+// Layout
+$category-card-image-aspect-ratio: 1;
+$category-card-image-margin-bottom: $space-24;
+
+// Title
+$category-card-title-font-size: $font-size-heading-sm;
+$category-card-title-font-weight: $font-weight-bold;
+$category-card-title-line-height: $line-height-heading-sm;
+$category-card-title-margin-bottom: $space-4;
+
+// Count
+$category-card-count-font-size: $font-size-body;
+$category-card-count-font-weight: $font-weight-semibold;
+$category-card-count-line-height: $line-height-body;
+
+// Backgrounds
+$category-card-phones-bg: #6d6474;
+$category-card-tablets-bg: #8d8d92;
+$category-card-accessories-bg: #973d5f;
+
+// Phones image
+$category-card-phones-image-width: 104.9%;
+$category-card-phones-image-height: 124%;
+$category-card-phones-image-left: 12.5%;
+$category-card-phones-image-top: 10.8%;
+
+// Tablets image
+$category-card-tablets-image-width: 148.4%;
+$category-card-tablets-image-height: 148.4%;
+$category-card-tablets-image-left: 6%;
+$category-card-tablets-image-top: 5.4%;
+
+// Accessories image
+$category-card-accessories-image-width: 147.7%;
+$category-card-accessories-image-height: 117.8%;
+$category-card-accessories-image-left: 27.8%;
+$category-card-accessories-image-scale: 1.2;
+
+// ========================================
+// PRODUCT DETAILS COMPONENTS
+// ========================================
+
+// Product Gallery
+
+// Layout
+$product-gallery-gap: $space-16;
+$product-gallery-tablet-columns: 7;
+$product-gallery-desktop-columns: 12;
+
+// Main image
+$product-gallery-main-image-size: 95.25%;
+
+// Thumbnails
+$product-gallery-thumb-height-mobile: 49px;
+$product-gallery-thumb-image-size: 82.5%;
+$product-gallery-thumb-border-width: $border-width-default;
+
+// Product Purchase Panel
+
+$product-purchase-panel-selector-spacing: $space-24;
+$product-purchase-panel-divider-width: $border-width-default;
+$product-purchase-panel-price-margin-top: $space-32;
+$product-purchase-panel-actions-margin-top: $space-16;
+$product-purchase-panel-specs-margin-top: $space-32;
+
+// Product Information Heading
+
+// Layout
+$product-info-title-padding-bottom: $space-16;
+$product-info-title-margin-bottom: $space-32;
+$product-info-title-border-width: $border-width-default;
+
+// Typography
+$product-info-title-font-size: $font-size-heading-sm;
+$product-info-title-line-height: $line-height-heading-sm;
+$product-info-title-font-size-desktop: $font-size-heading-md;
+$product-info-title-line-height-desktop: $line-height-heading-md;
+$product-info-title-font-weight: $font-weight-extrabold;
+
+// Product About
+
+// Layout
+$product-about-block-gap: $space-32;
+$product-about-content-gap: $space-16;
+$product-about-paragraph-gap: $space-16;
+
+// Description heading
+$product-about-heading-font-size: $font-size-base;
+$product-about-heading-line-height: $line-height-base;
+$product-about-heading-font-size-desktop: $font-size-heading-sm;
+$product-about-heading-line-height-desktop: $line-height-heading-sm;
+$product-about-heading-font-weight: $font-weight-bold;
+
+// Paragraph
+$product-about-text-font-size: $font-size-body;
+$product-about-text-line-height: $line-height-body;
+$product-about-text-font-weight: $font-weight-semibold;
+
+// ========================================
+// PAGES
+// ========================================
+
+// Product Page
+
+// Breadcrumbs
+$product-page-breadcrumbs-margin-top: $space-24;
+
+// Section spacing
+$product-page-padding-top-mobile: 22px;
+$product-page-padding-top-tablet: $space-40;
+$product-page-padding-bottom-mobile: $space-64;
+$product-page-padding-bottom-desktop: $space-80;
+
+// Title
+$product-page-title-margin-bottom-mobile: 10px;
+$product-page-title-margin-bottom-tablet: $space-8;
+$product-page-title-letter-spacing: -0.01em;
+
+// Product count
+$product-page-count-font-weight: $font-weight-semibold;
+$product-page-count-font-size: $font-size-body;
+$product-page-count-line-height: $line-height-body;
+$product-page-count-margin-bottom-mobile: $space-32;
+$product-page-count-margin-bottom-tablet: $space-40;
+
+// Product catalog
+$product-page-pagination-gap-mobile: $space-24;
+$product-page-pagination-gap-tablet: $space-40;
+
+// Controls
+$product-page-controls-gap: $space-24;
+
+// Product Details Page
+
+$product-details-title-margin-bottom-mobile: $space-32;
+$product-details-title-margin-bottom-tablet: $space-40;
+
+// ========================================
+// FOOTER
+// ========================================
+
+// Layout
+$footer-border-width: $border-width-default;
+$footer-content-gap: $space-32;
+$footer-padding-block: $space-32;
+
+// Logo
+$footer-logo-height: 32px;
+$footer-logo-aspect-ratio: list.slash(64, 22);
+
+// Navigation
+$footer-navigation-gap: $space-16;
+$footer-navigation-gap-desktop: 106px;
+
+// Navigation typography
+$footer-navigation-font-weight: $font-weight-extrabold;
+$footer-navigation-font-size: $font-size-small;
+$footer-navigation-line-height: 11px;
+$footer-navigation-letter-spacing: 0.04em;

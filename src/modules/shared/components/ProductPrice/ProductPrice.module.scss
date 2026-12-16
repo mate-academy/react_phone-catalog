@@ -1,0 +1,27 @@
+.prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $product-price-gap;
+  align-items: center;
+}
+
+.price,
+.oldPrice {
+  font-size: $product-price-font-size;
+  font-weight: $product-price-font-weight;
+  line-height: $product-price-line-height;
+  color: var(--text-primary);
+}
+
+.oldPrice {
+  font-size: $product-price-old-font-size;
+  font-weight: $product-price-old-font-weight;
+  line-height: $product-price-old-line-height;
+  color: var(--text-secondary);
+  text-decoration-line: line-through;
+}
+
+.details .price {
+  font-size: $product-price-details-font-size;
+  line-height: $product-price-details-line-height;
+}

@@ -1,0 +1,7 @@
+.techSpecs {
+  min-width: 0;
+}
+
+.title {
+  @include product-info-title;
+}

@@ -1,0 +1,152 @@
+.footer {
+  border-top: $footer-border-width solid var(--elements);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: $footer-content-gap;
+  padding-block: $footer-padding-block;
+
+  @include on-tablet {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.logo {
+  display: block;
+
+  aspect-ratio: $footer-logo-aspect-ratio;
+  width: auto;
+  height: $footer-logo-height;
+
+  fill: currentColor;
+
+  transition: transform $transition-speed $transition-func;
+}
+
+.logoLink {
+  display: block;
+  width: fit-content;
+  color: var(--text-primary);
+
+  &:hover .logo,
+  &:focus-visible .logo {
+    transform: scale(1.1);
+  }
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: $footer-navigation-gap;
+
+  @include on-tablet {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  @include on-desktop {
+    gap: $footer-navigation-gap-desktop;
+  }
+}
+
+.navigationLink {
+  position: relative;
+
+  display: block;
+
+  padding-block: $space-8;
+
+  font-size: $footer-navigation-font-size;
+  font-weight: $footer-navigation-font-weight;
+  line-height: $footer-navigation-line-height;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: $footer-navigation-letter-spacing;
+
+  transition: color $transition-speed $transition-func;
+
+  &::after {
+    content: '';
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+
+    height: 2px;
+
+    background-color: var(--text-primary);
+
+    transition: transform $transition-speed $transition-func;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text-primary);
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    transform: scaleX(1);
+  }
+}
+
+.backToTopText {
+  font-size: $back-to-top-font-size;
+  font-weight: $back-to-top-font-weight;
+  line-height: $back-to-top-line-height;
+  color: inherit;
+  text-align: right;
+}
+
+.backToTopButton {
+  display: grid;
+  place-items: center;
+
+  width: $back-to-top-button-width;
+  height: $back-to-top-button-height;
+  border: $border-width-default solid var(--control-border);
+
+  color: var(--text-primary);
+
+  background-color: var(--surface2);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    border-color $transition-speed $transition-func;
+}
+
+.backToTopIcon {
+  width: $back-to-top-icon-width;
+  height: $back-to-top-icon-height;
+  fill: currentColor;
+}
+
+.backToTop {
+  cursor: pointer;
+
+  display: flex;
+  gap: $back-to-top-gap;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--text-secondary);
+
+  transition: color $transition-speed $transition-func;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text-primary);
+
+    .backToTopButton {
+      border-color: var(--control-hover-border);
+      background-color: var(--control-hover-bg);
+    }
+  }
+}

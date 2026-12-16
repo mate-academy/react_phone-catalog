@@ -1,0 +1,69 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: $space-24;
+  align-items: center;
+
+  padding-block: $space-64;
+
+  text-align: center;
+
+  @include on-desktop {
+    padding-block: $space-80;
+  }
+}
+
+.icon {
+  width: $space-56;
+  height: $space-56;
+
+  fill: none;
+  stroke: var(--accent-color);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: $space-8;
+}
+
+.title {
+  @include section-title;
+}
+
+.message {
+  color: var(--text-secondary);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 240px;
+  height: $control-size-lg;
+
+  font-size: $font-size-body;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-body;
+  color: var(--on-accent);
+
+  background-color: var(--accent-color);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    box-shadow $transition-speed $transition-func;
+
+  &:hover {
+    background-color: var(--accent-hover-color);
+    box-shadow: var(--button-hover-shadow);
+  }
+
+  &:focus-visible {
+    outline: $focus-outline-width solid var(--text-primary);
+    outline-offset: $space-4;
+  }
+}

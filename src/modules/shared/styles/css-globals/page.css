@@ -1,0 +1,27 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  color: var(--text-primary);
+}
+
+body {
+  min-width: 320px;
+}

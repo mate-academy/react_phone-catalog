@@ -1,0 +1,154 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: $select-gap;
+}
+
+.label {
+  font-size: $select-label-font-size;
+  font-weight: $select-label-font-weight;
+  line-height: $select-label-line-height;
+  color: var(--text-secondary);
+}
+
+.field {
+  position: relative;
+}
+
+.select {
+  cursor: pointer;
+
+  width: 100%;
+  height: $select-height;
+  padding-inline: $select-padding-inline;
+  padding-inline-end: $select-padding-end;
+  border: $select-border-width solid var(--control-border);
+  border-radius: 0;
+
+  font-size: $main-font-size;
+  font-weight: $main-font-weight;
+  line-height: $main-line-height;
+  color: var(--text-primary);
+
+  appearance: none;
+  background-color: var(--surface2);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    border-color $transition-speed $transition-func;
+
+  &:hover {
+    border-color: var(--gray-icons);
+  }
+
+  &:focus {
+    border-color: var(--accent-color);
+  }
+
+  &:focus-visible {
+    outline: $select-border-width solid var(--accent-color);
+  }
+
+  &:open {
+    border-color: var(--accent-color);
+  }
+}
+
+.icon {
+  pointer-events: none;
+
+  position: absolute;
+  top: 50%;
+  inset-inline-end: $select-icon-offset;
+  transform: translateY(-50%);
+
+  width: $select-icon-width;
+  height: $select-icon-height;
+
+  color: var(--text-secondary);
+
+  fill: currentColor;
+
+  transition: transform $transition-speed $transition-func;
+}
+
+.select:open + .icon {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+@supports (appearance: base-select) {
+  .select {
+    align-items: center;
+    appearance: base-select;
+
+    &::picker-icon {
+      display: none;
+    }
+
+    &::picker(select) {
+      border: $select-border-width solid var(--elements);
+      border-radius: 0;
+
+      color: var(--text-primary);
+
+      appearance: base-select;
+      background-color: var(--bg-color);
+    }
+
+    option {
+      padding: $select-padding-inline;
+      color: var(--text-secondary);
+
+      &::checkmark {
+        display: none;
+      }
+
+      &:hover,
+      &:focus-visible {
+        color: var(--text-primary);
+        background-color: var(--surface2);
+      }
+
+      &:checked {
+        color: var(--text-primary);
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .select:open::picker(select) {
+      animation: picker-appear $transition-speed $transition-func;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .select::picker(select) {
+    transform: translateY(-4px);
+    opacity: 0;
+    transition:
+      opacity $transition-speed $transition-func,
+      transform $transition-speed $transition-func,
+      display $transition-speed allow-discrete,
+      overlay $transition-speed allow-discrete;
+  }
+
+  .select:open::picker(select) {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  @starting-style {
+    .select:open::picker(select) {
+      transform: translateY(-4px);
+      opacity: 0;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .select,
+  .icon {
+    transition: none;
+  }
+}

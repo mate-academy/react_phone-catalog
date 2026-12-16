@@ -1,0 +1,86 @@
+.productsSlider {
+  width: 100%;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  gap: $products-slider-header-gap;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: $products-slider-header-margin-bottom;
+}
+
+.title {
+  @include section-title;
+
+  min-width: 0;
+}
+
+.navigation {
+  display: flex;
+  flex-shrink: 0;
+  gap: $products-slider-navigation-gap;
+}
+
+.navigationButton {
+  cursor: pointer;
+
+  display: grid;
+  place-items: center;
+
+  width: $products-slider-navigation-button-size;
+  height: $products-slider-navigation-button-size;
+  padding: 0;
+  border: $products-slider-navigation-border-width solid var(--control-border);
+
+  color: var(--text-primary);
+
+  background-color: var(--surface2);
+
+  transition:
+    border-color $transition-speed $transition-func,
+    background-color $transition-speed $transition-func,
+    color $transition-speed $transition-func;
+
+  &:disabled {
+    cursor: not-allowed;
+    border-color: var(--elements);
+    color: var(--text-secondary);
+    background-color: transparent;
+  }
+
+  &:focus-visible {
+    outline: $products-slider-navigation-focus-width solid var(--accent-color);
+    outline-offset: $products-slider-navigation-focus-offset;
+  }
+
+  &:not(:disabled):hover {
+    border-color: var(--text-primary);
+  }
+}
+
+.navigationIcon {
+  width: $products-slider-navigation-icon-width;
+  height: $products-slider-navigation-icon-height;
+  fill: currentColor;
+}
+
+.slider {
+  width: 100%;
+  min-width: 0;
+}
+
+.slider .slide {
+  width: $product-card-width-mobile;
+  height: auto;
+
+  @include on-tablet {
+    width: $product-card-width-tablet;
+  }
+
+  @include on-desktop {
+    width: $product-card-width-desktop;
+  }
+}

@@ -1,0 +1,67 @@
+.page {
+  padding-block: $space-24 $space-56;
+
+  @include on-tablet {
+    padding-block: $space-40 $space-64;
+  }
+
+  @include on-desktop {
+    padding-bottom: $space-80;
+  }
+}
+
+.backButton {
+  display: flex;
+  margin-bottom: $space-24;
+
+  @include on-tablet {
+    margin-bottom: $space-16;
+  }
+}
+
+.title {
+  margin-bottom: $space-32;
+
+  font-size: $h1-font-size;
+  font-weight: $h1-font-weight;
+  line-height: $h1-line-height;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+
+  @include on-tablet {
+    margin-bottom: $space-32;
+    font-size: $h1-font-size-desktop;
+    line-height: $h1-line-height-desktop;
+  }
+}
+
+.content {
+  @include page-grid;
+
+  row-gap: $space-32;
+  align-items: start;
+}
+
+.list {
+  grid-column: 1 / -1;
+  min-width: 0;
+
+  @include on-desktop {
+    grid-column: 1 / 17;
+  }
+}
+
+.summary {
+  grid-column: 1 / -1;
+  min-width: 0;
+
+  @include on-desktop {
+    grid-column: 17 / -1;
+  }
+}
+
+.emptyMessage {
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+  color: var(--text-secondary);
+}

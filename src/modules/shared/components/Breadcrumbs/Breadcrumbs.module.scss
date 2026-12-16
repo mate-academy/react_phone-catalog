@@ -1,0 +1,69 @@
+.breadcrumbs {
+  min-width: 0;
+}
+
+.list {
+  @include reset-list;
+
+  display: flex;
+  gap: $breadcrumbs-gap;
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  flex-shrink: 0;
+  gap: $breadcrumbs-gap;
+  align-items: center;
+
+  &:last-child {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+}
+
+.homeIcon,
+.separator {
+  display: block;
+  flex-shrink: 0;
+  width: $icon-size;
+  height: $icon-size;
+}
+
+.homeIcon {
+  fill: currentColor;
+}
+
+.separator {
+  box-sizing: border-box;
+  padding-block: $chevron-padding-block;
+  padding-inline: $chevron-padding-inline;
+  fill: var(--gray-icons);
+}
+
+.link,
+.current {
+  display: block;
+
+  font-size: $breadcrumbs-font-size;
+  font-weight: $breadcrumbs-font-weight;
+  line-height: $breadcrumbs-line-height;
+  white-space: nowrap;
+}
+
+.link {
+  color: var(--text-primary);
+  text-transform: capitalize;
+  transition: color $transition-speed $transition-func;
+
+  &:hover {
+    color: var(--accent-color);
+  }
+}
+
+.current {
+  overflow: hidden;
+  min-width: 0;
+  color: var(--text-secondary);
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,44 @@
+.specs {
+  --spec-font-size: #{$product-specs-font-size};
+  --spec-font-weight: #{$product-specs-font-weight};
+  --spec-line-height: #{$product-specs-line-height};
+
+  display: flex;
+  flex-direction: column;
+  gap: $product-specs-gap;
+
+  min-width: 0;
+  margin: 0;
+}
+
+.full {
+  --spec-font-size: #{$product-specs-full-font-size};
+  --spec-font-weight: #{$product-specs-full-font-weight};
+  --spec-line-height: #{$product-specs-full-line-height};
+}
+
+.spec {
+  display: flex;
+  gap: $product-specs-gap;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  font-size: var(--spec-font-size);
+  font-weight: var(--spec-font-weight);
+  line-height: var(--spec-line-height);
+  color: var(--text-secondary);
+}
+
+.label {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.value {
+  min-width: 0;
+  margin: 0;
+
+  color: var(--text-primary);
+  text-align: right;
+  overflow-wrap: anywhere;
+}

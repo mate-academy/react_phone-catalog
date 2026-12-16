@@ -1,0 +1,1 @@
+export { useProductDetails } from './useProductDetails';

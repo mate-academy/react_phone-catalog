@@ -1,0 +1,51 @@
+.about {
+  min-width: 0;
+}
+
+.title {
+  @include product-info-title;
+}
+
+.descriptionList {
+  @include reset-list;
+
+  display: flex;
+  flex-direction: column;
+  gap: $product-about-block-gap;
+}
+
+.descriptionItem {
+  display: flex;
+  flex-direction: column;
+  gap: $product-about-content-gap;
+}
+
+.descriptionTitle {
+  margin: 0;
+
+  font-size: $product-about-heading-font-size;
+  font-weight: $product-about-heading-font-weight;
+  line-height: $product-about-heading-line-height;
+  color: var(--text-primary);
+
+  @include on-tablet {
+    font-size: $product-about-heading-font-size-desktop;
+    line-height: $product-about-heading-line-height-desktop;
+  }
+}
+
+.descriptionContent {
+  display: flex;
+  flex-direction: column;
+  gap: $product-about-paragraph-gap;
+}
+
+.descriptionText {
+  margin: 0;
+
+  font-size: $product-about-text-font-size;
+  font-weight: $product-about-text-font-weight;
+  line-height: $product-about-text-line-height;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}

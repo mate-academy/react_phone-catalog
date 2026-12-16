@@ -1,0 +1,89 @@
+.actions {
+  --action-size: #{$product-actions-size-card};
+
+  display: flex;
+  gap: $product-actions-gap;
+  width: 100%;
+  min-width: 0;
+}
+
+.details {
+  --action-size: #{$product-actions-size-details};
+}
+
+.addToCart {
+  cursor: pointer;
+
+  flex: 1;
+
+  min-width: 0;
+  height: var(--action-size);
+  padding: 0;
+  border: $product-actions-border-width solid transparent;
+
+  font-size: $product-actions-font-size;
+  font-weight: $product-actions-font-weight;
+  line-height: $product-actions-line-height;
+  color: var(--on-accent);
+  text-align: center;
+
+  background-color: var(--accent-color);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    box-shadow $transition-speed $transition-func;
+}
+
+.iconHeart {
+  cursor: pointer;
+
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+
+  width: var(--action-size);
+  height: var(--action-size);
+  padding: 0;
+  border: $product-actions-border-width solid var(--elements);
+
+  color: var(--text-primary);
+
+  background-color: var(--surface2);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    border-color $transition-speed $transition-func,
+    color $transition-speed $transition-func;
+}
+
+.heartIcon {
+  width: $product-actions-icon-size;
+  height: $product-actions-icon-size;
+  fill: currentColor;
+}
+
+.isFavorite {
+  color: var(--red);
+}
+
+.addToCart:disabled {
+  cursor: default;
+  border-color: var(--cart-added-border);
+  color: var(--cart-added-text);
+  background-color: var(--cart-added-bg);
+}
+
+.addToCart:focus-visible,
+.iconHeart:focus-visible {
+  outline: $product-actions-focus-width solid var(--accent-color);
+  outline-offset: $product-actions-focus-offset;
+}
+
+.iconHeart:hover {
+  border-color: var(--text-primary);
+}
+
+.addToCart:not(:disabled):hover {
+  background-color: var(--accent-hover-color);
+  box-shadow: var(--button-hover-shadow);
+}

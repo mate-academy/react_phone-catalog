@@ -1,0 +1,106 @@
+.group {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.legend {
+  margin-bottom: $radio-group-gap;
+  padding: 0;
+
+  font-size: $radio-group-legend-font-size;
+  font-weight: $radio-group-legend-font-weight;
+  line-height: $radio-group-legend-line-height;
+  color: var(--text-secondary);
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $radio-group-gap;
+}
+
+.label {
+  cursor: pointer;
+  position: relative;
+  display: inline-flex;
+}
+
+.input {
+  cursor: pointer;
+
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+  margin: 0;
+
+  opacity: 0;
+}
+
+/* Base option */
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  height: $radio-group-option-height;
+  padding-inline: $radio-group-option-padding-inline;
+  border: $radio-group-option-border-width solid var(--elements);
+
+  color: var(--text-primary);
+
+  transition: border-color $transition-speed $transition-func;
+}
+
+/* Swatch variant */
+
+.swatch {
+  width: $radio-group-swatch-size;
+  height: $radio-group-swatch-size;
+  padding: $radio-group-swatch-padding;
+  border-radius: 50%;
+}
+
+/* Text variant */
+
+.option:not(.swatch) {
+  border-color: var(--text-secondary);
+  font-size: $radio-group-text-font-size;
+  line-height: $radio-group-text-line-height;
+  transition:
+    border-color $transition-speed $transition-func,
+    background-color $transition-speed $transition-func,
+    color $transition-speed $transition-func;
+}
+
+/* Common interactive states */
+
+.label:hover .option {
+  border-color: var(--text-secondary);
+}
+
+.input:checked + .option {
+  border-color: var(--text-primary);
+}
+
+.input:focus-visible + .option {
+  outline: $radio-group-focus-width solid var(--accent-color);
+  outline-offset: $radio-group-focus-offset;
+}
+
+/* Text interactive states */
+
+.label:hover .option:not(.swatch) {
+  border-color: var(--text-primary);
+}
+
+.input:checked + .option:not(.swatch) {
+  border-color: var(--text-primary);
+  color: var(--bg-color);
+  background-color: var(--text-primary);
+}
