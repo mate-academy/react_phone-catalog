@@ -19,17 +19,19 @@
   min-width: 0;
   height: var(--action-size);
   padding: 0;
-  border: 0;
+  border: $product-actions-border-width solid transparent;
 
   font-size: $product-actions-font-size;
   font-weight: $product-actions-font-weight;
   line-height: $product-actions-line-height;
-  color: var(--text-primary);
+  color: var(--on-accent);
   text-align: center;
 
   background-color: var(--accent-color);
 
-  transition: background-color $transition-speed $transition-func;
+  transition:
+    background-color $transition-speed $transition-func,
+    box-shadow $transition-speed $transition-func;
 }
 
 .iconHeart {
@@ -60,20 +62,16 @@
   fill: currentColor;
 }
 
-/* Selected state */
-
 .isFavorite {
   color: var(--red);
 }
 
-/* Disabled state */
-
 .addToCart:disabled {
   cursor: default;
-  background-color: var(--surface2);
+  border-color: var(--cart-added-border);
+  color: var(--cart-added-text);
+  background-color: var(--cart-added-bg);
 }
-
-/* Focus states */
 
 .addToCart:focus-visible,
 .iconHeart:focus-visible {
@@ -81,12 +79,11 @@
   outline-offset: $product-actions-focus-offset;
 }
 
-/* Hover states */
-
 .iconHeart:hover {
   border-color: var(--text-primary);
 }
 
 .addToCart:not(:disabled):hover {
   background-color: var(--accent-hover-color);
+  box-shadow: var(--button-hover-shadow);
 }
