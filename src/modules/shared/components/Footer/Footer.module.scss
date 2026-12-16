@@ -24,6 +24,8 @@
 .logo {
   display: block;
 
+  @include hover-scale-img;
+
   aspect-ratio: $footer-logo-aspect-ratio;
   width: auto;
   height: $footer-logo-height;

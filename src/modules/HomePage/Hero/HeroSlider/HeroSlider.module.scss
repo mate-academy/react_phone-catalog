@@ -87,6 +87,12 @@
 
 .bannerImage {
   height: auto;
+
+  @include hover-scale-img;
+}
+
+.imageLink {
+  overflow: hidden;
 }
 
 /* stylelint-enable selector-pseudo-class-no-unknown */

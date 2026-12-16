@@ -4,12 +4,13 @@
   text-decoration: none;
 }
 
-// Scale and position category images to match Figma compositions.
 .image {
   position: absolute;
   display: block;
   max-width: none;
   object-fit: contain;
+
+  @include hover-scale-img;
 }
 
 .imageWrapper {
