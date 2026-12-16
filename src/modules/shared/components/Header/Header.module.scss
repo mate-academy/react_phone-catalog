@@ -3,10 +3,9 @@
   z-index: $z-index-header;
   top: 0;
 
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: $border-width-default solid var(--border-color);
 
   background-color: var(--bg-color);
-  box-shadow: -1px var(--border-color);
 }
 
 .headerContent {
@@ -22,19 +21,15 @@
   }
 }
 
-.logoLink {
-  display: block;
-  width: $logo-width-sm;
-  height: 100%;
-  padding-top: 19.5px;
-}
-
 .logoIcon {
+  display: block;
+
   width: $logo-width-sm;
   height: $logo-height-sm;
+
   fill: var(--text-primary);
 
-  @include hover-scale-img;
+  transition: transform $transition-speed $transition-func;
 
   @include on-desktop {
     width: $logo-width-lg;
@@ -42,17 +37,48 @@
   }
 }
 
-.burgerMenu {
-  position: absolute;
-  right: -16px;
+.logoLink {
+  display: flex;
+  align-items: center;
+  width: $logo-width-sm;
+  height: 100%;
 
-  width: 48px;
+  @include on-desktop {
+    width: $logo-width-lg;
+  }
+
+  &:hover .logoIcon,
+  &:focus-visible .logoIcon {
+    transform: scale(1.1);
+  }
+}
+
+.burgerMenu {
+  cursor: pointer;
+
+  position: absolute;
+  right: -$padd-inline--sm;
+
+  display: grid;
+  place-items: center;
+
+  width: $header-height-sm;
   height: 100%;
   border: none;
-  border-left: 1px solid var(--border-color);
+  border-left: $border-width-default solid var(--border-color);
 
-  background: transparent;
-  outline: none;
+  background-color: transparent;
+
+  transition: background-color $transition-speed $transition-func;
+
+  &:hover {
+    background-color: var(--header-hover-bg);
+  }
+
+  &:focus-visible {
+    outline: $focus-outline-width solid var(--accent-color);
+    outline-offset: -$focus-outline-width;
+  }
 
   @include on-tablet {
     display: none;
@@ -60,8 +86,8 @@
 }
 
 .menuIcon {
-  width: 16px;
-  height: 16px;
+  width: $icon-size;
+  height: $icon-size;
   fill: var(--text-primary);
 }
 
@@ -84,11 +110,11 @@
   @include on-tablet {
     display: grid;
     grid-column: 9 / 13;
-    margin-right: -24px;
+    margin-right: -$padd-inline--md;
   }
 
   @include on-desktop {
     grid-column: 21 / 25;
-    margin-right: -32px;
+    margin-right: -$padd-inline--lg;
   }
 }

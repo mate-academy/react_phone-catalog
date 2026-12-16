@@ -35,11 +35,11 @@ export const MenuOverlay = ({ isOpen, onClose }: MenuOverlayProps) => {
       aria-hidden={!isOpen}
     >
       <div className={styles.navWrapper}>
-        <NavBar />
+        <NavBar onNavigate={onClose} />
       </div>
 
       <div className={styles.actionsGrid}>
-        <HeaderActions />
+        <HeaderActions onNavigate={onClose} />
       </div>
     </aside>
   );

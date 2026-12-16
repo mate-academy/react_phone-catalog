@@ -15,22 +15,27 @@
   }
 }
 
-.logoLink {
-  display: block;
-  width: fit-content;
-  color: var(--text-primary);
-}
-
 .logo {
   display: block;
-
-  @include hover-scale-img;
 
   aspect-ratio: $footer-logo-aspect-ratio;
   width: auto;
   height: $footer-logo-height;
 
   fill: currentColor;
+
+  transition: transform $transition-speed $transition-func;
+}
+
+.logoLink {
+  display: block;
+  width: fit-content;
+  color: var(--text-primary);
+
+  &:hover .logo,
+  &:focus-visible .logo {
+    transform: scale(1.1);
+  }
 }
 
 .navigation {
@@ -50,14 +55,77 @@
 }
 
 .navigationLink {
+  position: relative;
+
   display: block;
+
+  padding-block: $space-8;
 
   font-size: $footer-navigation-font-size;
   font-weight: $footer-navigation-font-weight;
   line-height: $footer-navigation-line-height;
-  color: var(--text-primary);
+  color: var(--text-secondary);
   text-transform: uppercase;
   letter-spacing: $footer-navigation-letter-spacing;
+
+  transition: color $transition-speed $transition-func;
+
+  &::after {
+    content: '';
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+
+    height: 2px;
+
+    background-color: var(--text-primary);
+
+    transition: transform $transition-speed $transition-func;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text-primary);
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    transform: scaleX(1);
+  }
+}
+
+.backToTopText {
+  font-size: $back-to-top-font-size;
+  font-weight: $back-to-top-font-weight;
+  line-height: $back-to-top-line-height;
+  color: inherit;
+  text-align: right;
+}
+
+.backToTopButton {
+  display: grid;
+  place-items: center;
+
+  width: $back-to-top-button-width;
+  height: $back-to-top-button-height;
+  border: $border-width-default solid var(--control-border);
+
+  color: var(--text-primary);
+
+  background-color: var(--surface2);
+
+  transition:
+    background-color $transition-speed $transition-func,
+    border-color $transition-speed $transition-func;
+}
+
+.backToTopIcon {
+  width: $back-to-top-icon-width;
+  height: $back-to-top-icon-height;
+  fill: currentColor;
 }
 
 .backToTop {
@@ -69,30 +137,16 @@
   justify-content: center;
 
   color: var(--text-secondary);
-}
 
-.backToTopText {
-  font-size: $back-to-top-font-size;
-  font-weight: $back-to-top-font-weight;
-  line-height: $back-to-top-line-height;
-  color: var(--text-secondary);
-  text-align: right;
-}
+  transition: color $transition-speed $transition-func;
 
-.backToTopButton {
-  display: grid;
-  place-items: center;
+  &:hover,
+  &:focus-visible {
+    color: var(--text-primary);
 
-  width: $back-to-top-button-width;
-  height: $back-to-top-button-height;
-
-  color: var(--text-primary);
-
-  background-color: var(--surface2);
-}
-
-.backToTopIcon {
-  width: $back-to-top-icon-width;
-  height: $back-to-top-icon-height;
-  fill: currentColor;
+    .backToTopButton {
+      border-color: var(--control-hover-border);
+      background-color: var(--control-hover-bg);
+    }
+  }
 }

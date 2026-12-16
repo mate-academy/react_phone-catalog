@@ -1,16 +1,13 @@
-.card {
-  display: block;
-  color: inherit;
-  text-decoration: none;
-}
-
 .image {
   position: absolute;
+
   display: block;
+
   max-width: none;
+
   object-fit: contain;
 
-  @include hover-scale-img;
+  transition: transform $transition-speed $transition-func;
 }
 
 .imageWrapper {
@@ -56,6 +53,17 @@
       width: $category-card-accessories-image-width;
       height: $category-card-accessories-image-height;
     }
+  }
+}
+
+.card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+
+  &:hover .image,
+  &:focus-visible .image {
+    transform: scale(1.1);
   }
 }
 

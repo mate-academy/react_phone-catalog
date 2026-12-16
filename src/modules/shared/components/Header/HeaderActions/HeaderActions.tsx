@@ -1,11 +1,15 @@
+import { useAppSelector } from '@store/hooks';
+import { selectCartTotalItems } from '@store/selectors/cartSelectors';
+import { selectFavoritesCount } from '@store/selectors/favoritesSelectors';
 import cn from 'classnames';
 import { memo } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
-import { selectFavoritesCount } from '@store/selectors/favoritesSelectors';
-import { useAppSelector } from '@store/hooks';
-import { selectCartTotalItems } from '@store/selectors/cartSelectors';
 
 import styles from './HeaderActions.module.scss';
+
+interface HeaderActionsProps {
+  onNavigate?: () => void;
+}
 
 const actions = [
   { to: '/favorites', label: 'Favorites', icon: 'heart' },
@@ -15,14 +19,15 @@ const actions = [
 const getLinkClass = ({ isActive }: { isActive: boolean }): string =>
   cn(styles.actionBlock, { [styles.isActive]: isActive });
 
-export const HeaderActions = memo(() => {
+export const HeaderActions = memo(({ onNavigate }: HeaderActionsProps) => {
   const { pathname, state } = useLocation();
+
   const cartCount = useAppSelector(selectCartTotalItems);
   const favoritesCount = useAppSelector(selectFavoritesCount);
 
   return (
     <div className={styles.actions}>
-      <nav className={styles.desktopActions} aria-label="User Actions">
+      <nav aria-label="User Actions">
         <ul className={styles.actionsList}>
           {actions.map(action => {
             const count = action.icon === 'cart' ? cartCount : favoritesCount;
@@ -36,6 +41,7 @@ export const HeaderActions = memo(() => {
                     count > 0 ? `${action.label}: ${count} items` : action.label
                   }
                   state={pathname === action.to ? state : { fromApp: true }}
+                  onClick={onNavigate}
                 >
                   <span className={styles.iconWrapper}>
                     <svg className={styles.icon} aria-hidden="true">

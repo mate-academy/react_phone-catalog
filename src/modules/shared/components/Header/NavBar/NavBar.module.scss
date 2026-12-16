@@ -1,22 +1,15 @@
-$sm-navlist-gap: 16px 0;
-$md-navlist-gap: 0px 32px;
-$lg-navlist-gap: 0px 64px;
-$sm-padding-block: 8px;
-$md-padding-block: 18.5px;
-$lg-padding-block: 26.5px;
-
 .navList {
   display: flex;
   flex-direction: column;
-  gap: $sm-navlist-gap;
+  gap: $space-16;
 
   @include on-tablet {
     flex-direction: row;
-    gap: $md-navlist-gap;
+    gap: $space-32;
   }
 
   @include on-desktop {
-    gap: $lg-navlist-gap;
+    gap: $space-64;
   }
 }
 
@@ -25,44 +18,54 @@ $lg-padding-block: 26.5px;
 }
 
 .navLink {
+  position: relative;
+
   display: block;
 
-  padding-block: $sm-padding-block;
+  padding-block: $space-8;
 
-  font-family: Mont, Montserrat, sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-  font-style: normal;
+  font-size: $font-size-small;
+  font-weight: $font-weight-extrabold;
   line-height: 11px;
   color: var(--mobile-menu-link-color);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 
+  transition: color $transition-speed $transition-func;
+
   @include on-tablet {
-    padding-block: $md-padding-block;
+    padding-block: 18.5px;
   }
 
   @include on-desktop {
-    padding-block: $lg-padding-block;
+    padding-block: 26.5px;
   }
-}
 
-.isActive {
-  position: relative;
-  color: var(--text-primary);
-}
+  &::after {
+    content: '';
 
-.isActive::after {
-  content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
 
-  position: absolute;
-  bottom: 0;
+    height: 2px;
 
-  display: block;
+    background-color: var(--text-primary);
 
-  width: 100%;
-  height: 2px;
-  border-bottom: 2px solid var(--text-primary);
+    transition: transform $transition-speed $transition-func;
+  }
 
-  color: var(--text-primary);
+  &:hover,
+  &:focus-visible,
+  &.isActive {
+    color: var(--text-primary);
+  }
+
+  &:hover::after,
+  &:focus-visible::after,
+  &.isActive::after {
+    transform: scaleX(1);
+  }
 }
