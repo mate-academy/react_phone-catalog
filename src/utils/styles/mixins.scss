@@ -1,0 +1,140 @@
+@mixin on-tablet {
+  @media (min-width: 640px) {
+    @content;
+  }
+}
+
+@mixin on-desktop {
+  @media (min-width: 1200px) {
+    @content;
+  }
+}
+
+@mixin content-padding-inline {
+  padding-inline: 16px;
+
+  @include on-tablet {
+    padding-inline: 24px;
+  }
+
+  @include on-desktop {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 32px;
+  }
+}
+
+@mixin page-grid {
+  --columns: 4;
+
+  display: grid;
+  column-gap: 16px;
+  grid-template-columns: repeat(var(--columns), 1fr);
+
+  @include on-tablet {
+    --columns: 12;
+  }
+
+  @include on-desktop {
+    --columns: 24;
+  }
+}
+
+@mixin page-title-second {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 31px;
+  color: $black-color;
+
+  @include on-tablet {
+    font-size: 32px;
+    line-height: 41px;
+  }
+}
+
+@mixin state-message {
+  font-size: 18px;
+  line-height: 31px;
+  text-align: center;
+  color: $black-color;
+
+  @include on-tablet {
+    font-size: 26px;
+    line-height: 36px;
+  }
+}
+
+@mixin button-arrow {
+  display: block;
+  width: 32px;
+  height: 32px;
+  background-image: url(/public/img/buttons/button_arrow-default.svg);
+  transition: 0.3s;
+
+  &:hover {
+    background-image: url(/public/img/buttons/button_arrow-hover.svg);
+  }
+}
+
+@mixin icon-properties {
+  display: block;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 16px;
+  height: 16px;
+}
+
+@mixin page-title {
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 41px;
+  color: $black-color;
+
+  @include on-tablet {
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+@mixin blue-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 48px;
+  border-radius: 8px;
+  background-color: $blue-buttons;
+  transition: 0.3s;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+
+  &:hover {
+    box-shadow: 0 3px 13px rgba(23, 32, 49, 0.4);
+  }
+}
+
+@mixin cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 40px;
+
+  @include on-tablet {
+    display: grid;
+    grid-template-columns: repeat(2, 287px);
+    justify-content: center;
+    gap: 40px 16px;
+  }
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 229px);
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(4, 229px);
+  }
+
+  @include on-desktop {
+    grid-template-columns: repeat(4, 272px);
+  }
+}

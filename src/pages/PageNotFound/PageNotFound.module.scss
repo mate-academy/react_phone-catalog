@@ -1,0 +1,20 @@
+.container {
+  @include content-padding-inline;
+
+  width: 100%;
+  padding-top: 10px;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 31px;
+  color: $black-color;
+  margin-top: 25px;
+
+  @include on-tablet {
+    font-size: 32px;
+    line-height: 41px;
+    margin-top: 40px;
+  }
+}

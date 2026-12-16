@@ -1,0 +1,50 @@
+.container {
+  display: flex;
+  margin-bottom: 24px;
+  gap: 8px;
+
+  @include on-tablet {
+    margin-bottom: 40px;
+  }
+}
+
+.button_home {
+  @include icon-properties;
+
+  background-image: url(/public/img/icons/home.svg);
+  flex-shrink: 0;
+}
+
+.breadcrumb_container {
+  display: flex;
+  gap: 8px;
+  min-width: 0;
+}
+
+.icon_arrow {
+  @include icon-properties;
+
+  background-image: url(/public/img/icons/arrow-gray.svg);
+  transform: rotate(180deg);
+  flex-shrink: 0;
+}
+
+.breadcrumb {
+  align-self: flex-end;
+  line-height: 13px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 0;
+  color: $black-color;
+  text-decoration: none;
+
+  &_current {
+    pointer-events: none;
+    color: inherit;
+    flex-shrink: 1;
+  }
+}
+

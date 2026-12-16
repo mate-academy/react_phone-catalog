@@ -1,0 +1,46 @@
+.container {
+  @include content-padding-inline;
+
+  @include on-tablet {
+    padding-top: 10px;
+  }
+}
+
+.title {
+  @include page-title-second;
+
+  padding-block: 10px 30px;
+
+  @include on-tablet {
+    padding-block: 0 35px;
+  }
+}
+
+.section {
+  margin-bottom: 25px;
+
+  &_bottom {
+    margin-bottom: 0;
+  }
+
+  &_title {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    color: $black-color;
+    margin-bottom: 15px;
+
+    @include on-tablet {
+      font-size: 20px;
+      line-height: 26px;
+    }
+  }
+}
+
+.text {
+  margin-bottom: 10px;
+
+  &_bottom {
+    margin-bottom: 25px;
+  }
+}

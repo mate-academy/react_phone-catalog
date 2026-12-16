@@ -1,0 +1,661 @@
+.container {
+  margin-bottom: 8px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  width: 100%;
+
+  @include on-tablet {
+    @include content-padding-inline;
+
+    gap: 19px;
+    height: 189px;
+  }
+
+  @media (min-width: 768px) {
+    height: auto;
+    aspect-ratio: 2.8 / 1;
+  }
+
+  @include on-desktop {
+    gap: 16px;
+  }
+}
+
+.button {
+  display: none;
+
+  @include on-tablet {
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    border: 1px solid $gray-icons;
+    border-radius: 48px;
+    transition: 0.3s;
+
+    &:hover {
+      border-color: $black-color;
+    }
+  }
+}
+
+.icon_arrow {
+  @include icon-properties;
+
+  background-image: url(/public/img/icons/arrow.svg);
+
+  &_r {
+    transform: rotate(180deg);
+  }
+}
+
+.banner {
+  &_link {
+    display: flex;
+    flex: 1;
+    text-decoration: none;
+    color: white;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+
+    @include on-tablet {
+      border-radius: 8px;
+    }
+  }
+
+  &_devices {
+    background-image: url(/public/img/slider/mobile/products-background.png);
+
+    @include on-tablet {
+      background-image: url(/public/img/slider/desktop/products-background.png);
+      padding-left: 25px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      padding-block: 18px;
+      padding-right: 20px;
+      padding-left: 35px;
+    }
+
+    @include on-desktop {
+      padding-right: 30px;
+      padding-left: 50px;
+    }
+
+    &_text_container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      flex: 1;
+
+      @include on-tablet {
+        justify-content: flex-start;
+        align-items: flex-start;
+      }
+
+      @media (min-width: 768px) {
+        justify-content: center;
+      }
+
+      @include on-desktop {
+        justify-content: flex-start;
+      }
+    }
+
+    &_title {
+      font-weight: 800;
+      font-size: 43px;
+      line-height: 56px;
+      margin-bottom: 5px;
+
+      @include on-tablet {
+        font-size: 35px;
+        line-height: 46px;
+        margin-top: 20px;
+      }
+
+      @media (min-width: 768px) {
+        margin-top: 0;
+        margin-bottom: 10px;
+      }
+
+      @media (min-width: 1024px) {
+        font-size: 50px;
+        line-height: 55px;
+        margin-bottom: 20px;
+      }
+
+      @include on-desktop {
+        font-size: 55px;
+        line-height: 60px;
+        margin-top: 60px;
+        margin-bottom: 30px;
+      }
+    }
+
+    &_subtitle {
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 22px;
+      word-spacing: 2px;
+      margin-bottom: 28px;
+      color: #A020F0;
+
+      @include on-tablet {
+        font-size: 14px;
+        line-height: 22px;
+        word-spacing: 1px;
+        margin-bottom: 23px;
+      }
+
+      @media (min-width: 768px) {
+        margin-bottom: 30px;
+      }
+
+      @media (min-width: 1024px) {
+        font-size: 17px;
+        line-height: 26px;
+        word-spacing: 3px;
+        margin-bottom: 40px;
+      }
+
+      @include on-desktop {
+        margin-bottom: 50px;
+      }
+    }
+
+    &_button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 2px solid white;
+      border-radius: 40px;
+      height: 45px;
+      width: 150px;
+      font-size: 16px;
+      line-height: 22px;
+
+      &::after {
+        content: '→';
+        margin-left: 14px;
+      }
+
+      @include on-tablet {
+        height: 40px;
+        width: 120px;
+        font-size: 14px;
+        line-height: 22px;
+      }
+
+      @media (min-width: 1024px) {
+        height: 55px;
+        width: 180px;
+        font-size: 18px;
+        line-height: 26px;
+      }
+    }
+
+    &_image_container {
+      display: none;
+
+      @include on-tablet {
+        display: flex;
+        height: 105%;
+      }
+
+    }
+
+    &_image {
+      height: 185px;
+      position: absolute;
+      right: 15px;
+      top: 8px;
+
+      @media (min-width: 768px) {
+        height: 105%;
+        position: static;
+      }
+    }
+  }
+
+  &_iPhone {
+    background-image: url(/public/img/slider/mobile/iPhone-background.png);
+    flex-direction: column;
+
+    @include on-tablet {
+      background-image: url(/public/img/slider/tablet/iPhone-background.png);
+      flex-direction: row;
+    }
+
+    @media (min-width: 768px) {
+      background-image: url(/public/img/slider/desktop/iPhone-background.png);
+    }
+
+    &_text_container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      flex: 1;
+
+      @include on-tablet {
+        justify-content: center;
+        align-items: flex-start;
+        padding-left: 40px;
+      }
+
+      @media (min-width: 768px) {
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 40px;
+      }
+    }
+
+    &_title {
+      font-weight: 700;
+      font-size: 43px;
+      line-height: 56px;
+      margin-bottom: 5px;
+
+      @include on-tablet {
+        font-size: 35px;
+        line-height: 40px;
+        margin-bottom: 0;
+      }
+
+      @media (min-width: 768px) {
+        font-size: 43px;
+        line-height: 56px;
+      }
+
+      @media (min-width: 1024px) {
+        font-size: 50px;
+        line-height: 55px;
+        margin-bottom: 5px;
+      }
+
+      @include on-desktop {
+        font-size: 55px;
+        line-height: 60px;
+        margin-bottom: 10px;
+      }
+    }
+
+    &_subtitle {
+      font-size: 16px;
+      line-height: 22px;
+      word-spacing: 2px;
+
+      @include on-tablet {
+        font-size: 14px;
+        line-height: 22px;
+        word-spacing: 1px;
+        margin-bottom: 22px;
+      }
+
+      @media (min-width: 768px) {
+        margin-bottom: 30px;
+        font-size: 15px;
+        line-height: 22px;
+        word-spacing: 2px;
+      }
+
+      @media (min-width: 1024px) {
+        font-size: 17px;
+        line-height: 26px;
+        word-spacing: 3px;
+        margin-bottom: 35px;
+      }
+
+      @include on-desktop {
+        font-size: 18px;
+        margin-bottom: 45px;
+      }
+    }
+
+    &_button {
+      display: none;
+
+      @include on-tablet {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid white;
+        border-radius: 40px;
+        height: 37px;
+        width: 140px;
+        font-size: 14px;
+        line-height: 22px;
+
+        &::after {
+          content: '→';
+          margin-left: 14px;
+        }
+      }
+
+      @media (min-width: 768px) {
+        height: 43px;
+        width: 160px;
+        font-size: 15px;
+        line-height: 22px;
+
+        &::after {
+          content: '→';
+          margin-left: 16px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        height: 48px;
+        width: 180px;
+        font-size: 17px;
+        line-height: 26px;
+      }
+
+      @include on-desktop {
+        height: 53px;
+        width: 190px;
+        font-size: 18px;
+
+        &::after {
+          content: '→';
+          margin-left: 18px;
+        }
+      }
+    }
+
+    &_image_container {
+      display: flex;
+      width: 100%;
+      padding-left: 40px;
+      padding-right: 60px;
+
+      @include on-tablet {
+        width: auto;
+        height: 100%;
+        padding-left: 0;
+        padding-right: 25px;
+        padding-top: 25px;
+      }
+
+      @media (min-width: 768px) {
+        padding-right: 20px;
+        padding-top: 40px;
+      }
+
+      @media (min-width: 1024px) {
+        padding-top: 50px;
+      }
+
+      @include on-desktop {
+        padding-right: 40px;
+      }
+    }
+
+    &_image {
+      width: 100%;
+
+      @include on-tablet {
+        width: auto;
+        height: 100%;
+      }
+    }
+  }
+
+  &_apple_watch {
+    background-image: url(/public/img/slider/mobile//apple-watch-background.png);
+    flex-direction: column;
+
+    @include on-tablet {
+      background-image: url(/public/img/slider/desktop/apple-watch-background.png);
+      flex-direction: row;
+    }
+
+    @media (min-width: 768px) {
+      background-position: -40px;
+    }
+
+    @media (min-width: 1024px) {
+      background-position: left top;
+    }
+
+    &_text_container {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-direction: column;
+      flex: 1;
+
+      @include on-tablet {
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 35px;
+      }
+
+      @media (min-width: 768px) {
+        justify-content: center;
+        align-items: center;
+        padding-top: 0;
+        padding-bottom: 30px;
+        padding-left: 15px;
+      }
+
+      @media (min-width: 1024px) {
+        padding-bottom: 50px;
+      }
+
+      @include on-desktop {
+        padding-bottom: 80px;
+      }
+    }
+
+    &_title {
+      font-weight: 700;
+      font-size: 30px;
+      line-height: 33px;
+      margin-bottom: 5px;
+
+      &::after {
+        content: 'Series 6';
+        display: flex;
+        justify-content: center;
+        color: #C77DFF;
+        font-weight: 800;
+        font-size: 31px;
+      }
+
+      @include on-tablet {
+        font-size: 27px;
+        line-height: 30px;
+        margin-bottom: 10px;
+
+        &::after {
+          font-size: 28px;
+        }
+      }
+
+      @media (min-width: 768px) {
+        font-size: 40px;
+        line-height: 45px;
+        margin-bottom: 20px;
+
+        &::after {
+          font-size: 41px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        font-size: 47px;
+        line-height: 53px;
+        margin-bottom: 25px;
+
+        &::after {
+          font-size: 49px;
+        }
+      }
+
+      @include on-desktop {
+        font-size: 52px;
+        line-height: 57px;
+        margin-bottom: 20px;
+
+        &::after {
+          font-size: 54px;
+        }
+      }
+    }
+
+    &_subtitle {
+      font-size: 13px;
+      line-height: 20px;
+      white-space: pre;
+      position: relative;
+
+      &::before {
+        content: '|';
+        position: absolute;
+        left: 81px;
+        color: #C77DFF;
+      }
+
+      &::after {
+        content: '|';
+        position: absolute;
+        right: 113px;
+        color: #C77DFF;
+      }
+
+      @include on-tablet {
+        display: none;
+      }
+
+      @include on-desktop {
+        display: block;
+        font-size: 16px;
+        margin-bottom: 40px;
+
+        &::before {
+          content: '|';
+          position: absolute;
+          left: 100px;
+          color: #C77DFF;
+        }
+
+        &::after {
+          content: '|';
+          position: absolute;
+          right: 140px;
+          color: #C77DFF;
+        }
+      }
+    }
+
+    &_button {
+      display: none;
+
+      @include on-tablet {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid white;
+        border-radius: 40px;
+        height: 33px;
+        width: 120px;
+        font-size: 13px;
+        line-height: 22px;
+
+        &::after {
+          content: '→';
+          margin-left: 14px;
+        }
+      }
+
+      @media (min-width: 768px) {
+        height: 40px;
+        width: 160px;
+        font-size: 15px;
+        line-height: 22px;
+      }
+
+      @media (min-width: 1024px) {
+        height: 47px;
+        width: 180px;
+        font-size: 17px;
+        line-height: 26px;
+      }
+
+      @include on-desktop {
+        height: 50px;
+        width: 190px;
+        font-size: 18px;
+
+        &::after {
+          content: '→';
+          margin-left: 18px;
+        }
+      }
+    }
+
+    &_image_container {
+      display: flex;
+      width: 100%;
+      padding: 5px 80px 25px 50px;
+
+      @include on-tablet {
+        padding: 10px 60px 7px 0;
+        width: auto;
+        height: 100%;
+      }
+
+      @media (min-width: 768px) {
+        padding: 20px 40px 10px 0;
+      }
+
+      @media (min-width: 1024px) {
+        padding: 25px 55px 15px 0;
+      }
+
+      @include on-desktop {
+        padding-right: 75px;
+      }
+    }
+
+    &_image {
+      width: 100%;
+
+      @include on-tablet {
+        width: auto;
+        height: 100%;
+      }
+    }
+  }
+}
+
+.indicators_wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.indicator_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+}
+
+.indicator {
+  background-color: $gray-elements;
+  width: 14px;
+  height: 4px;
+
+  &_active {
+    background-color: $black-color;
+  }
+}
