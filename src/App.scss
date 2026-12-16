@@ -529,8 +529,7 @@ h3 {
 .color-choice input:checked + .color-swatch,
 .color-choice.selected .color-swatch {
   border-color: #313237;
-  outline: 1px solid #313237;
-  outline-offset: 3px;
+  outline: none;
 }
 
 .color-choice:focus-visible .color-swatch,
