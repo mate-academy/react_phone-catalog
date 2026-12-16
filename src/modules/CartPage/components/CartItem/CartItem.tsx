@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 
 import { useAppDispatch } from '@store/hooks';
 import {
-  incrementQuantity,
   decrementQuantity,
+  incrementQuantity,
   removeFromCart,
 } from '@store/slices/cartSlice';
 
@@ -50,11 +50,11 @@ export const CartItem = ({ item }: CartItemProps) => {
         </svg>
       </button>
 
-      <Link to={productUrl} className={s.imageLink}>
+      <Link to={productUrl} state={{ fromApp: true }} className={s.imageLink}>
         <img className={s.image} src={image} alt={name} loading="lazy" />
       </Link>
 
-      <Link to={productUrl} className={s.name}>
+      <Link to={productUrl} state={{ fromApp: true }} className={s.name}>
         {name}
       </Link>
 
