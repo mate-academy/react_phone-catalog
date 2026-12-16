@@ -54,3 +54,35 @@
 .product-image:hover img {
   transform: scale(1.05);
 }
+
+/* Card action buttons */
+
+.card-actions {
+  .add-to-cart {
+    height: 40px;
+    min-height: 40px;
+    box-sizing: border-box;
+  }
+
+  .heart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    flex: 0 0 40px;
+
+    padding: 0;
+    box-sizing: border-box;
+
+    svg {
+      display: block;
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+  }
+}

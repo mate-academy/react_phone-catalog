@@ -58,7 +58,7 @@ export const ProductCard = ({ product }: { product: Product }) => {
 
       <div className="card-actions">
         <button
-          className={added ? 'added' : ''}
+          className={`add-to-cart ${added ? 'added' : ''}`}
           onClick={() => !added && addCart(product)}
         >
           {added ? 'Added to cart' : 'Add to cart'}
