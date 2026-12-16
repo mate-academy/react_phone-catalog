@@ -10,19 +10,13 @@
   background-color: var(--bg-product-card-color);
 }
 
-.imageLink {
-  overflow: hidden;
-
-  .productImage {
-    @include hover-scale-img;
-  }
-}
-
 .productImage {
   display: block;
   width: 100%;
   height: $product-card-image-height-mobile;
   object-fit: contain;
+
+  @include hover-scale-img;
 
   @include on-tablet {
     height: $product-card-image-height-tablet;
