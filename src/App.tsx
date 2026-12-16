@@ -438,7 +438,9 @@ function Catalog() {
             </div>
           </div>
 
-          <ProductsList products={shown} />
+          <div className="catalog-products">
+            <ProductsList products={shown} />
+          </div>
 
           {per !== 'all' && pages > 1 && (
             <div className="pagination">
