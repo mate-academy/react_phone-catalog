@@ -20,14 +20,14 @@
   min-width: 0;
 
   &:not(:last-child) {
-    border-right: 1px solid var(--border-color);
+    border-right: $border-width-default solid var(--border-color);
   }
 
   @include on-tablet {
     flex: 0 0 auto;
 
-    &:not(:last-child) {
-      border-left: 1px solid var(--border-color);
+    &:first-child {
+      border-left: $border-width-default solid var(--border-color);
     }
   }
 }
@@ -96,7 +96,7 @@
   min-width: 14px;
   height: 14px;
   padding-inline: 2px;
-  border: 1px solid var(--bg-color);
+  border: $border-width-default solid var(--header-bg);
   border-radius: 999px;
 
   font-size: 9px;
@@ -124,4 +124,17 @@
   height: 2px;
 
   background-color: var(--text-primary);
+}
+
+.themeIcon {
+  display: block;
+
+  width: $icon-size;
+  height: $icon-size;
+
+  fill: none;
+  stroke: var(--text-primary);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
 }

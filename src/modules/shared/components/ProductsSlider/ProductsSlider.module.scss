@@ -33,7 +33,7 @@
   width: $products-slider-navigation-button-size;
   height: $products-slider-navigation-button-size;
   padding: 0;
-  border: $products-slider-navigation-border-width solid transparent;
+  border: $products-slider-navigation-border-width solid var(--control-border);
 
   color: var(--text-primary);
 

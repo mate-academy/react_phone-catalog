@@ -33,6 +33,16 @@
       color: var(--text-primary);
 
       background-color: var(--slider-arrow-bg);
+      box-shadow: inset 0 0 0 1px var(--control-border);
+
+      transition:
+        background-color $transition-speed $transition-func,
+        box-shadow $transition-speed $transition-func;
+
+      &:hover {
+        background-color: var(--control-hover-bg);
+        box-shadow: inset 0 0 0 1px var(--control-hover-border);
+      }
     }
 
     svg {

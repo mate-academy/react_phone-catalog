@@ -9,6 +9,7 @@
   padding: $space-16;
 
   background-color: var(--surface1);
+  box-shadow: inset 0 0 0 1px var(--product-card-border);
 
   @include on-tablet {
     grid-template-columns:

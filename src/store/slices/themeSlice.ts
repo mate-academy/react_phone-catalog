@@ -6,19 +6,21 @@ export interface ThemeState {
   mode: ThemeMode;
 }
 
-const getInitialTheme = (): ThemeMode => {
-  if (
-    typeof window !== 'undefined' &&
-    window.matchMedia('(prefers-color-scheme: dark)').matches
-  ) {
-    return 'dark';
-  }
+// біла тема то піздец
 
-  return 'light';
-};
+// const getInitialTheme = (): ThemeMode => {
+//   if (
+//     typeof window !== 'undefined' &&
+//     window.matchMedia('(prefers-color-scheme: dark)').matches
+//   ) {
+//     return 'dark';
+//   }
+
+//   return 'light';
+// };
 
 const initialState: ThemeState = {
-  mode: getInitialTheme(),
+  mode: 'dark',
 };
 
 export const themeSlice = createSlice({

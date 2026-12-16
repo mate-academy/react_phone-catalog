@@ -24,14 +24,16 @@
 
 .pageLink,
 .breakLink {
+  border: $pagination-border-width solid var(--product-card-border);
+  color: var(--text-primary);
   background-color: var(--surface1);
-
   &:not(.activeLink):hover {
     background-color: var(--elements);
   }
 }
 
 .activeLink {
+  border-color: transparent;
   color: var(--on-accent);
   background-color: var(--accent-color);
 }
@@ -45,11 +47,13 @@
 }
 
 .arrow {
-  border: $pagination-border-width solid transparent;
+  border: $pagination-border-width solid var(--control-border);
+  color: var(--text-primary);
   background-color: var(--surface2);
 
   &:not(.disabledLink):hover {
-    background-color: var(--gray-icons);
+    border-color: var(--control-hover-border);
+    background-color: var(--control-hover-bg);
   }
 
   &.disabledLink {

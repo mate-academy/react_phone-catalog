@@ -8,6 +8,7 @@
   padding: $product-card-padding;
 
   background-color: var(--bg-product-card-color);
+  box-shadow: inset 0 0 0 1px var(--product-card-border);
 }
 
 .productImage {

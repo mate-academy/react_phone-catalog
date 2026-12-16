@@ -22,7 +22,7 @@
   height: $select-height;
   padding-inline: $select-padding-inline;
   padding-inline-end: $select-padding-end;
-  border: $select-border-width solid transparent;
+  border: $select-border-width solid var(--control-border);
   border-radius: 0;
 
   font-size: $main-font-size;
