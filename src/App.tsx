@@ -321,12 +321,7 @@ function Home() {
 
 // CATALOG
 
-function Catalog({
-  type,
-}: {
-  type: 'phones' | 'tablets' | 'accessories';
-}) {
-
+function Catalog({ type }: { type: 'phones' | 'tablets' | 'accessories' }) {
   const [params, setParams] = useSearchParams();
 
   const [all, setAll] = useState<Product[]>([]);
