@@ -321,8 +321,11 @@ function Home() {
 
 // CATALOG
 
-function Catalog() {
-  const { type = 'phones' } = useParams();
+function Catalog({
+  type,
+}: {
+  type: 'phones' | 'tablets' | 'accessories';
+}) {
 
   const [params, setParams] = useSearchParams();
 
@@ -958,9 +961,9 @@ export const App = () => (
 
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/phones" element={<Catalog />} />
-          <Route path="/tablets" element={<Catalog />} />
-          <Route path="/accessories" element={<Catalog />} />
+          <Route path="/phones" element={<Catalog type="phones" />} />
+          <Route path="/tablets" element={<Catalog type="tablets" />} />
+          <Route path="/accessories" element={<Catalog type="accessories" />} />
           <Route path="/product/:productId" element={<Details />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/favorites" element={<Favorites />} />
