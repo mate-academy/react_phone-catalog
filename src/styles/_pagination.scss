@@ -1,0 +1,73 @@
+
+/* =========================================
+   CATALOG PAGINATION
+========================================= */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  gap: 8px;
+}
+
+.pagination button {
+  display: flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  padding: 0;
+  border: 1px solid #e2e6e9;
+  border-radius: 0;
+  background: #fff;
+  color: #313237;
+  font-family: Mont, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.pagination button.current {
+  border-color: #313237;
+  background: #313237;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #b4bdc4;
+  cursor: default;
+}
+
+.pagination button:focus-visible {
+  outline: 2px solid #313237;
+  outline-offset: 2px;
+}
+
+.pagination button:hover:not(:disabled, .current) {
+  border-color: #313237;
+  background: #f4f5f6;
+}
+
+/* Favorites */
+
+.favorites-page .products-grid {
+  gap: 40px 16px;
+}
+
+@media (min-width: 320px) and (max-width: 639px) {
+  .pagination {
+    margin-top: 32px;
+    gap: 8px;
+  }
+}

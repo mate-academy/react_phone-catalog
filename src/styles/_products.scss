@@ -1,0 +1,138 @@
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 100%;
+  padding: 32px;
+  border: 1px solid #e2e6e9;
+  gap: 8px;
+  transition: box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 196px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.product-image:where(:hover) img {
+  transform: scale(1.1);
+}
+
+.product-title {
+  display: block;
+  min-height: 42px;
+  padding-top: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  margin-top: 4px;
+  gap: 8px;
+  font-size: 22px;
+}
+
+.price del {
+  color: #89939a;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.product-card hr {
+  width: 100%;
+  margin: 8px 0;
+  border: 0;
+  border-top: 1px solid #e2e6e9;
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.spec span {
+  color: #89939a;
+  font-weight: 700;
+}
+
+.spec b {
+  font-weight: 700;
+}
+
+.product-color {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #c4c4c4;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+.card-actions {
+  display: flex;
+  margin-top: auto;
+  padding-top: 12px;
+  gap: 8px;
+}
+
+.card-actions button {
+  height: 40px;
+  border: 1px solid #313237;
+}
+
+.card-actions button:first-child {
+  flex: 1;
+  background: #313237;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.card-actions button:first-child:where(:hover) {
+  background: #4b4d52;
+}
+
+.card-actions button:first-child.added {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #27ae60;
+}
+
+.card-actions .heart {
+  width: 40px;
+  background: #fff;
+}
+
+.gallery > div img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

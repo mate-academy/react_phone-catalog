@@ -1,0 +1,65 @@
+/* =========================================
+   HOME
+========================================= */
+
+.home section {
+  margin-bottom: 80px;
+}
+
+.home > section {
+  min-width: 0;
+  margin-bottom: 64px;
+}
+
+.home > section > h2 {
+  margin: 0 0 24px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+}
+
+/* =========================================
+   HOME WELCOME HEADING
+========================================= */
+
+/* DESKTOP: 1200px+ */
+
+/* Siatka: 24 kolumny, odstęp 16px, kolumna 32px */
+
+@media (min-width: 1200px) {
+  .home-welcome {
+    width: calc(17 * 32px + 16 * 16px);
+    margin: 0 0 32px;
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+/* TABLET: 640–1199px */
+
+/* Siatka: 12 kolumn, odstęp 16px, marginesy ekranu 24px */
+
+@media (min-width: 640px) and (max-width: 1199px) {
+  .home {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .home-welcome {
+    width: calc(9 * ((100% - 11 * 16px) / 12) + 8 * 16px);
+    margin: 0 0 28px;
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+/* MOBILE: 320–639px */
+
+@media (min-width: 320px) and (max-width: 639px) {
+  .home-welcome {
+    width: 100%;
+    margin-bottom: 24px;
+    font-size: 32px;
+    line-height: 41px;
+  }
+}
