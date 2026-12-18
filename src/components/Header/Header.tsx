@@ -18,7 +18,7 @@ export const HeartIcon = ({ filled = false }: { filled?: boolean }) => (
       2.5 8.2L8 13.5L13.5 8.2C14.8 6.9 14.8 4.8 13.5
       3.5Z"
       fill={filled ? '#EB5757' : 'none'}
-      stroke="currentColor"
+      stroke={filled ? '#EB5757' : 'currentColor'}
       strokeWidth="1.3"
       strokeLinecap="round"
       strokeLinejoin="round"
@@ -72,8 +72,8 @@ const ShoppingBagIcon = () => (
       6 11.3327 6.29848 11.3327 6.66667C11.3327 7.55072
       10.9815 8.39857 10.3564 9.02369C9.73125 9.64881
       8.8834 10 7.99935 10C7.11529 10 6.26745 9.64857
-      5.64233 9.02345C5.0172 8.39848 4.66602 7.55072 4.66602
-      6.66667C4.66602 6.29848 4.96449 6 5.33268 6Z"
+      5.64233 9.02345C5.0172 8.39848 4.66602 7.55072
+      4.66602 6.66667C4.66602 6.29848 4.96449 6 5.33268 6Z"
       fill="#313237"
       fillRule="evenodd"
       clipRule="evenodd"

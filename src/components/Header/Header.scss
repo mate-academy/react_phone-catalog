@@ -52,30 +52,6 @@
 }
 
 /* =========================================
-   DESKTOP NAVIGATION
-========================================= */
-
-.desktop-nav {
-  display: flex;
-  align-items: center;
-  height: 100%;
-  gap: 36px;
-}
-
-.desktop-nav a {
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: 100%;
-  flex-shrink: 0;
-  color: #89939a;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-/* =========================================
    HEADER ACTIONS
 ========================================= */
 
@@ -97,30 +73,38 @@
   height: 100%;
   border-left: 1px solid #e2e6e9;
   color: #313237;
+  transition: background-color 0.2s ease;
 }
 
-.header-actions svg {
-  display: block;
-  width: 16px;
-  height: 16px;
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 36px;
 }
 
-.header-actions i {
-  position: absolute;
-  top: 12px;
-  right: 10px;
-  min-width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #eb5757;
-  color: #fff;
-  font-size: 10px;
-  font-style: normal;
-  line-height: 16px;
-  text-align: center;
+.desktop-nav a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  flex-shrink: 0;
+  color: #89939a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
 }
 
-
+.desktop-nav a:hover,
+.desktop-nav a.active {
+  color: #313237;
+}
 
 .desktop-nav a.active::after {
   position: absolute;
@@ -130,6 +114,43 @@
   height: 3px;
   background: #313237;
   content: '';
+}
+
+/* Header action hover */
+
+.header-actions a:hover {
+  background-color: #f5f5f5;
+}
+
+.header-actions svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+
+/* Red counters */
+
+.header-actions i {
+  position: absolute;
+  top: 15px;
+  left: calc(50% + 0px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: #eb5757;
+  color: #fff;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  pointer-events: none;
+  white-space: nowrap;
 }
 
 /* =========================================
@@ -157,6 +178,11 @@
 
   .header-actions a {
     width: 56px;
+  }
+
+  .header-actions i {
+    top: 15px;
+    left: calc(50% + 0px);
   }
 }
 
@@ -198,8 +224,6 @@
     object-fit: contain;
   }
 
-  /* Hide desktop navigation and actions */
-
   .desktop-nav,
   .header-actions,
   .desktop-actions {
@@ -224,6 +248,11 @@
     background: #fff;
     color: #313237;
     cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  .mobile-menu-toggle:hover {
+    background-color: #f5f5f5;
   }
 
   .mobile-menu-toggle svg {
@@ -247,7 +276,8 @@
     overflow: hidden;
   }
 
-  /* Mobile navigation links */
+
+  /* Mobile navigation */
 
   .mobile-menu-nav {
     display: flex;
@@ -275,16 +305,7 @@
     line-height: 11px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-  }
-
-
-
-  .mobile-menu-nav a.active {
-    border-bottom-color: #313237;
-  }
-
-  .mobile-menu-nav a::after {
-    display: none;
+    transition: color 0.2s ease;
   }
 
   /* Favorites and cart bottom bar */
@@ -313,6 +334,7 @@
     border-bottom: 2px solid transparent;
     background: #fff;
     color: #313237;
+    transition: background-color 0.2s ease;
   }
 
   .mobile-menu-actions a:last-child {
@@ -331,29 +353,51 @@
 
   .mobile-menu-actions i {
     position: absolute;
-    top: 12px;
-    right: calc(50% - 20px);
+    top: 16px;
+    left: calc(50% + 1px);
     display: flex;
     align-items: center;
     justify-content: center;
     min-width: 16px;
     height: 16px;
     padding: 0 4px;
+    border: 1px solid #fff;
     border-radius: 50%;
     background: #eb5757;
     color: #fff;
     font-size: 10px;
     font-style: normal;
-    line-height: 16px;
+    font-weight: 700;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  /* Navigation hover and active states */
+
+  .mobile-menu-nav a:hover,
+  .mobile-menu-nav a.active {
+    color: #313237;
+  }
+
+  .mobile-menu-nav a.active {
+    border-bottom-color: #313237;
+  }
+
+  .mobile-menu-nav a::after {
+    display: none;
+  }
+
+  .mobile-menu-actions a:hover {
+    background-color: #f5f5f5;
   }
 }
 
-.desktop-nav a:hover,
-.desktop-nav a.active {
-  color: #313237;
-}
+/* =========================================
+   ACCESSIBILITY
+========================================= */
 
-.mobile-menu-nav a:hover,
-  .mobile-menu-nav a.active {
-    color: #313237;
+.header a:focus-visible,
+.header button:focus-visible {
+  outline: 2px solid #313237;
+  outline-offset: -3px;
 }

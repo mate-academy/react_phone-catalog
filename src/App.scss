@@ -433,15 +433,6 @@ h3 {
   background: #fff;
 }
 
-.card-actions .heart.selected {
-  color: #eb5757;
-}
-
-.card-actions .heart.selected svg {
-  fill: #eb5757;
-  stroke: #eb5757;
-}
-
 .gallery > div img {
   width: 100%;
   height: 100%;
@@ -695,9 +686,6 @@ h3 {
   color: #313237;
 }
 
-.details-actions .details-heart.selected {
-  color: #eb5757;
-}
 
 .details-actions .details-heart svg {
   display: block;
@@ -705,6 +693,51 @@ h3 {
   height: 16px;
 }
 
+
+/* =========================================
+   HEART BUTTON STATES
+========================================= */
+
+/* Default */
+
+.card-actions .heart,
+.details-actions .details-heart {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #313237;
+}
+
+.card-actions .heart:not(.selected) svg,
+.details-actions .details-heart:not(.selected) svg {
+  fill: none;
+  stroke: #313237;
+}
+
+/* Hover - only unselected */
+
+.card-actions .heart:not(.selected):hover,
+.details-actions .details-heart:not(.selected):hover {
+  border-color: #313237;
+  background: #fff;
+  color: #313237;
+}
+
+.card-actions .heart:not(.selected):hover svg,
+.details-actions .details-heart:not(.selected):hover svg {
+  fill: none;
+  stroke: #313237;
+}
+
+/* Selected */
+
+.card-actions .heart.selected,
+.details-actions .details-heart.selected {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #eb5757;
+}
+
+.card-actions .heart.selected svg,
 .details-actions .details-heart.selected svg {
   fill: #eb5757;
   stroke: #eb5757;
@@ -1925,10 +1958,42 @@ h3 {
     flex-wrap: wrap;
   }
 
-  .color-swatch {
-    width: 28px;
-    height: 28px;
-  }
+
+/* =========================================
+   COLOR SWATCH STATES
+========================================= */
+
+.color-swatch {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e2e6e9;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 3px #fff;
+  transition: border-color 0.2s ease;
+}
+
+/* Hover */
+
+.color-choice:hover .color-swatch {
+  border-color: #b4bdc3;
+}
+
+/* Selected */
+
+.color-choice input:checked + .color-swatch,
+.color-choice.selected .color-swatch {
+  border-color: #313237;
+}
+
+/* Keyboard focus */
+
+.color-choice:focus-visible .color-swatch,
+.color-choice input:focus-visible + .color-swatch {
+  outline: 2px solid #313237;
+  outline-offset: 3px;
+}
+
 
   .capacity-choice span {
     min-width: 58px;
@@ -2454,6 +2519,121 @@ h3 {
 .favorites-page .products-grid {
   gap: 40px 16px;
 }
+
+
+/* =========================================
+   GLOBAL INTERACTIVE STATES
+========================================= */
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid #313237;
+  outline-offset: 3px;
+}
+
+/* Disabled buttons */
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Active button feedback */
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* Product card heart */
+
+/* Product card heart */
+
+.card-actions .heart:not(.selected):hover {
+  border-color: #313237;
+  background: #fff;
+  color: #313237;
+}
+
+.card-actions .heart:not(.selected):hover svg {
+  fill: none;
+  stroke: #313237;
+}
+
+.card-actions .heart:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* Product details heart */
+
+.details-actions .details-heart:not(.selected):hover {
+  border-color: #313237;
+  color: #313237;
+}
+
+.details-actions .details-heart:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* Carousel arrows - disabled */
+
+.suggested-controls button:disabled,
+.home-products-controls button:disabled,
+.home .hero button:disabled {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #b4bdc4;
+  cursor: not-allowed;
+}
+
+/* Selects */
+
+.catalog-select:hover:not(:disabled) {
+  border-color: #313237;
+}
+
+.catalog-select:disabled {
+  border-color: #e2e6e9;
+  background-color: #f4f5f6;
+  color: #89939a;
+  cursor: not-allowed;
+}
+
+.catalog-select:focus-visible {
+  border-color: 2px solid #313237;
+}
+
+/* Capacity selection */
+
+.capacity-button:disabled {
+  border-color: #e2e6e9;
+  background: #f4f5f6;
+  color: #b4bdc4;
+  cursor: not-allowed;
+}
+
+/* Color selection */
+
+.color-choice:has(input:disabled) {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
 
 /* =========================================
    END
