@@ -151,7 +151,6 @@ const normalizeProduct = (product: RawProduct): Product => ({
   image: product.images?.[0] ?? product.image,
 });
 
-
 function HomeProductsCarousel({
   title,
   products,
