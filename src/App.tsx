@@ -62,6 +62,12 @@ function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
   );
 }
 
+const banners = [
+  '/img/banner-phones.png',
+  '/img/banner-tablets.png',
+  '/img/banner-accessories.png',
+];
+
 const colorValues: Record<string, string> = {
   black: '#1f2024',
   blue: '#215e9e',
@@ -240,12 +246,6 @@ function Home() {
   const [products, setProducts] = useState<Product[]>([]);
   const [slide, setSlide] = useState(0);
 
-  const banners = [
-    '/img/banner-phones.png',
-    '/img/banner-tablets.png',
-    '/img/banner-accessories.png',
-  ];
-
   useEffect(() => {
     load<RawProduct[]>('/api/products.json')
       .then(data => setProducts(data.map(normalizeProduct)))
@@ -260,18 +260,26 @@ function Home() {
     return () => window.clearInterval(timer);
   }, [banners.length]);
 
-  const newest = [...products]
-    .sort((a, b) => (b.year || 0) - (a.year || 0))
-    .slice(0, 8);
+  const newest = useMemo(
+    () =>
+      [...products]
+        .sort((a, b) => (b.year || 0) - (a.year || 0))
+        .slice(0, 8),
+    [products],
+  );
 
-  const hot = [...products]
-    .sort((a, b) => {
-      const discountA = (a.fullPrice ?? a.price) - a.price;
-      const discountB = (b.fullPrice ?? b.price) - b.price;
+  const hot = useMemo(
+    () =>
+      [...products]
+        .sort((a, b) => {
+          const discountA = (a.fullPrice ?? a.price) - a.price;
+          const discountB = (b.fullPrice ?? b.price) - b.price;
 
-      return discountB - discountA;
-    })
-    .slice(0, 8);
+          return discountB - discountA;
+        })
+        .slice(0, 8),
+    [products],
+  );
 
   return (
     <main className="container home">
@@ -414,7 +422,7 @@ function Catalog({ type }: { type: 'phones' | 'tablets' | 'accessories' }) {
 
   return (
     <main className="container page">
-      <Breadcrumb items={[{ label: label }]} />
+      <Breadcrumb items={[{ label }]} />
 
       <h1>{label} page</h1>
 
@@ -632,8 +640,35 @@ function Details() {
 
   const navigate = useNavigate();
   const suggestedRef = useRef<HTMLDivElement>(null);
+  const [canScrollSuggestedLeft, setCanScrollSuggestedLeft] = useState(false);
+  const [canScrollSuggestedRight, setCanScrollSuggestedRight] = useState(false);
 
   const { cart, favorites, addCart, toggleFavorite } = useShop();
+
+  useEffect(() => {
+    const track = suggestedRef.current;
+
+    if (!track) {
+      return;
+    }
+
+    const updateScrollButtons = () => {
+      const maxScroll = track.scrollWidth - track.clientWidth;
+
+      setCanScrollSuggestedLeft(track.scrollLeft > 1);
+      setCanScrollSuggestedRight(track.scrollLeft < maxScroll - 1);
+    };
+
+    updateScrollButtons();
+
+    track.addEventListener('scroll', updateScrollButtons);
+    window.addEventListener('resize', updateScrollButtons);
+
+    return () => {
+      track.removeEventListener('scroll', updateScrollButtons);
+      window.removeEventListener('resize', updateScrollButtons);
+    };
+  }, [products.length, productId, loading]);
 
   useEffect(() => {
     setLoading(true);
@@ -702,7 +737,7 @@ function Details() {
     }
   };
 
-  const scrollSuggested = (direction: number) => {
+  const scrollSuggested = (direction: -1 | 1) => {
     suggestedRef.current?.scrollBy({
       left: direction * 280,
       behavior: 'smooth',
@@ -934,6 +969,7 @@ function Details() {
             <button
               type="button"
               aria-label="Previous products"
+              disabled={!canScrollSuggestedLeft}
               onClick={() => scrollSuggested(-1)}
             >
               ←
@@ -942,6 +978,7 @@ function Details() {
             <button
               type="button"
               aria-label="Next products"
+              disabled={!canScrollSuggestedRight}
               onClick={() => scrollSuggested(1)}
             >
               →
