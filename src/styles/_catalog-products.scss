@@ -1,0 +1,62 @@
+
+/* =========================================
+   CATALOG PRODUCTS
+========================================= */
+
+.catalog-products {
+  width: 100%;
+  min-width: 0;
+}
+
+.catalog-products .products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 272px), 272px));
+  justify-content: start;
+  align-items: stretch;
+  gap: 40px 16px;
+}
+
+.catalog-products .product-card {
+  width: 272px;
+  height: 506px;
+  min-width: 0;
+  min-height: 506px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   CATALOG TABLET
+========================================= */
+
+@media (min-width: 640px) and (max-width: 1199px) {
+  .catalog-products .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 288px), 288px));
+    gap: 40px 16px;
+  }
+
+  .catalog-products .product-card {
+    width: 288px;
+    height: 506px;
+    min-height: 506px;
+  }
+}
+
+/* =========================================
+   CATALOG MOBILE
+========================================= */
+
+@media (min-width: 320px) and (max-width: 639px) {
+  .catalog-products .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 287px), 287px));
+    gap: 40px 16px;
+  }
+
+  .catalog-products .product-card {
+    width: 287px;
+    max-width: 100%;
+    height: auto;
+    min-height: 440px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+}

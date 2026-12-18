@@ -1,0 +1,75 @@
+
+/* =========================================
+   HOME PRODUCT CAROUSELS
+========================================= */
+
+.home-products-section {
+  min-width: 0;
+  margin-bottom: 80px;
+}
+
+.home-products-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.home-products-heading h2 {
+  margin: 0;
+}
+
+.home-products-controls {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.home-products-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #b4bdc4;
+  background: #fff;
+  color: #313237;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.home-products-controls button:hover {
+  border-color: #313237;
+  background: #f4f5f6;
+}
+
+.home-products-track {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.home-products-track::-webkit-scrollbar {
+  display: none;
+}
+
+.home-products-track .products-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  min-width: 0;
+  gap: 16px;
+}
+
+.home-products-track .product-card {
+  box-sizing: border-box;
+  flex: 0 0 272px;
+  width: 272px;
+  min-width: 272px;
+  height: 506px;
+  min-height: 506px;
+}

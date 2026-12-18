@@ -1,0 +1,58 @@
+
+/* =========================================
+   EMPTY STATES AND DIALOG
+========================================= */
+
+.empty {
+  padding: 32px;
+  text-align: center;
+}
+
+.empty img {
+  width: 240px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  background: #0008;
+}
+
+.dialog {
+  width: 90%;
+  max-width: 420px;
+  padding: 32px;
+  background: #fff;
+  box-shadow: 0 8px 32px #0003;
+}
+
+.dialog button {
+  margin-top: 12px;
+}
+
+.dialog button:last-child {
+  border: 1px solid #b4bdc4;
+  background: #fff;
+  color: #313237;
+}
+
+.back {
+  border: 0;
+  background: none;
+  color: #89939a;
+}
+
+.not-found {
+  text-align: center;
+}
+
+.not-found img {
+  display: block;
+  width: 360px;
+  margin: 30px auto;
+}

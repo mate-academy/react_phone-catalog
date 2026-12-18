@@ -1,0 +1,203 @@
+
+/* =========================================
+   PRODUCT PRICE AND ACTIONS
+========================================= */
+
+.details-price {
+  display: flex;
+  align-items: center;
+  margin: 8px 0 16px;
+  gap: 8px;
+}
+
+.details-price strong {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.details-price del {
+  color: #89939a;
+  font-size: 22px;
+}
+
+.details-actions {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 8px;
+}
+
+.details-actions button {
+  height: 48px;
+  border: 1px solid #313237;
+}
+
+.details-actions button:first-child {
+  flex: 0 0 263px;
+  width: 263px;
+  background: #313237;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.details-actions button:first-child:where(:hover) {
+  background: #4b4d52;
+}
+
+.details-actions button:first-child.added,
+.details-actions button:first-child:disabled {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #27ae60;
+  cursor: default;
+}
+
+.details-actions .details-heart {
+  display: flex;
+  flex: 0 0 48px;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  color: #313237;
+}
+
+.details-actions .details-heart svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+
+/* =========================================
+   HEART BUTTON STATES
+========================================= */
+
+
+/* Default */
+
+.card-actions .heart,
+.details-actions .details-heart {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #313237;
+}
+
+.card-actions .heart:not(.selected) svg,
+.details-actions .details-heart:not(.selected) svg {
+  fill: none;
+  stroke: #313237;
+}
+
+/* Selected */
+
+.card-actions .heart.selected,
+.details-actions .details-heart.selected {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #eb5757;
+}
+
+.card-actions .heart.selected svg,
+.details-actions .details-heart.selected svg {
+  fill: #eb5757;
+  stroke: #eb5757;
+}
+
+/* Hover - only unselected */
+
+.card-actions .heart:not(.selected):hover,
+.details-actions .details-heart:not(.selected):hover {
+  border-color: #313237;
+  background: #fff;
+  color: #313237;
+}
+
+.card-actions .heart:not(.selected):hover svg,
+.details-actions .details-heart:not(.selected):hover svg {
+  fill: none;
+  stroke: #313237;
+}
+
+
+/* =========================================
+   DETAILS SHORT SPECS
+========================================= */
+
+.details-short-specs {
+  display: grid;
+  padding-top: 4px;
+  gap: 8px;
+}
+
+.details-short-specs > div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  gap: 12px;
+}
+
+.details-short-specs span {
+  color: #89939a;
+  font-weight: 600;
+}
+
+.details-short-specs b {
+  font-weight: 600;
+  text-align: right;
+}
+
+/* =========================================
+   ABOUT AND TECH SPECS
+========================================= */
+
+.details-section {
+  margin-top: 48px;
+}
+
+.details-section h2 {
+  width: 100%;
+  margin: 0 0 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2e6e9;
+}
+
+.details-section h3 {
+  margin: 24px 0 12px;
+}
+
+.details-section p {
+  color: #89939a;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.tech-specs {
+  margin-top: 48px;
+}
+
+.tech-specs h2 {
+  margin-bottom: 24px;
+}
+
+.tech-spec-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 16px;
+  font-size: 12px;
+  gap: 16px;
+}
+
+.tech-spec-row span {
+  color: #89939a;
+  font-weight: 600;
+}
+
+.tech-spec-row b {
+  color: #313237;
+  font-weight: 600;
+  text-align: right;
+}

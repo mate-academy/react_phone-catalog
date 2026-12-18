@@ -1,0 +1,87 @@
+
+/* =========================================
+   GLOBAL INTERACTIVE STATES
+========================================= */
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid #313237;
+  outline-offset: 3px;
+}
+
+/* Disabled buttons */
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Active button feedback */
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.card-actions .heart:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.details-actions .details-heart:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* Carousel arrows - disabled */
+
+.suggested-controls button:disabled,
+.home-products-controls button:disabled,
+.home .hero button:disabled {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #b4bdc4;
+  cursor: not-allowed;
+}
+
+
+/* Capacity selection */
+
+.capacity-button:disabled {
+  border-color: #e2e6e9;
+  background: #f4f5f6;
+  color: #b4bdc4;
+  cursor: not-allowed;
+}
+
+/* Selects */
+
+.catalog-select:disabled {
+  border-color: #e2e6e9;
+  background-color: #f4f5f6;
+  color: #89939a;
+  cursor: not-allowed;
+}
+
+.catalog-select:hover:not(:disabled) {
+  border-color: #313237;
+}
+
+/* Color selection */
+
+.color-choice:has(input:disabled) {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
