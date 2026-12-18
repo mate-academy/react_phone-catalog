@@ -151,6 +151,7 @@ const normalizeProduct = (product: RawProduct): Product => ({
   image: product.images?.[0] ?? product.image,
 });
 
+
 function HomeProductsCarousel({
   title,
   products,
@@ -159,6 +160,33 @@ function HomeProductsCarousel({
   products: Product[];
 }) {
   const trackRef = useRef<HTMLDivElement>(null);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(false);
+
+  useEffect(() => {
+    const track = trackRef.current;
+
+    if (!track) {
+      return;
+    }
+
+    const updateScrollButtons = () => {
+      const maxScroll = track.scrollWidth - track.clientWidth;
+
+      setCanScrollLeft(track.scrollLeft > 1);
+      setCanScrollRight(track.scrollLeft < maxScroll - 1);
+    };
+
+    updateScrollButtons();
+
+    track.addEventListener('scroll', updateScrollButtons);
+    window.addEventListener('resize', updateScrollButtons);
+
+    return () => {
+      track.removeEventListener('scroll', updateScrollButtons);
+      window.removeEventListener('resize', updateScrollButtons);
+    };
+  }, [products.length]);
 
   const scroll = (direction: -1 | 1) => {
     const track = trackRef.current;
@@ -183,6 +211,7 @@ function HomeProductsCarousel({
           <button
             type="button"
             aria-label={`Previous ${title}`}
+            disabled={!canScrollLeft}
             onClick={() => scroll(-1)}
           >
             ‹
@@ -191,6 +220,7 @@ function HomeProductsCarousel({
           <button
             type="button"
             aria-label={`Next ${title}`}
+            disabled={!canScrollRight}
             onClick={() => scroll(1)}
           >
             ›

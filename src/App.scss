@@ -984,6 +984,10 @@ h3 {
   font-weight: 700;
 }
 
+.checkout:where(:hover) {
+  background: #4b4d52;
+}
+
 /* =========================================
    EMPTY STATES AND DIALOG
 ========================================= */
@@ -2581,6 +2585,13 @@ button:active:not(:disabled) {
 .suggested-controls button:disabled,
 .home-products-controls button:disabled,
 .home .hero button:disabled {
+  border-color: #e2e6e9;
+  background: #fff;
+  color: #b4bdc4;
+  cursor: not-allowed;
+}
+
+.home-products-controls button:disabled {
   border-color: #e2e6e9;
   background: #fff;
   color: #b4bdc4;
