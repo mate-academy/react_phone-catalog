@@ -1,0 +1,148 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// Figma (mobile): width 212, padding 32, gap 8, image 148x129
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding: 32px;
+  background-color: $color-surface-1;
+}
+
+// image box height: 129 (mobile), 201 with 16px padding (tablet), 195 (desktop)
+.imageLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 129px;
+
+  @include tablet {
+    height: 201px;
+    padding: 16px;
+  }
+
+  @include desktop {
+    height: 195px;
+    padding: 0;
+  }
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.imageLink:hover .image {
+  transform: scale(1.1);
+}
+
+.title {
+  margin-top: 16px; // + gap 8px = 24px from the image
+  min-height: 42px;
+  color: $color-white;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid $color-elements;
+}
+
+.price {
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.fullPrice {
+  color: $color-secondary;
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 600;
+  text-decoration: line-through;
+}
+
+.specs {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding-top: 8px; // + gap 8px = 16px from the line under the price
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 700;
+}
+
+.specName {
+  color: $color-secondary;
+}
+
+.specValue {
+  margin: 0;
+  color: $color-white;
+  text-align: right;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  padding-top: 8px; // + gap 8px = 16px from the specs
+}
+
+.addButton {
+  flex: 1;
+  height: 40px;
+  background-color: $color-accent;
+  color: $color-white;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-accent-hover;
+  }
+}
+
+.addButtonSelected,
+.addButtonSelected:hover {
+  border: 1px solid $color-elements;
+  background-color: $color-surface-2;
+  color: $color-secondary;
+  cursor: default;
+}
+
+.favoriteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: $color-elements;
+  color: $color-white;
+  font-size: 16px;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-icons;
+  }
+}
+
+.favoriteButtonSelected {
+  color: $color-red;
+}

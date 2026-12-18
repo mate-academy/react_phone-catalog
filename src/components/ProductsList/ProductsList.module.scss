@@ -1,0 +1,26 @@
+@use '../../styles/mixins' as *;
+
+.list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @include desktop {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.item {
+  min-width: 0;
+}

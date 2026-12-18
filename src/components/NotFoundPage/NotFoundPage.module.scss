@@ -1,0 +1,54 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding-block: 40px 56px;
+  text-align: center;
+
+  @include tablet {
+    gap: 32px;
+    padding-block: 48px 64px;
+  }
+
+  @include desktop {
+    padding-block: 48px 80px;
+  }
+}
+
+.title {
+  margin: 0;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+
+  @include tablet {
+    max-width: 480px;
+  }
+}
+
+.homeLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 240px;
+  height: 48px;
+  background-color: $color-accent;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  text-decoration: none;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-accent-hover;
+  }
+}

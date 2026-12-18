@@ -1,0 +1,260 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// 48px on mobile and tablet, 64px on desktop (Figma)
+$header-height: 48px;
+$header-height-desktop: 64px;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: $color-black;
+  border-bottom: 1px solid $color-elements;
+
+  @include tablet {
+    display: flex;
+    align-items: stretch;
+    height: $header-height;
+  }
+
+  @include desktop {
+    height: $header-height-desktop;
+  }
+}
+
+.bar {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  height: $header-height;
+
+  @include tablet {
+    height: auto;
+  }
+}
+
+// Logo box: 96px wide (padding 16) up to desktop, 128px (padding 24) on desktop
+.logo {
+  display: flex;
+  align-items: center;
+  padding-inline: 16px;
+
+  @include desktop {
+    padding-inline: 24px;
+  }
+}
+
+.logoImg {
+  width: 64px;
+  height: 22px;
+  transition: transform 0.3s;
+
+  @include desktop {
+    width: 80px;
+    height: 28px;
+  }
+}
+
+.logo:hover .logoImg {
+  transform: scale(1.1);
+}
+
+.burger {
+  width: $header-height;
+  border-left: 1px solid $color-elements;
+  font-size: 16px;
+
+  @include tablet {
+    display: none;
+  }
+}
+
+// Menu: full screen panel on mobile, a row of links and icons from tablet
+.menu {
+  display: none;
+
+  @include tablet {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+  }
+}
+
+.open {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  border-bottom: none;
+
+  // the header's own border is at the screen bottom, so keep a line under the bar
+  .bar {
+    border-bottom: 1px solid $color-elements;
+  }
+
+  .menu {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  @include tablet {
+    .bar {
+      border-bottom: none;
+    }
+
+    position: sticky;
+    inset: auto;
+    top: 0;
+    flex-direction: row;
+    border-bottom: 1px solid $color-elements;
+  }
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+
+  @include tablet {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 32px;
+    padding-top: 0;
+    padding-left: 16px;
+  }
+
+  @include desktop {
+    gap: 64px;
+    padding-left: 24px;
+  }
+}
+
+.navLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-block: 8px;
+  color: $color-secondary;
+  font-size: 12px;
+  line-height: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+
+  // underline: 2px inside the link on mobile, 3px on the header edge from tablet
+  &::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background-color: transparent;
+
+    @include tablet {
+      bottom: -1px;
+      height: 3px;
+    }
+  }
+
+  &:hover {
+    color: $color-white;
+  }
+
+  @include tablet {
+    padding-block: 0;
+  }
+}
+
+.navLinkActive {
+  color: $color-white;
+
+  &::after {
+    background-color: $color-white;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  border-top: 1px solid $color-elements;
+
+  @include tablet {
+    border-top: none;
+  }
+}
+
+.action {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 64px; // bottom icons in the mobile menu
+  color: $color-white;
+  font-size: 16px;
+
+  & + & {
+    border-left: 1px solid $color-elements;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background-color: transparent;
+
+    @include tablet {
+      bottom: -1px;
+    }
+  }
+
+  // square buttons from tablet
+  @include tablet {
+    flex: none;
+    width: $header-height;
+    height: auto;
+    border-left: 1px solid $color-elements;
+  }
+
+  @include desktop {
+    width: $header-height-desktop;
+  }
+}
+
+.icon {
+  position: relative;
+  display: flex;
+}
+
+// counter over the icon: red circle with a white number
+.badge {
+  position: absolute;
+  top: -7px;
+  right: -9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border-radius: 7px;
+  background-color: $color-red;
+  font-size: 9px;
+  line-height: 11px;
+  font-weight: 700;
+  color: $color-white;
+}
+
+.actionActive::after {
+  background-color: $color-white;
+}

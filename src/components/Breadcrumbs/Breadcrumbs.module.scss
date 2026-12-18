@@ -1,0 +1,31 @@
+@use '../../styles/variables' as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+}
+
+.home {
+  color: $color-white;
+}
+
+.link {
+  color: $color-white;
+}
+
+.arrow {
+  flex-shrink: 0;
+  font-size: 8px;
+  color: $color-icons;
+}
+
+.current {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: $color-secondary;
+}

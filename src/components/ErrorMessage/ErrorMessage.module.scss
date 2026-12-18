@@ -1,0 +1,36 @@
+@use '../../styles/variables' as *;
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding-block: 80px;
+  text-align: center;
+}
+
+.text {
+  margin: 0;
+  font-size: 22px;
+  line-height: 31px;
+  font-weight: 700;
+  color: $color-white;
+}
+
+.button {
+  height: 40px;
+  padding: 0 32px;
+  border: 0;
+  background-color: $color-accent;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: $color-white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-accent-hover;
+  }
+}

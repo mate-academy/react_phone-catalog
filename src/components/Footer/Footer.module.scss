@@ -1,0 +1,102 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// Mobile: column. From tablet: one row.
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 32px 16px;
+  border-top: 1px solid $color-elements;
+  background-color: $color-black;
+
+  // tablet and desktop: padding 32px, three equal columns (logo / links / back to top)
+  @include tablet {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    padding: 32px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 32px;
+}
+
+.logoImg {
+  width: 80px;
+  height: 28px;
+  transition: transform 0.3s;
+}
+
+.logo:hover .logoImg {
+  transform: scale(1.1);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @include tablet {
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  // desktop: the links are spread across the whole middle column
+  @include desktop {
+    justify-content: space-between;
+  }
+}
+
+.link {
+  color: $color-white;
+  font-size: 12px;
+  line-height: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+
+  &:hover {
+    color: $color-secondary;
+  }
+}
+
+.backToTop {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  align-self: stretch;
+  justify-content: center;
+
+  @include tablet {
+    place-self: auto end;
+  }
+}
+
+.backToTopText {
+  color: $color-secondary-text;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.backToTopIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: $color-elements;
+  color: $color-white;
+  font-size: 12px;
+  transition: background-color 0.2s;
+
+  .backToTop:hover & {
+    background-color: $color-icons;
+  }
+}

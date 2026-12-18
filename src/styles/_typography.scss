@@ -1,0 +1,72 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+}
+
+h1,
+.title-h1 {
+  font-size: 32px;
+  line-height: 41px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+
+  @include desktop {
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+h2 {
+  font-size: 22px;
+  line-height: 31px;
+  font-weight: 700;
+
+  @include desktop {
+    font-size: 32px;
+    line-height: 41px;
+    letter-spacing: -0.01em;
+  }
+}
+
+h3 {
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+
+  @include desktop {
+    font-size: 22px;
+    line-height: 31px;
+    font-weight: 700;
+  }
+}
+
+h4 {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+
+  @include desktop {
+    font-size: 20px;
+    line-height: 26px;
+  }
+}
+
+// Text helpers
+.text-uppercase {
+  font-size: 12px;
+  line-height: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.text-small {
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 600;
+}

@@ -1,0 +1,30 @@
+// Colors (UI Kit, dark theme)
+$color-secondary: #75767f;
+$color-secondary-text: #89939a; // "Back to top" text in the footer
+$color-icons: #4a4d58;
+$color-elements: #3b3e4a;
+$color-surface-2: #323542;
+$color-surface-1: #161827;
+$color-black: #0f1121;
+$color-white: #f1f2f9;
+$color-accent: #905bff;
+$color-accent-hover: #a378ff;
+$color-green: #27ae60;
+$color-red: #eb5757;
+
+// Breakpoints
+$tablet: 640px;
+$desktop: 1200px;
+
+// Layout
+$gutter: 16px;
+$container-width: 1136px; // 24 columns x 32px + 23 gutters x 16px
+$page-padding-mobile: 16px;
+$page-padding-tablet: 24px;
+
+// Header / footer
+$header-height-mobile: 48px;
+$header-height-tablet: 64px;
+
+// Fonts
+$font-family: 'Mont', sans-serif;
