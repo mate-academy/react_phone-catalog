@@ -7,6 +7,7 @@ import { HomePage } from './components/HomePage';
 import { FavoritesPage } from './components/FavoritesPage';
 import { CartPage } from './components/CartPage';
 import { NotFoundPage } from './components/NotFoundPage';
+import { ScrollToTop } from './components/ScrollToTop';
 import { getProducts } from './services/products';
 import { useEffect, useState } from 'react';
 import { Product } from './types/Product';
@@ -35,6 +36,7 @@ export const App = () => {
 
   return (
     <div className="App">
+      <ScrollToTop />
       <Header />
       <main className="section">
         <div className="container">

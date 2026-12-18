@@ -162,13 +162,12 @@
   clip-path: inset(50%);
 }
 
-// colour swatch: 32px ring with a coloured circle inside
 .swatch {
   display: block;
   box-sizing: border-box;
   width: 32px;
   height: 32px;
-  border: 1px solid transparent;
+  border: 2px solid transparent;
   border-radius: 50%;
   background-clip: content-box;
   padding: 3px;
@@ -179,7 +178,7 @@
   border-color: $color-icons;
 }
 
-.input:checked + .swatch {
+.input:checked ~ .swatch {
   border-color: $color-white;
 }
 
@@ -206,7 +205,7 @@
   color: $color-black;
 }
 
-.input:focus-visible + .swatch,
+.input:focus-visible ~ .swatch,
 .input:focus-visible + .capacity {
   outline: 2px solid $color-accent;
   outline-offset: 2px;

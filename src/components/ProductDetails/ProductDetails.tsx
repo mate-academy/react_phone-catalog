@@ -132,6 +132,7 @@ export const ProductDetails: React.FC<Props> = ({
                     onChange={() =>
                       navigate(
                         `/${product.category}/${getVariantId(product, { color: item })}`,
+                        { state: { keepScroll: true } },
                       )
                     }
                   />
@@ -161,6 +162,7 @@ export const ProductDetails: React.FC<Props> = ({
                     onChange={() =>
                       navigate(
                         `/${product.category}/${getVariantId(product, { capacity: item })}`,
+                        { state: { keepScroll: true } },
                       )
                     }
                   />
