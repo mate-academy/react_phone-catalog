@@ -31,9 +31,9 @@ export const Footer: React.FC = () => {
           Contacts
         </a>
 
-        <a href="/" className={styles.link}>
+        <Link to="/" className={styles.link} onClick={scrollToTop}>
           Rights
-        </a>
+        </Link>
       </nav>
 
       <button type="button" className={styles.backToTop} onClick={scrollToTop}>
