@@ -54,7 +54,7 @@ export const Home = () => {
     <main className="container home">
       <h1 className="visually-hidden">Product Catalog</h1>
 
-      <h1 className="home-welcome">Welcome to Nice Gadgets store!</h1>
+      <h2 className="home-welcome">Welcome to Nice Gadgets store!</h2>
 
       <section className="hero">
         <button
