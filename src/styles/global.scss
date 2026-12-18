@@ -1,0 +1,38 @@
+@use './variables' as *;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Mont, Arial, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  transition:
+    background-color $transition-duration,
+    color $transition-duration;
+}
+
+[data-theme='dark'] {
+  --color-background: #{$color-bg-dark};
+  --color-surface: #{$color-surface-dark};
+  --color-text: #{$color-text-dark};
+  --color-secondary: #{$color-secondary-dark};
+}
+
+[data-theme='light'] {
+  --color-background: #{$color-bg-light};
+  --color-surface: #{$color-surface-light};
+  --color-text: #{$color-text-light};
+  --color-secondary: #{$color-secondary-light};
+}
+
+button,
+a {
+  font: inherit;
+}

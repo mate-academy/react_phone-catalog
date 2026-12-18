@@ -1,1 +1,73 @@
-// not empty
+.App {
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 32px;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-secondary);
+
+  &__logo {
+    color: var(--color-text);
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    a {
+      color: var(--color-secondary);
+      text-decoration: none;
+      transition: color 300ms;
+
+      &:hover {
+        color: var(--color-text);
+      }
+    }
+  }
+}
+
+.theme-toggle {
+  padding: 10px 16px;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  border: 1px solid var(--color-secondary);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.page {
+  padding: 40px 32px;
+
+  h1 {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    padding: 16px;
+
+    &__nav {
+      order: 3;
+      width: 100%;
+      gap: 16px;
+    }
+  }
+
+  .page {
+    padding: 24px 16px;
+  }
+}
