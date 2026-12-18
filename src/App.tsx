@@ -262,9 +262,7 @@ function Home() {
 
   const newest = useMemo(
     () =>
-      [...products]
-        .sort((a, b) => (b.year || 0) - (a.year || 0))
-        .slice(0, 8),
+      [...products].sort((a, b) => (b.year || 0) - (a.year || 0)).slice(0, 8),
     [products],
   );
 
