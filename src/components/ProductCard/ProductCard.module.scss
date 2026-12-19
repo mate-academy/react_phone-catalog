@@ -1,0 +1,181 @@
+@use '../../styles/variables' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  padding: 16px;
+  background: var(--color-surface-1);
+  transition:
+    box-shadow $transition,
+    transform $transition;
+
+  &:hover {
+    box-shadow: 0 2px 16px rgba(#000, 0.4);
+  }
+
+  @include tablet-up {
+    padding: 32px;
+  }
+}
+
+.photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform $transition;
+  }
+
+  &:hover img {
+    transform: scale(1.1);
+  }
+
+  @include tablet-up {
+    height: 196px;
+  }
+}
+
+.title {
+  @include body-text;
+
+  display: -webkit-box;
+  min-height: 58px;
+  margin-top: 8px;
+  padding-top: 16px;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+
+  a {
+    transition: color $transition;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.current {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 31px;
+}
+
+.old {
+  font-size: 22px;
+  line-height: 31px;
+  color: var(--color-secondary);
+  text-decoration: line-through;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 8px 0 0;
+  background: var(--color-elements);
+  border: 0;
+}
+
+.specs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 0 8px;
+
+  @include small-text;
+}
+
+.spec {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+
+  dt {
+    color: var(--color-secondary);
+  }
+
+  dd {
+    margin: 0;
+    text-align: right;
+  }
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.cart {
+  flex: 1;
+  height: 40px;
+
+  @include button-text;
+
+  color: var(--color-text);
+  background: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  transition:
+    background-color $transition,
+    border-color $transition,
+    box-shadow $transition;
+
+  &:hover {
+    background: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
+    box-shadow: 0 4px 16px rgba($color-accent, 0.4);
+  }
+}
+
+.added {
+  color: var(--color-green);
+  background: transparent;
+  border-color: var(--color-elements);
+  box-shadow: none;
+  cursor: default;
+
+  &:hover {
+    color: var(--color-green);
+    background: transparent;
+    border-color: var(--color-elements);
+    box-shadow: none;
+  }
+}
+
+.favorite {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 0;
+  transition: background-color $transition;
+
+  &:hover {
+    background: var(--color-elements);
+  }
+}
+
+.favoriteActive {
+  color: var(--color-red);
+}

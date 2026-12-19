@@ -1,0 +1,32 @@
+@use '../../styles/variables' as *;
+
+.title {
+  @include h1;
+
+  padding-top: 24px;
+
+  @include tablet-up {
+    padding-top: 32px;
+  }
+
+  @include desktop-up {
+    padding-top: 56px;
+  }
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  margin-top: 24px;
+
+  @include tablet-up {
+    gap: 64px;
+    margin-top: 32px;
+  }
+
+  @include desktop-up {
+    gap: 80px;
+    margin-top: 56px;
+  }
+}

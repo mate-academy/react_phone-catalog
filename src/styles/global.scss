@@ -1,5 +1,51 @@
 @use './variables' as *;
 
+@font-face {
+  font-family: Mont;
+  font-weight: 400;
+  src: url('/fonts/Mont-Regular.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Mont;
+  font-weight: 600;
+  src: url('/fonts/Mont-SemiBold.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Mont;
+  font-weight: 700;
+  src: url('/fonts/Mont-Bold.otf') format('opentype');
+  font-display: swap;
+}
+
+:root,
+[data-theme='dark'] {
+  --color-background: #{$color-black};
+  --color-surface-1: #{$color-surface-1};
+  --color-surface-2: #{$color-surface-2};
+  --color-elements: #{$color-elements};
+  --color-icons: #{$color-icons};
+  --color-secondary: #{$color-secondary};
+  --color-text: #{$color-white};
+  --color-accent: #{$color-accent};
+  --color-accent-hover: #{$color-accent-hover};
+  --color-green: #{$color-green};
+  --color-red: #{$color-red};
+}
+
+[data-theme='light'] {
+  --color-background: #fafbfc;
+  --color-surface-1: #fff;
+  --color-surface-2: #e2e6e9;
+  --color-elements: #e2e6e9;
+  --color-icons: #b4bdc3;
+  --color-secondary: #89939a;
+  --color-text: #0f1121;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -11,28 +57,51 @@ html {
 body {
   margin: 0;
   font-family: Mont, Arial, sans-serif;
-  background-color: var(--color-background);
+
+  @include body-text;
+
   color: var(--color-text);
+  background-color: var(--color-background);
   transition:
-    background-color $transition-duration,
-    color $transition-duration;
+    background-color $transition,
+    color $transition;
 }
 
-[data-theme='dark'] {
-  --color-background: #{$color-bg-dark};
-  --color-surface: #{$color-surface-dark};
-  --color-text: #{$color-text-dark};
-  --color-secondary: #{$color-secondary-dark};
+body.menu-open {
+  overflow: hidden;
 }
 
-[data-theme='light'] {
-  --color-background: #{$color-bg-light};
-  --color-surface: #{$color-surface-light};
-  --color-text: #{$color-text-light};
-  --color-secondary: #{$color-secondary-light};
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
 button,
-a {
+select,
+input {
   font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }

@@ -1,0 +1,32 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-surface-2);
+  transition:
+    background-color 300ms,
+    border-color 300ms,
+    color 300ms;
+
+  &:disabled {
+    cursor: default;
+    color: var(--color-icons);
+    background: transparent;
+    border-color: var(--color-elements);
+  }
+
+  &:hover:not(:disabled) {
+    background: var(--color-elements);
+    border-color: var(--color-elements);
+  }
+}
+
+.fill {
+  height: 100%;
+}

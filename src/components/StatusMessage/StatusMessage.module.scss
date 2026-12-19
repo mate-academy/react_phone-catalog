@@ -1,0 +1,39 @@
+@use '../../styles/variables' as *;
+
+.message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 48px 0;
+  text-align: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+}
+
+.title {
+  @include h3;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 32px;
+  border: 0;
+
+  @include button-text;
+
+  color: var(--color-text);
+  background: var(--color-accent);
+  transition: background-color $transition;
+
+  &:hover {
+    background: var(--color-accent-hover);
+  }
+}

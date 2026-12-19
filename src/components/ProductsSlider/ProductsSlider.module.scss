@@ -1,0 +1,41 @@
+@use '../../styles/variables' as *;
+
+.section {
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.title {
+  @include h2;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.viewport {
+  overflow: hidden;
+}
+
+.track {
+  --gap: 16px;
+  --item: calc((100% - var(--gap) * (var(--visible) - 1)) / var(--visible));
+
+  display: flex;
+  gap: var(--gap);
+  transform: translateX(calc(var(--index) * -1 * (var(--item) + var(--gap))));
+  transition: transform 400ms ease;
+}
+
+.item {
+  flex: 0 0 var(--item);
+  min-width: 0;
+}
