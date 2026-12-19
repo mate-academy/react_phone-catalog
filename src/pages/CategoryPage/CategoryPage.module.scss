@@ -1,0 +1,15 @@
+@use '../../styles/variables' as *;
+
+.controls {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+
+  @include tablet-up {
+    margin-top: 40px;
+  }
+}
+
+.list {
+  margin-top: 24px;
+}

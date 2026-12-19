@@ -1,0 +1,172 @@
+@use '../../styles/variables' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-background);
+  box-shadow: 0 1px 0 var(--color-surface-2);
+}
+
+.bar {
+  display: flex;
+  align-items: stretch;
+  height: 48px;
+
+  @include desktop-up {
+    height: 64px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+
+  @include desktop-up {
+    padding: 0 24px;
+  }
+}
+
+.nav {
+  display: none;
+  gap: 32px;
+  margin-left: 8px;
+
+  @include tablet-up {
+    display: flex;
+  }
+
+  @include desktop-up {
+    gap: 64px;
+  }
+}
+
+.link {
+  @include uppercase;
+
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  color: var(--color-secondary);
+  border-bottom: 3px solid transparent;
+  transition: color $transition;
+
+  &:hover,
+  &.active {
+    color: var(--color-text);
+  }
+
+  &.active {
+    border-bottom-color: var(--color-text);
+  }
+}
+
+.icons {
+  display: none;
+  margin-left: auto;
+
+  @include tablet-up {
+    display: flex;
+  }
+}
+
+.iconLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  color: var(--color-text);
+  border-bottom: 3px solid transparent;
+  box-shadow: -1px 0 0 var(--color-surface-2);
+  transition: background-color $transition;
+
+  &:hover {
+    background: var(--color-surface-1);
+  }
+
+  &.active {
+    border-bottom-color: var(--color-text);
+  }
+
+  @include desktop-up {
+    width: 64px;
+  }
+}
+
+.counter {
+  position: absolute;
+  top: 25%;
+  left: 54%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-text);
+  background: var(--color-red);
+  border-radius: 7px;
+}
+
+.burger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  margin-left: auto;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: -1px 0 0 var(--color-surface-2);
+
+  @include tablet-up {
+    display: none;
+  }
+}
+
+.menu {
+  position: fixed;
+  inset: 48px 0 0;
+  z-index: 99;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-background);
+
+  @include tablet-up {
+    display: none;
+  }
+}
+
+.menuNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 16px;
+
+  .link {
+    padding: 8px 0;
+  }
+}
+
+.menuBottom {
+  display: flex;
+  margin-top: auto;
+  height: 64px;
+  border-top: 1px solid var(--color-surface-2);
+
+  .iconLink {
+    flex: 1;
+    width: auto;
+    box-shadow: none;
+
+    & + .iconLink {
+      box-shadow: -1px 0 0 var(--color-surface-2);
+    }
+  }
+}

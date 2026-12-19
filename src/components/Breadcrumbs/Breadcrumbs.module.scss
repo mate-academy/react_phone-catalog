@@ -1,0 +1,39 @@
+@use '../../styles/variables' as *;
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 24px;
+
+  @include small-text;
+}
+
+.home {
+  display: flex;
+  color: var(--color-text);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.separator {
+  color: var(--color-icons);
+}
+
+.link {
+  color: var(--color-secondary);
+  transition: color $transition;
+
+  &:hover {
+    color: var(--color-text);
+  }
+}
+
+.current {
+  color: var(--color-secondary);
+}

@@ -1,0 +1,20 @@
+@use '../../styles/variables' as *;
+
+.wrapper {
+  margin-top: 24px;
+
+  @include tablet-up {
+    margin-top: 40px;
+  }
+}
+
+.title {
+  @include h1;
+}
+
+.subtitle {
+  @include body-text;
+
+  margin-top: 8px;
+  color: var(--color-secondary);
+}

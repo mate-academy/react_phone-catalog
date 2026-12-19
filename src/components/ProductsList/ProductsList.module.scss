@@ -1,0 +1,21 @@
+@use '../../styles/variables' as *;
+
+.list {
+  display: grid;
+  grid-template-columns: minmax(0, 288px);
+  justify-content: center;
+  gap: 40px 16px;
+
+  @include tablet-up {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: stretch;
+  }
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @include desktop-up {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

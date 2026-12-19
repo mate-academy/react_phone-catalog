@@ -1,0 +1,50 @@
+@use '../../styles/variables' as *;
+
+.title {
+  @include h2;
+
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+
+  @include tablet-up {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+.card {
+  display: block;
+}
+
+.image {
+  aspect-ratio: 1;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $transition;
+  }
+}
+
+.card:hover .image img {
+  transform: scale(1.1);
+}
+
+.name {
+  @include h4;
+
+  margin-top: 24px;
+}
+
+.count {
+  @include body-text;
+
+  color: var(--color-secondary);
+}

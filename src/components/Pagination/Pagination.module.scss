@@ -1,0 +1,31 @@
+@use '../../styles/variables' as *;
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.page {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+
+  @include body-text;
+
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 0;
+  transition: background-color $transition;
+
+  &:hover {
+    background: var(--color-elements);
+  }
+}
+
+.selected,
+.selected:hover {
+  background: var(--color-accent);
+  cursor: default;
+}
