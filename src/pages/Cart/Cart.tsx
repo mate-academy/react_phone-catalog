@@ -24,7 +24,7 @@ export const Cart = () => {
 
       {!cart.length ? (
         <div className="empty">
-          <img src="/img/cart-is-empty.png" alt="Empty cart" />
+          <img src="img/cart-is-empty.png" alt="Empty cart" />
 
           <h2>Your cart is empty</h2>
         </div>

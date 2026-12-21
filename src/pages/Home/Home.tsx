@@ -8,9 +8,9 @@ import type { Product, RawProduct } from '../../types/product';
 import { load, normalizeProduct } from '../../utils/products';
 
 const banners = [
-  '/img/banner-phones.png',
-  '/img/banner-tablets.png',
-  '/img/banner-accessories.png',
+  'img/banner-phones.png',
+  'img/banner-tablets.png',
+  'img/banner-accessories.png',
 ];
 
 export const Home = () => {
@@ -18,7 +18,7 @@ export const Home = () => {
   const [slide, setSlide] = useState(0);
 
   useEffect(() => {
-    load<RawProduct[]>('/api/products.json')
+    load<RawProduct[]>('api/products.json')
       .then(data => setProducts(data.map(normalizeProduct)))
       .catch(() => setProducts([]));
   }, []);
@@ -108,7 +108,7 @@ export const Home = () => {
               className={`category-card category-card--${url}`}
             >
               <div className="category-card__image">
-                <img src={`/img/${img}`} alt={label} />
+                <img src={`img/${img}`} alt={label} />
               </div>
 
               <h3>{label}</h3>

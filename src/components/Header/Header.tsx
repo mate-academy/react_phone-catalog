@@ -190,7 +190,7 @@ export const Header = () => {
           onClick={closeMenu}
         >
           <img
-            src="/img/logo.svg"
+            src="img/logo.svg"
             alt="NICE👌 GADGETS"
             className="brand-logo"
           />

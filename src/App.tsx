@@ -1,6 +1,6 @@
 import './App.scss';
 
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Route, Routes } from 'react-router-dom';
 
 import { ShopProvider } from './context/ShopContext';
 
@@ -15,7 +15,7 @@ import { Details } from './pages/Details/Details';
 import { NotFound } from './pages/NotFound/NotFound';
 
 export const App = () => (
-  <BrowserRouter>
+  <HashRouter>
     <ShopProvider>
       <div id="top">
         <Header />
@@ -34,5 +34,5 @@ export const App = () => (
         <Footer />
       </div>
     </ShopProvider>
-  </BrowserRouter>
+  </HashRouter>
 );

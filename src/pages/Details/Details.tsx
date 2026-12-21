@@ -86,10 +86,10 @@ export const Details = () => {
     setPic(0);
 
     Promise.all([
-      load<RawProduct[]>('/api/products.json'),
-      load<ProductDetails[]>('/api/phones.json'),
-      load<ProductDetails[]>('/api/tablets.json'),
-      load<ProductDetails[]>('/api/accessories.json'),
+      load<RawProduct[]>('api/products.json'),
+      load<ProductDetails[]>('api/phones.json'),
+      load<ProductDetails[]>('api/tablets.json'),
+      load<ProductDetails[]>('api/accessories.json'),
     ])
       .then(([allProducts, ...categories]) => {
         const all = categories.flat();
