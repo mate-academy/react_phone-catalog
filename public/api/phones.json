@@ -10,7 +10,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 929.0,
-    "priceDiscount": 849,
+    "priceDiscount": 929.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -26,13 +26,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -41,7 +53,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-256gb-lavender",
@@ -54,7 +69,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 929.0,
-    "priceDiscount": 849,
+    "priceDiscount": 929.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -70,13 +85,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -85,7 +112,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-256gb-black",
@@ -98,7 +128,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 929.0,
-    "priceDiscount": 849,
+    "priceDiscount": 929.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -114,13 +144,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -129,7 +171,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-256gb-white",
@@ -142,7 +187,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 929.0,
-    "priceDiscount": 849,
+    "priceDiscount": 929.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -158,13 +203,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -173,7 +230,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-256gb-sage",
@@ -186,7 +246,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 929.0,
-    "priceDiscount": 849,
+    "priceDiscount": 929.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -202,13 +262,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -217,7 +289,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-512gb-mistblue",
@@ -230,7 +305,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1129.0,
-    "priceDiscount": 1039,
+    "priceDiscount": 1129.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -246,13 +321,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -261,7 +348,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-512gb-lavender",
@@ -274,7 +364,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1129.0,
-    "priceDiscount": 1039,
+    "priceDiscount": 1129.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -290,13 +380,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -305,7 +407,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-512gb-black",
@@ -318,7 +423,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1129.0,
-    "priceDiscount": 1039,
+    "priceDiscount": 1129.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -334,13 +439,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -349,7 +466,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-512gb-white",
@@ -362,7 +482,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1129.0,
-    "priceDiscount": 1039,
+    "priceDiscount": 1129.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -378,13 +498,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -393,7 +525,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-17-512gb-sage",
@@ -406,7 +541,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1129.0,
-    "priceDiscount": 1039,
+    "priceDiscount": 1129.0,
     "colorsAvailable": [
       "mistblue",
       "lavender",
@@ -422,13 +557,25 @@
       {
         "title": "Brighter. Smoother. Yours.",
         "text": [
-          "A 6.3-inch ProMotion display, the A19 chip and a dual 48 Mp camera system."
+          "A 6.3-inch Super Retina XDR display with ProMotion up to 120 Hz, an anti-reflective coating and Ceramic Shield 2 on the front."
+        ]
+      },
+      {
+        "title": "Two 48 Mp cameras",
+        "text": [
+          "The Fusion main camera doubles as a 2x telephoto, the Ultra Wide shoots sharp macro, and the 18 Mp Center Stage front camera keeps everyone in the selfie."
+        ]
+      },
+      {
+        "title": "Fast and efficient",
+        "text": [
+          "The A19 chip drives Apple Intelligence and games, and the battery lasts up to 30 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -437,7 +584,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide, 18 Mp Center Stage front",
+    "battery": "Up to 30 hours of video playback"
   },
   {
     "id": "apple-iphone-air-256gb-skyblue",
@@ -464,15 +614,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -481,7 +643,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-256gb-lightgold",
@@ -508,15 +673,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -525,7 +702,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-256gb-cloudwhite",
@@ -552,15 +732,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -569,7 +761,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-256gb-spaceblack",
@@ -596,15 +791,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -613,7 +820,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-512gb-skyblue",
@@ -640,15 +850,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -657,7 +879,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-512gb-lightgold",
@@ -684,15 +909,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -701,7 +938,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-512gb-cloudwhite",
@@ -728,15 +968,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -745,7 +997,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-512gb-spaceblack",
@@ -772,15 +1027,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -789,7 +1056,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-1tb-skyblue",
@@ -816,15 +1086,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -833,7 +1115,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-1tb-lightgold",
@@ -860,15 +1145,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -877,7 +1174,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-1tb-cloudwhite",
@@ -904,15 +1204,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -921,7 +1233,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-air-1tb-spaceblack",
@@ -948,15 +1263,27 @@
     ],
     "description": [
       {
-        "title": "Impossibly thin",
+        "title": "The thinnest iPhone ever",
         "text": [
-          "A titanium frame just over five millimetres thick with a large ProMotion display."
+          "Just 5.6 mm of titanium with a 6.5-inch ProMotion display, yet tough enough thanks to Ceramic Shield on both sides."
+        ]
+      },
+      {
+        "title": "One camera, many lenses",
+        "text": [
+          "A single 48 Mp Fusion camera gives you 1x and 2x views, and the 18 Mp Center Stage front camera frames group selfies on its own."
+        ]
+      },
+      {
+        "title": "Power in a slim body",
+        "text": [
+          "The A19 Pro chip and the Apple N1 wireless chip keep it quick, with up to 27 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.5\" OLED",
+    "screen": "6.5\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -965,7 +1292,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "48 Mp Fusion single camera, 18 Mp Center Stage front",
+    "battery": "Up to 27 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-256gb-silver",
@@ -994,13 +1324,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1009,7 +1351,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-256gb-cosmicorange",
@@ -1038,13 +1383,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1053,7 +1410,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-256gb-deepblue",
@@ -1082,13 +1442,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1097,7 +1469,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-512gb-silver",
@@ -1126,13 +1501,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1141,7 +1528,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-512gb-cosmicorange",
@@ -1170,13 +1560,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1185,7 +1587,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-512gb-deepblue",
@@ -1214,13 +1619,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1229,7 +1646,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-1tb-silver",
@@ -1258,13 +1678,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1273,7 +1705,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-1tb-cosmicorange",
@@ -1302,13 +1737,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1317,7 +1764,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-1tb-deepblue",
@@ -1346,13 +1796,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1361,7 +1823,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-2tb-silver",
@@ -1390,13 +1855,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1405,7 +1882,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-2tb-cosmicorange",
@@ -1434,13 +1914,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1449,7 +1941,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-2tb-deepblue",
@@ -1478,13 +1973,25 @@
       {
         "title": "Built for pros",
         "text": [
-          "An aluminium unibody with vapour-chamber cooling and three 48 Mp cameras."
+          "An aluminium unibody with a vapour-chamber cooling system lets the A19 Pro hold top performance for longer."
+        ]
+      },
+      {
+        "title": "Three 48 Mp cameras",
+        "text": [
+          "Main, Ultra Wide and a 4x Telephoto that reaches up to 8x optical-quality zoom, plus ProRes and Log video."
+        ]
+      },
+      {
+        "title": "Battery for a full day and more",
+        "text": [
+          "Up to 33 hours of video playback and fast charging, in a 6.3-inch display that reaches 3000 nits outdoors."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.3\" OLED",
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1493,7 +2000,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 33 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-256gb-silver",
@@ -1522,13 +2032,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1537,7 +2059,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-256gb-cosmicorange",
@@ -1566,13 +2091,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1581,7 +2118,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-256gb-deepblue",
@@ -1610,13 +2150,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1625,7 +2177,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-512gb-silver",
@@ -1654,13 +2209,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1669,7 +2236,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-512gb-cosmicorange",
@@ -1698,13 +2268,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1713,7 +2295,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-512gb-deepblue",
@@ -1742,13 +2327,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1757,7 +2354,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-1tb-silver",
@@ -1786,13 +2386,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1801,7 +2413,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-1tb-cosmicorange",
@@ -1830,13 +2445,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1845,7 +2472,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-1tb-deepblue",
@@ -1874,13 +2504,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1889,7 +2531,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-2tb-silver",
@@ -1918,13 +2563,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1933,7 +2590,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-2tb-cosmicorange",
@@ -1962,13 +2622,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -1977,7 +2649,10 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
   },
   {
     "id": "apple-iphone-17-pro-max-2tb-deepblue",
@@ -2006,13 +2681,25 @@
       {
         "title": "The biggest iPhone display",
         "text": [
-          "A 6.9-inch display and the longest battery life of the 17 family."
+          "A 6.9-inch ProMotion display with up to 3000 nits peak outdoor brightness, in an aluminium unibody."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "Three 48 Mp cameras, up to 8x optical-quality zoom and pro video formats for filmmaking."
+        ]
+      },
+      {
+        "title": "The longest battery life",
+        "text": [
+          "The A19 Pro chip and the largest battery ever in an iPhone deliver up to 39 hours of video playback."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "6.9\" OLED",
+    "screen": "6.9\" Super Retina XDR, ProMotion 120 Hz",
     "cell": [
       "GPRS",
       "EDGE",
@@ -2021,6 +2708,2769 @@
       "HSPA",
       "LTE",
       "5G"
-    ]
+    ],
+    "processor": "A19 Pro",
+    "camera": "Triple 48 Mp Fusion: main, Ultra Wide and 4x/8x Telephoto",
+    "battery": "Up to 39 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-128gb-ultramarine",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 128GB Ultramarine",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "ultramarine",
+    "images": [
+      "img/products/apple-iphone-16/ultramarine.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-128gb-teal",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 128GB Teal",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "teal",
+    "images": [
+      "img/products/apple-iphone-16/teal.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-128gb-pink",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 128GB Pink",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-iphone-16/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-128gb-white",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 128GB White",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "white",
+    "images": [
+      "img/products/apple-iphone-16/white.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-128gb-black",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 128GB Black",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "black",
+    "images": [
+      "img/products/apple-iphone-16/black.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-256gb-ultramarine",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 256GB Ultramarine",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 899,
+    "priceDiscount": 789,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "ultramarine",
+    "images": [
+      "img/products/apple-iphone-16/ultramarine.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-256gb-teal",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 256GB Teal",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 899,
+    "priceDiscount": 789,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "teal",
+    "images": [
+      "img/products/apple-iphone-16/teal.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-256gb-pink",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 256GB Pink",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 899,
+    "priceDiscount": 789,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-iphone-16/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-256gb-white",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 256GB White",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 899,
+    "priceDiscount": 789,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "white",
+    "images": [
+      "img/products/apple-iphone-16/white.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-256gb-black",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 256GB Black",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 899,
+    "priceDiscount": 789,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "black",
+    "images": [
+      "img/products/apple-iphone-16/black.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-512gb-ultramarine",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 512GB Ultramarine",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "ultramarine",
+    "images": [
+      "img/products/apple-iphone-16/ultramarine.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-512gb-teal",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 512GB Teal",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "teal",
+    "images": [
+      "img/products/apple-iphone-16/teal.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-512gb-pink",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 512GB Pink",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-iphone-16/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-512gb-white",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 512GB White",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "white",
+    "images": [
+      "img/products/apple-iphone-16/white.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-512gb-black",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16",
+    "name": "Apple iPhone 16 512GB Black",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "ultramarine",
+      "teal",
+      "pink",
+      "white",
+      "black"
+    ],
+    "color": "black",
+    "images": [
+      "img/products/apple-iphone-16/black.webp"
+    ],
+    "description": [
+      {
+        "title": "A18 and Apple Intelligence",
+        "text": [
+          "The A18 chip makes everyday tasks and games fast and powers Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Camera Control",
+        "text": [
+          "A new button for quick access to the camera, plus a 48 Mp Fusion camera and an Ultra Wide that shoots macro."
+        ]
+      },
+      {
+        "title": "Colourful and tough",
+        "text": [
+          "A 6.1-inch OLED display, an aerospace-grade aluminium frame and up to 22 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18",
+    "camera": "48 Mp Fusion + 12 Mp Ultra Wide, Camera Control button",
+    "battery": "Up to 22 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-128gb-blue",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 128GB Blue",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 699,
+    "priceDiscount": 619,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "blue",
+    "images": [
+      "img/products/apple-iphone-15/blue.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-128gb-pink",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 128GB Pink",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 699,
+    "priceDiscount": 619,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-iphone-15/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-128gb-yellow",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 128GB Yellow",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 699,
+    "priceDiscount": 619,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "yellow",
+    "images": [
+      "img/products/apple-iphone-15/yellow.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-128gb-green",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 128GB Green",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 699,
+    "priceDiscount": 619,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "green",
+    "images": [
+      "img/products/apple-iphone-15/green.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-128gb-black",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 128GB Black",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 699,
+    "priceDiscount": 619,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "black",
+    "images": [
+      "img/products/apple-iphone-15/black.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-256gb-blue",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 256GB Blue",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "blue",
+    "images": [
+      "img/products/apple-iphone-15/blue.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-256gb-pink",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 256GB Pink",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-iphone-15/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-256gb-yellow",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 256GB Yellow",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "yellow",
+    "images": [
+      "img/products/apple-iphone-15/yellow.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-256gb-green",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 256GB Green",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "green",
+    "images": [
+      "img/products/apple-iphone-15/green.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-256gb-black",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 256GB Black",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 799,
+    "priceDiscount": 699,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "black",
+    "images": [
+      "img/products/apple-iphone-15/black.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-512gb-blue",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 512GB Blue",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "blue",
+    "images": [
+      "img/products/apple-iphone-15/blue.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-512gb-pink",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 512GB Pink",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-iphone-15/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-512gb-yellow",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 512GB Yellow",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "yellow",
+    "images": [
+      "img/products/apple-iphone-15/yellow.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-512gb-green",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 512GB Green",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "green",
+    "images": [
+      "img/products/apple-iphone-15/green.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-15-512gb-black",
+    "category": "phones",
+    "namespaceId": "apple-iphone-15",
+    "name": "Apple iPhone 15 512GB Black",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "blue",
+      "pink",
+      "yellow",
+      "green",
+      "black"
+    ],
+    "color": "black",
+    "images": [
+      "img/products/apple-iphone-15/black.webp"
+    ],
+    "description": [
+      {
+        "title": "Dynamic Island on every iPhone",
+        "text": [
+          "Alerts and live activities appear around the camera cutout on a bright 6.1-inch OLED display."
+        ]
+      },
+      {
+        "title": "48 Mp main camera",
+        "text": [
+          "Shoot 24 Mp photos by default and 2x telephoto crops without losing detail."
+        ]
+      },
+      {
+        "title": "USB-C and all-day battery",
+        "text": [
+          "A USB-C port for charging and data, and up to 20 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2023,
+    "generated": true,
+    "screen": "6.1\" Super Retina XDR OLED, Dynamic Island",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A16 Bionic",
+    "camera": "48 Mp main + 12 Mp Ultra Wide",
+    "battery": "Up to 20 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-128gb-deserttitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 128GB Desert Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "deserttitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/deserttitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-128gb-naturaltitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 128GB Natural Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "naturaltitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/naturaltitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-128gb-blacktitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 128GB Black Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "blacktitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/blacktitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-128gb-whitetitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 128GB White Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "128GB",
+    "priceRegular": 999,
+    "priceDiscount": 879,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "whitetitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/whitetitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-256gb-deserttitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 256GB Desert Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "deserttitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/deserttitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-256gb-naturaltitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 256GB Natural Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "naturaltitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/naturaltitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-256gb-blacktitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 256GB Black Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "blacktitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/blacktitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-256gb-whitetitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 256GB White Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1099,
+    "priceDiscount": 969,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "whitetitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/whitetitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-512gb-deserttitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 512GB Desert Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1139,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "deserttitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/deserttitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-512gb-naturaltitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 512GB Natural Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1139,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "naturaltitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/naturaltitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-512gb-blacktitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 512GB Black Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1139,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "blacktitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/blacktitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-512gb-whitetitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 512GB White Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1139,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "whitetitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/whitetitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-1tb-deserttitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 1TB Desert Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1499,
+    "priceDiscount": 1319,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "deserttitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/deserttitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-1tb-naturaltitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 1TB Natural Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1499,
+    "priceDiscount": 1319,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "naturaltitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/naturaltitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-1tb-blacktitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 1TB Black Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1499,
+    "priceDiscount": 1319,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "blacktitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/blacktitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
+  },
+  {
+    "id": "apple-iphone-16-pro-1tb-whitetitanium",
+    "category": "phones",
+    "namespaceId": "apple-iphone-16-pro",
+    "name": "Apple iPhone 16 Pro 1TB White Titanium",
+    "capacityAvailable": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1499,
+    "priceDiscount": 1319,
+    "colorsAvailable": [
+      "deserttitanium",
+      "naturaltitanium",
+      "blacktitanium",
+      "whitetitanium"
+    ],
+    "color": "whitetitanium",
+    "images": [
+      "img/products/apple-iphone-16-pro/whitetitanium.webp"
+    ],
+    "description": [
+      {
+        "title": "Titanium Pro",
+        "text": [
+          "A strong, light titanium design with a larger 6.3-inch ProMotion display and thin borders."
+        ]
+      },
+      {
+        "title": "Pro camera system",
+        "text": [
+          "A 48 Mp Ultra Wide, a 5x Telephoto and 4K video at 120 fps in Dolby Vision."
+        ]
+      },
+      {
+        "title": "A18 Pro performance",
+        "text": [
+          "Console-level graphics, Apple Intelligence and up to 27 hours of video playback."
+        ]
+      }
+    ],
+    "year": 2024,
+    "generated": true,
+    "screen": "6.3\" Super Retina XDR, ProMotion 120 Hz",
+    "cell": [
+      "GPRS",
+      "EDGE",
+      "WCDMA",
+      "UMTS",
+      "HSPA",
+      "LTE",
+      "5G"
+    ],
+    "processor": "A18 Pro",
+    "camera": "48 Mp Fusion + 48 Mp Ultra Wide + 12 Mp 5x Telephoto",
+    "battery": "Up to 27 hours of video playback"
   }
 ]

@@ -33,6 +33,7 @@ export interface ProductDetails extends Product {
   processor?: string;
   camera?: string;
   zoom?: string;
+  battery?: string;
   cell?: string[];
 }
 

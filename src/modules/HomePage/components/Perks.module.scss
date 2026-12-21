@@ -6,6 +6,7 @@
   padding: 40px 0;
   border-block: 1px solid var(--color-line-soft);
   list-style: none;
+  text-align: center;
 }
 
 .icon {
@@ -13,7 +14,7 @@
   place-items: center;
   width: 52px;
   height: 52px;
-  margin-bottom: 16px;
+  margin: 0 auto 16px;
   border-radius: 50%;
   background: var(--color-accent-soft);
   color: var(--color-accent);
@@ -25,7 +26,8 @@
 }
 
 .perks p {
-  margin: 0;
+  max-width: 32ch;
+  margin: 0 auto;
   color: var(--color-muted);
 }
 

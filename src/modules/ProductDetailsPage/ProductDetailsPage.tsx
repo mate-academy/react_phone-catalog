@@ -31,6 +31,7 @@ const specLabels: Array<[keyof ProductDetails, string]> = [
   ['capacity', 'Storage'],
   ['camera', 'Camera'],
   ['zoom', 'Zoom'],
+  ['battery', 'Battery'],
 ];
 
 export const ProductDetailsPage = () => {

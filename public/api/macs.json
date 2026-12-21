@@ -11,7 +11,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 999,
-    "priceDiscount": 919,
+    "priceDiscount": 999,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -24,9 +24,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -37,7 +49,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-512gb-midnight",
@@ -51,7 +66,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 999,
-    "priceDiscount": 919,
+    "priceDiscount": 999,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -64,9 +79,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -77,7 +104,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-512gb-starlight",
@@ -91,7 +121,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 999,
-    "priceDiscount": 919,
+    "priceDiscount": 999,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -104,9 +134,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -117,7 +159,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-512gb-silver",
@@ -131,7 +176,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 999,
-    "priceDiscount": 919,
+    "priceDiscount": 999,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -144,9 +189,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -157,7 +214,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-1tb-skyblue",
@@ -171,7 +231,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1149,
-    "priceDiscount": 1059,
+    "priceDiscount": 1149,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -184,9 +244,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -197,7 +269,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-1tb-midnight",
@@ -211,7 +286,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1149,
-    "priceDiscount": 1059,
+    "priceDiscount": 1149,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -224,9 +299,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -237,7 +324,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-1tb-starlight",
@@ -251,7 +341,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1149,
-    "priceDiscount": 1059,
+    "priceDiscount": 1149,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -264,9 +354,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -277,7 +379,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-1tb-silver",
@@ -291,7 +396,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1149,
-    "priceDiscount": 1059,
+    "priceDiscount": 1149,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -304,9 +409,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -317,7 +434,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-2tb-skyblue",
@@ -331,7 +451,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1449,
-    "priceDiscount": 1329,
+    "priceDiscount": 1449,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -344,9 +464,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -357,7 +489,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-2tb-midnight",
@@ -371,7 +506,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1449,
-    "priceDiscount": 1329,
+    "priceDiscount": 1449,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -384,9 +519,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -397,7 +544,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-2tb-starlight",
@@ -411,7 +561,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1449,
-    "priceDiscount": 1329,
+    "priceDiscount": 1449,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -424,9 +574,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -437,7 +599,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-13-m4-2tb-silver",
@@ -451,7 +616,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1449,
-    "priceDiscount": 1329,
+    "priceDiscount": 1449,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -464,9 +629,21 @@
     ],
     "description": [
       {
-        "title": "Supercharged by M4",
+        "title": "Thin, light, and fast",
         "text": [
-          "Fanless, silent and light, with all-day battery life."
+          "A 13.6-inch Liquid Retina display in a 1.24 kg aluminium body, now in Sky Blue."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip and 16GB of memory as the starting point make multitasking and Apple Intelligence smooth."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours, a 12 Mp Center Stage camera, MagSafe charging and two Thunderbolt ports."
         ]
       }
     ],
@@ -477,7 +654,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-512gb-skyblue",
@@ -491,7 +671,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1199,
-    "priceDiscount": 1099,
+    "priceDiscount": 1199,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -504,9 +684,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -517,7 +709,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-512gb-midnight",
@@ -531,7 +726,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1199,
-    "priceDiscount": 1099,
+    "priceDiscount": 1199,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -544,9 +739,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -557,7 +764,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-512gb-starlight",
@@ -571,7 +781,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1199,
-    "priceDiscount": 1099,
+    "priceDiscount": 1199,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -584,9 +794,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -597,7 +819,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-512gb-silver",
@@ -611,7 +836,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1199,
-    "priceDiscount": 1099,
+    "priceDiscount": 1199,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -624,9 +849,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -637,7 +874,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-1tb-skyblue",
@@ -651,7 +891,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1349,
-    "priceDiscount": 1239,
+    "priceDiscount": 1349,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -664,9 +904,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -677,7 +929,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-1tb-midnight",
@@ -691,7 +946,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1349,
-    "priceDiscount": 1239,
+    "priceDiscount": 1349,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -704,9 +959,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -717,7 +984,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-1tb-starlight",
@@ -731,7 +1001,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1349,
-    "priceDiscount": 1239,
+    "priceDiscount": 1349,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -744,9 +1014,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -757,7 +1039,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-1tb-silver",
@@ -771,7 +1056,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1349,
-    "priceDiscount": 1239,
+    "priceDiscount": 1349,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -784,9 +1069,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -797,7 +1094,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-2tb-skyblue",
@@ -811,7 +1111,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1699,
-    "priceDiscount": 1559,
+    "priceDiscount": 1699,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -824,9 +1124,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -837,7 +1149,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-2tb-midnight",
@@ -851,7 +1166,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1699,
-    "priceDiscount": 1559,
+    "priceDiscount": 1699,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -864,9 +1179,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -877,7 +1204,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-2tb-starlight",
@@ -891,7 +1221,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1699,
-    "priceDiscount": 1559,
+    "priceDiscount": 1699,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -904,9 +1234,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -917,7 +1259,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-air-15-m4-2tb-silver",
@@ -931,7 +1276,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 1699,
-    "priceDiscount": 1559,
+    "priceDiscount": 1699,
     "colorsAvailable": [
       "skyblue",
       "midnight",
@@ -944,9 +1289,21 @@
     ],
     "description": [
       {
-        "title": "Room to work",
+        "title": "More screen, still light",
         "text": [
-          "A 15.3-inch display in a body just 11.5 mm thin."
+          "A 15.3-inch Liquid Retina display in a body just 11.5 mm thin."
+        ]
+      },
+      {
+        "title": "M4 with 16GB of memory",
+        "text": [
+          "The M4 chip with 16GB of memory is quick for photo editing, coding and video calls."
+        ]
+      },
+      {
+        "title": "Six speakers, all-day battery",
+        "text": [
+          "Up to 18 hours, a six-speaker system with Spatial Audio, MagSafe and two Thunderbolt ports."
         ]
       }
     ],
@@ -957,7 +1314,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 18 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-14-m5-512gb-spaceblack",
@@ -982,9 +1342,21 @@
     ],
     "description": [
       {
-        "title": "Pro, now with M5",
+        "title": "Pro performance, starting here",
         "text": [
-          "A ProMotion XDR display and ports for everything."
+          "The 14.2-inch Liquid Retina XDR display reaches 1600 nits for HDR and ProMotion smoothness."
+        ]
+      },
+      {
+        "title": "M5 chip",
+        "text": [
+          "A faster CPU and GPU with a Neural Engine in every core handle video, code and AI work."
+        ]
+      },
+      {
+        "title": "Ports for the job",
+        "text": [
+          "Three Thunderbolt ports, HDMI, an SDXC slot and up to 24 hours of battery."
         ]
       }
     ],
@@ -995,7 +1367,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-14-m5-512gb-silver",
@@ -1020,9 +1395,21 @@
     ],
     "description": [
       {
-        "title": "Pro, now with M5",
+        "title": "Pro performance, starting here",
         "text": [
-          "A ProMotion XDR display and ports for everything."
+          "The 14.2-inch Liquid Retina XDR display reaches 1600 nits for HDR and ProMotion smoothness."
+        ]
+      },
+      {
+        "title": "M5 chip",
+        "text": [
+          "A faster CPU and GPU with a Neural Engine in every core handle video, code and AI work."
+        ]
+      },
+      {
+        "title": "Ports for the job",
+        "text": [
+          "Three Thunderbolt ports, HDMI, an SDXC slot and up to 24 hours of battery."
         ]
       }
     ],
@@ -1033,7 +1420,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-14-m5-1tb-spaceblack",
@@ -1058,9 +1448,21 @@
     ],
     "description": [
       {
-        "title": "Pro, now with M5",
+        "title": "Pro performance, starting here",
         "text": [
-          "A ProMotion XDR display and ports for everything."
+          "The 14.2-inch Liquid Retina XDR display reaches 1600 nits for HDR and ProMotion smoothness."
+        ]
+      },
+      {
+        "title": "M5 chip",
+        "text": [
+          "A faster CPU and GPU with a Neural Engine in every core handle video, code and AI work."
+        ]
+      },
+      {
+        "title": "Ports for the job",
+        "text": [
+          "Three Thunderbolt ports, HDMI, an SDXC slot and up to 24 hours of battery."
         ]
       }
     ],
@@ -1071,7 +1473,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-14-m5-1tb-silver",
@@ -1096,9 +1501,21 @@
     ],
     "description": [
       {
-        "title": "Pro, now with M5",
+        "title": "Pro performance, starting here",
         "text": [
-          "A ProMotion XDR display and ports for everything."
+          "The 14.2-inch Liquid Retina XDR display reaches 1600 nits for HDR and ProMotion smoothness."
+        ]
+      },
+      {
+        "title": "M5 chip",
+        "text": [
+          "A faster CPU and GPU with a Neural Engine in every core handle video, code and AI work."
+        ]
+      },
+      {
+        "title": "Ports for the job",
+        "text": [
+          "Three Thunderbolt ports, HDMI, an SDXC slot and up to 24 hours of battery."
         ]
       }
     ],
@@ -1109,7 +1526,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-14-m5-2tb-spaceblack",
@@ -1134,9 +1554,21 @@
     ],
     "description": [
       {
-        "title": "Pro, now with M5",
+        "title": "Pro performance, starting here",
         "text": [
-          "A ProMotion XDR display and ports for everything."
+          "The 14.2-inch Liquid Retina XDR display reaches 1600 nits for HDR and ProMotion smoothness."
+        ]
+      },
+      {
+        "title": "M5 chip",
+        "text": [
+          "A faster CPU and GPU with a Neural Engine in every core handle video, code and AI work."
+        ]
+      },
+      {
+        "title": "Ports for the job",
+        "text": [
+          "Three Thunderbolt ports, HDMI, an SDXC slot and up to 24 hours of battery."
         ]
       }
     ],
@@ -1147,7 +1579,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-14-m5-2tb-silver",
@@ -1172,9 +1607,21 @@
     ],
     "description": [
       {
-        "title": "Pro, now with M5",
+        "title": "Pro performance, starting here",
         "text": [
-          "A ProMotion XDR display and ports for everything."
+          "The 14.2-inch Liquid Retina XDR display reaches 1600 nits for HDR and ProMotion smoothness."
+        ]
+      },
+      {
+        "title": "M5 chip",
+        "text": [
+          "A faster CPU and GPU with a Neural Engine in every core handle video, code and AI work."
+        ]
+      },
+      {
+        "title": "Ports for the job",
+        "text": [
+          "Three Thunderbolt ports, HDMI, an SDXC slot and up to 24 hours of battery."
         ]
       }
     ],
@@ -1185,7 +1632,10 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "16GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-pro-1tb-spaceblack",
@@ -1199,7 +1649,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 2499,
-    "priceDiscount": 2499,
+    "priceDiscount": 2199,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1210,20 +1660,35 @@
     ],
     "description": [
       {
-        "title": "Workstation, in your bag",
+        "title": "A big pro display",
         "text": [
-          "The biggest MacBook Pro display with M4 Pro."
+          "A 16.2-inch Liquid Retina XDR display with up to 1600 nits and an optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "M4 Pro",
+        "text": [
+          "A 12-core CPU and 16-core GPU for demanding creative work, with Thunderbolt 5."
+        ]
+      },
+      {
+        "title": "Long battery life",
+        "text": [
+          "Up to 24 hours, a six-speaker system and a high-quality studio microphone array."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Pro",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "24GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-pro-1tb-silver",
@@ -1237,7 +1702,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 2499,
-    "priceDiscount": 2499,
+    "priceDiscount": 2199,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1248,20 +1713,35 @@
     ],
     "description": [
       {
-        "title": "Workstation, in your bag",
+        "title": "A big pro display",
         "text": [
-          "The biggest MacBook Pro display with M4 Pro."
+          "A 16.2-inch Liquid Retina XDR display with up to 1600 nits and an optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "M4 Pro",
+        "text": [
+          "A 12-core CPU and 16-core GPU for demanding creative work, with Thunderbolt 5."
+        ]
+      },
+      {
+        "title": "Long battery life",
+        "text": [
+          "Up to 24 hours, a six-speaker system and a high-quality studio microphone array."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Pro",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "24GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-pro-2tb-spaceblack",
@@ -1275,7 +1755,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 2849,
-    "priceDiscount": 2849,
+    "priceDiscount": 2509,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1286,20 +1766,35 @@
     ],
     "description": [
       {
-        "title": "Workstation, in your bag",
+        "title": "A big pro display",
         "text": [
-          "The biggest MacBook Pro display with M4 Pro."
+          "A 16.2-inch Liquid Retina XDR display with up to 1600 nits and an optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "M4 Pro",
+        "text": [
+          "A 12-core CPU and 16-core GPU for demanding creative work, with Thunderbolt 5."
+        ]
+      },
+      {
+        "title": "Long battery life",
+        "text": [
+          "Up to 24 hours, a six-speaker system and a high-quality studio microphone array."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Pro",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "24GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-pro-2tb-silver",
@@ -1313,7 +1808,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 2849,
-    "priceDiscount": 2849,
+    "priceDiscount": 2509,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1324,20 +1819,35 @@
     ],
     "description": [
       {
-        "title": "Workstation, in your bag",
+        "title": "A big pro display",
         "text": [
-          "The biggest MacBook Pro display with M4 Pro."
+          "A 16.2-inch Liquid Retina XDR display with up to 1600 nits and an optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "M4 Pro",
+        "text": [
+          "A 12-core CPU and 16-core GPU for demanding creative work, with Thunderbolt 5."
+        ]
+      },
+      {
+        "title": "Long battery life",
+        "text": [
+          "Up to 24 hours, a six-speaker system and a high-quality studio microphone array."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Pro",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "24GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-pro-4tb-spaceblack",
@@ -1351,7 +1861,7 @@
     ],
     "capacity": "4TB",
     "priceRegular": 3499,
-    "priceDiscount": 3499,
+    "priceDiscount": 3079,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1362,20 +1872,35 @@
     ],
     "description": [
       {
-        "title": "Workstation, in your bag",
+        "title": "A big pro display",
         "text": [
-          "The biggest MacBook Pro display with M4 Pro."
+          "A 16.2-inch Liquid Retina XDR display with up to 1600 nits and an optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "M4 Pro",
+        "text": [
+          "A 12-core CPU and 16-core GPU for demanding creative work, with Thunderbolt 5."
+        ]
+      },
+      {
+        "title": "Long battery life",
+        "text": [
+          "Up to 24 hours, a six-speaker system and a high-quality studio microphone array."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Pro",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "24GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-pro-4tb-silver",
@@ -1389,7 +1914,7 @@
     ],
     "capacity": "4TB",
     "priceRegular": 3499,
-    "priceDiscount": 3499,
+    "priceDiscount": 3079,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1400,20 +1925,35 @@
     ],
     "description": [
       {
-        "title": "Workstation, in your bag",
+        "title": "A big pro display",
         "text": [
-          "The biggest MacBook Pro display with M4 Pro."
+          "A 16.2-inch Liquid Retina XDR display with up to 1600 nits and an optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "M4 Pro",
+        "text": [
+          "A 12-core CPU and 16-core GPU for demanding creative work, with Thunderbolt 5."
+        ]
+      },
+      {
+        "title": "Long battery life",
+        "text": [
+          "Up to 24 hours, a six-speaker system and a high-quality studio microphone array."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Pro",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "24GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-max-2tb-spaceblack",
@@ -1427,7 +1967,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 3499,
-    "priceDiscount": 3499,
+    "priceDiscount": 3079,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1440,18 +1980,33 @@
       {
         "title": "Maximum performance",
         "text": [
-          "M4 Max for the most demanding pro workflows."
+          "The M4 Max has up to a 16-core CPU and a 40-core GPU for the heaviest 3D and video work."
+        ]
+      },
+      {
+        "title": "Brilliant display",
+        "text": [
+          "A 16.2-inch Liquid Retina XDR display with ProMotion and optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "Built for pros",
+        "text": [
+          "Three Thunderbolt 5 ports, HDMI, an SDXC slot and up to 24 hours of battery life."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Max",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "36GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-max-2tb-silver",
@@ -1465,7 +2020,7 @@
     ],
     "capacity": "2TB",
     "priceRegular": 3499,
-    "priceDiscount": 3499,
+    "priceDiscount": 3079,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1478,18 +2033,33 @@
       {
         "title": "Maximum performance",
         "text": [
-          "M4 Max for the most demanding pro workflows."
+          "The M4 Max has up to a 16-core CPU and a 40-core GPU for the heaviest 3D and video work."
+        ]
+      },
+      {
+        "title": "Brilliant display",
+        "text": [
+          "A 16.2-inch Liquid Retina XDR display with ProMotion and optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "Built for pros",
+        "text": [
+          "Three Thunderbolt 5 ports, HDMI, an SDXC slot and up to 24 hours of battery life."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Max",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "36GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-max-4tb-spaceblack",
@@ -1503,7 +2073,7 @@
     ],
     "capacity": "4TB",
     "priceRegular": 4199,
-    "priceDiscount": 4199,
+    "priceDiscount": 3699,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1516,18 +2086,33 @@
       {
         "title": "Maximum performance",
         "text": [
-          "M4 Max for the most demanding pro workflows."
+          "The M4 Max has up to a 16-core CPU and a 40-core GPU for the heaviest 3D and video work."
+        ]
+      },
+      {
+        "title": "Brilliant display",
+        "text": [
+          "A 16.2-inch Liquid Retina XDR display with ProMotion and optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "Built for pros",
+        "text": [
+          "Three Thunderbolt 5 ports, HDMI, an SDXC slot and up to 24 hours of battery life."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Max",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "36GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-max-4tb-silver",
@@ -1541,7 +2126,7 @@
     ],
     "capacity": "4TB",
     "priceRegular": 4199,
-    "priceDiscount": 4199,
+    "priceDiscount": 3699,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1554,18 +2139,33 @@
       {
         "title": "Maximum performance",
         "text": [
-          "M4 Max for the most demanding pro workflows."
+          "The M4 Max has up to a 16-core CPU and a 40-core GPU for the heaviest 3D and video work."
+        ]
+      },
+      {
+        "title": "Brilliant display",
+        "text": [
+          "A 16.2-inch Liquid Retina XDR display with ProMotion and optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "Built for pros",
+        "text": [
+          "Three Thunderbolt 5 ports, HDMI, an SDXC slot and up to 24 hours of battery life."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Max",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "36GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-max-8tb-spaceblack",
@@ -1579,7 +2179,7 @@
     ],
     "capacity": "8TB",
     "priceRegular": 5399,
-    "priceDiscount": 5399,
+    "priceDiscount": 4749,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1592,18 +2192,33 @@
       {
         "title": "Maximum performance",
         "text": [
-          "M4 Max for the most demanding pro workflows."
+          "The M4 Max has up to a 16-core CPU and a 40-core GPU for the heaviest 3D and video work."
+        ]
+      },
+      {
+        "title": "Brilliant display",
+        "text": [
+          "A 16.2-inch Liquid Retina XDR display with ProMotion and optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "Built for pros",
+        "text": [
+          "Three Thunderbolt 5 ports, HDMI, an SDXC slot and up to 24 hours of battery life."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Max",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "36GB"
   },
   {
     "id": "apple-macbook-pro-16-m4-max-8tb-silver",
@@ -1617,7 +2232,7 @@
     ],
     "capacity": "8TB",
     "priceRegular": 5399,
-    "priceDiscount": 5399,
+    "priceDiscount": 4749,
     "colorsAvailable": [
       "spaceblack",
       "silver"
@@ -1630,18 +2245,33 @@
       {
         "title": "Maximum performance",
         "text": [
-          "M4 Max for the most demanding pro workflows."
+          "The M4 Max has up to a 16-core CPU and a 40-core GPU for the heaviest 3D and video work."
+        ]
+      },
+      {
+        "title": "Brilliant display",
+        "text": [
+          "A 16.2-inch Liquid Retina XDR display with ProMotion and optional nano-texture glass."
+        ]
+      },
+      {
+        "title": "Built for pros",
+        "text": [
+          "Three Thunderbolt 5 ports, HDMI, an SDXC slot and up to 24 hours of battery life."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "16.2\" Liquid Retina XDR",
     "processor": "Apple M4 Max",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp Center Stage",
+    "battery": "Up to 24 hours",
+    "ram": "36GB"
   },
   {
     "id": "apple-mac-mini-m4-256gb-silver",
@@ -1655,7 +2285,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 599,
-    "priceDiscount": 549,
+    "priceDiscount": 529,
     "colorsAvailable": [
       "silver"
     ],
@@ -1667,16 +2297,30 @@
       {
         "title": "Mighty mini",
         "text": [
-          "A computer small enough to hold in one hand, with front-facing ports."
+          "A computer 5 by 5 inches that fits in one hand, with the M4 chip and 16GB of memory as standard."
+        ]
+      },
+      {
+        "title": "Ports on the front",
+        "text": [
+          "Two USB-C ports and a headphone jack on the front, plus Thunderbolt and HDMI on the back."
+        ]
+      },
+      {
+        "title": "Carbon neutral",
+        "text": [
+          "Made with 50% recycled materials and Apple silicon efficiency."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "ram": "16GB"
   },
   {
     "id": "apple-mac-mini-m4-512gb-silver",
@@ -1690,7 +2334,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 749,
-    "priceDiscount": 689,
+    "priceDiscount": 659,
     "colorsAvailable": [
       "silver"
     ],
@@ -1702,16 +2346,30 @@
       {
         "title": "Mighty mini",
         "text": [
-          "A computer small enough to hold in one hand, with front-facing ports."
+          "A computer 5 by 5 inches that fits in one hand, with the M4 chip and 16GB of memory as standard."
+        ]
+      },
+      {
+        "title": "Ports on the front",
+        "text": [
+          "Two USB-C ports and a headphone jack on the front, plus Thunderbolt and HDMI on the back."
+        ]
+      },
+      {
+        "title": "Carbon neutral",
+        "text": [
+          "Made with 50% recycled materials and Apple silicon efficiency."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "ram": "16GB"
   },
   {
     "id": "apple-mac-mini-m4-1tb-silver",
@@ -1725,7 +2383,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 849,
-    "priceDiscount": 779,
+    "priceDiscount": 749,
     "colorsAvailable": [
       "silver"
     ],
@@ -1737,16 +2395,30 @@
       {
         "title": "Mighty mini",
         "text": [
-          "A computer small enough to hold in one hand, with front-facing ports."
+          "A computer 5 by 5 inches that fits in one hand, with the M4 chip and 16GB of memory as standard."
+        ]
+      },
+      {
+        "title": "Ports on the front",
+        "text": [
+          "Two USB-C ports and a headphone jack on the front, plus Thunderbolt and HDMI on the back."
+        ]
+      },
+      {
+        "title": "Carbon neutral",
+        "text": [
+          "Made with 50% recycled materials and Apple silicon efficiency."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-blue",
@@ -1760,7 +2432,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -1778,17 +2450,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-green",
@@ -1802,7 +2489,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -1820,17 +2507,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-pink",
@@ -1844,7 +2546,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -1862,17 +2564,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-silver",
@@ -1886,7 +2603,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -1904,17 +2621,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-yellow",
@@ -1928,7 +2660,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -1946,17 +2678,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-orange",
@@ -1970,7 +2717,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -1988,17 +2735,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-256gb-purple",
@@ -2012,7 +2774,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 1299,
-    "priceDiscount": 1299,
+    "priceDiscount": 1139,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2030,17 +2792,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-blue",
@@ -2054,7 +2831,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2072,17 +2849,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-green",
@@ -2096,7 +2888,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2114,17 +2906,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-pink",
@@ -2138,7 +2945,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2156,17 +2963,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-silver",
@@ -2180,7 +3002,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2198,17 +3020,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-yellow",
@@ -2222,7 +3059,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2240,17 +3077,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-orange",
@@ -2264,7 +3116,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2282,17 +3134,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-512gb-purple",
@@ -2306,7 +3173,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1449,
-    "priceDiscount": 1449,
+    "priceDiscount": 1279,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2324,17 +3191,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-blue",
@@ -2348,7 +3230,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2366,17 +3248,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-green",
@@ -2390,7 +3287,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2408,17 +3305,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-pink",
@@ -2432,7 +3344,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2450,17 +3362,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-silver",
@@ -2474,7 +3401,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2492,17 +3419,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-yellow",
@@ -2516,7 +3458,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2534,17 +3476,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-orange",
@@ -2558,7 +3515,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2576,17 +3533,32 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   },
   {
     "id": "apple-imac-24-m4-1tb-purple",
@@ -2600,7 +3572,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1749,
-    "priceDiscount": 1749,
+    "priceDiscount": 1539,
     "colorsAvailable": [
       "blue",
       "green",
@@ -2618,16 +3590,31 @@
       {
         "title": "A big picture in colour",
         "text": [
-          "A 4.5K Retina display in seven colours."
+          "A 24-inch 4.5K Retina display with 1 billion colours, in seven bright colours."
+        ]
+      },
+      {
+        "title": "M4 chip",
+        "text": [
+          "Fast graphics and a 12 Mp Center Stage camera with Desk View."
+        ]
+      },
+      {
+        "title": "All in one",
+        "text": [
+          "Six-speaker audio, three microphones, a Magic Keyboard with Touch ID and two Thunderbolt ports."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "screen": "24\" 4.5K Retina",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "processor": "Apple M4",
+    "camera": "12 Mp Center Stage",
+    "ram": "16GB"
   }
 ]

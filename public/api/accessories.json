@@ -10,7 +10,7 @@
     ],
     "capacity": "42mm",
     "priceRegular": 399,
-    "priceDiscount": 369,
+    "priceDiscount": 399,
     "colorsAvailable": [
       "darkbronze"
     ],
@@ -20,9 +20,21 @@
     ],
     "description": [
       {
-        "title": "Health, front and centre",
+        "title": "Your health, at a glance",
         "text": [
-          "Aluminium and titanium cases with the Apple Watch health and fitness features."
+          "Sleep score, blood-oxygen, ECG and high blood pressure notifications on an Always-On Retina display."
+        ]
+      },
+      {
+        "title": "Tough glass, thin design",
+        "text": [
+          "A scratch-resistant Ion-X glass front and a slim aluminium or titanium case, 42mm or 46mm."
+        ]
+      },
+      {
+        "title": "Connected anywhere",
+        "text": [
+          "Up to 24 hours of battery, fast charging and 5G cellular options."
         ]
       }
     ],
@@ -32,7 +44,10 @@
       "Wi-Fi",
       "Bluetooth",
       "LTE"
-    ]
+    ],
+    "processor": "S10",
+    "battery": "Up to 24 hours",
+    "screen": "Always-On Retina, 42mm / 46mm"
   },
   {
     "id": "apple-watch-series-11-46mm-darkbronze",
@@ -45,7 +60,7 @@
     ],
     "capacity": "46mm",
     "priceRegular": 449,
-    "priceDiscount": 409,
+    "priceDiscount": 449,
     "colorsAvailable": [
       "darkbronze"
     ],
@@ -55,9 +70,21 @@
     ],
     "description": [
       {
-        "title": "Health, front and centre",
+        "title": "Your health, at a glance",
         "text": [
-          "Aluminium and titanium cases with the Apple Watch health and fitness features."
+          "Sleep score, blood-oxygen, ECG and high blood pressure notifications on an Always-On Retina display."
+        ]
+      },
+      {
+        "title": "Tough glass, thin design",
+        "text": [
+          "A scratch-resistant Ion-X glass front and a slim aluminium or titanium case, 42mm or 46mm."
+        ]
+      },
+      {
+        "title": "Connected anywhere",
+        "text": [
+          "Up to 24 hours of battery, fast charging and 5G cellular options."
         ]
       }
     ],
@@ -67,7 +94,10 @@
       "Wi-Fi",
       "Bluetooth",
       "LTE"
-    ]
+    ],
+    "processor": "S10",
+    "battery": "Up to 24 hours",
+    "screen": "Always-On Retina, 42mm / 46mm"
   },
   {
     "id": "apple-watch-ultra-3-natural",
@@ -91,7 +121,19 @@
       {
         "title": "Built for the extremes",
         "text": [
-          "A 49mm titanium case made for endurance and adventure."
+          "A 49mm titanium case, a sapphire front crystal and the brightest Apple Watch display at 3000 nits."
+        ]
+      },
+      {
+        "title": "Adventure tools",
+        "text": [
+          "Precision dual-frequency GPS, the Action button, a depth gauge and satellite connectivity."
+        ]
+      },
+      {
+        "title": "Endurance",
+        "text": [
+          "Up to 42 hours of battery and Low Power Mode up to 72 hours."
         ]
       }
     ],
@@ -101,7 +143,10 @@
       "Wi-Fi",
       "Bluetooth",
       "LTE"
-    ]
+    ],
+    "processor": "S10",
+    "battery": "Up to 42 hours",
+    "screen": "49mm titanium, 3000 nits"
   },
   {
     "id": "apple-watch-se-3-40mm-starlight",
@@ -114,7 +159,7 @@
     ],
     "capacity": "40mm",
     "priceRegular": 249,
-    "priceDiscount": 229,
+    "priceDiscount": 249,
     "colorsAvailable": [
       "starlight"
     ],
@@ -126,7 +171,19 @@
       {
         "title": "Everything you need",
         "text": [
-          "Fitness tracking, safety features and an always-on display at a friendly price."
+          "Fitness tracking, crash detection and an Always-On display at a friendly price."
+        ]
+      },
+      {
+        "title": "Health insights",
+        "text": [
+          "Sleep score, heart-rate notifications and Emergency SOS."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours of battery with fast charging."
         ]
       }
     ],
@@ -136,7 +193,10 @@
       "Wi-Fi",
       "Bluetooth",
       "LTE"
-    ]
+    ],
+    "processor": "S10",
+    "battery": "Up to 18 hours",
+    "screen": "Always-On Retina, 40mm / 44mm"
   },
   {
     "id": "apple-watch-se-3-44mm-starlight",
@@ -149,7 +209,7 @@
     ],
     "capacity": "44mm",
     "priceRegular": 279,
-    "priceDiscount": 259,
+    "priceDiscount": 279,
     "colorsAvailable": [
       "starlight"
     ],
@@ -161,7 +221,19 @@
       {
         "title": "Everything you need",
         "text": [
-          "Fitness tracking, safety features and an always-on display at a friendly price."
+          "Fitness tracking, crash detection and an Always-On display at a friendly price."
+        ]
+      },
+      {
+        "title": "Health insights",
+        "text": [
+          "Sleep score, heart-rate notifications and Emergency SOS."
+        ]
+      },
+      {
+        "title": "All-day battery",
+        "text": [
+          "Up to 18 hours of battery with fast charging."
         ]
       }
     ],
@@ -171,7 +243,10 @@
       "Wi-Fi",
       "Bluetooth",
       "LTE"
-    ]
+    ],
+    "processor": "S10",
+    "battery": "Up to 18 hours",
+    "screen": "Always-On Retina, 40mm / 44mm"
   },
   {
     "id": "apple-airpods-pro-3-white",
@@ -195,7 +270,19 @@
       {
         "title": "Adaptive Audio",
         "text": [
-          "Active noise cancellation, heart-rate sensing and a better fit."
+          "Active noise cancellation that is up to two times better than before, plus Transparency mode."
+        ]
+      },
+      {
+        "title": "Health and fitness",
+        "text": [
+          "Built-in heart-rate sensing and a better, more secure fit with five ear tip sizes."
+        ]
+      },
+      {
+        "title": "Sweat and water resistant",
+        "text": [
+          "IP57 rating, up to 8 hours of listening and USB-C charging case."
         ]
       }
     ],
@@ -203,7 +290,9 @@
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 8 hours (ANC on), 24 hours with case"
   },
   {
     "id": "apple-airpods-4-standard-case-white",
@@ -216,7 +305,7 @@
     ],
     "capacity": "Standard case",
     "priceRegular": 129,
-    "priceDiscount": 119,
+    "priceDiscount": 109,
     "colorsAvailable": [
       "white"
     ],
@@ -226,17 +315,31 @@
     ],
     "description": [
       {
-        "title": "The new AirPods",
+        "title": "New design, new comfort",
         "text": [
-          "Comfortable all-day fit with a charging case, or a wireless charging case for $20 more."
+          "A redesigned fit that stays comfortable for hours, with Personalised Spatial Audio."
+        ]
+      },
+      {
+        "title": "Powerful sound",
+        "text": [
+          "The H2 chip, a custom driver and Voice Isolation for clear calls."
+        ]
+      },
+      {
+        "title": "USB-C case",
+        "text": [
+          "Up to 30 hours with the case, and a wireless charging case option."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 5 hours, 30 hours with case"
   },
   {
     "id": "apple-airpods-4-wireless-charging-case-white",
@@ -249,7 +352,7 @@
     ],
     "capacity": "Wireless charging case",
     "priceRegular": 149,
-    "priceDiscount": 139,
+    "priceDiscount": 129,
     "colorsAvailable": [
       "white"
     ],
@@ -259,17 +362,31 @@
     ],
     "description": [
       {
-        "title": "The new AirPods",
+        "title": "New design, new comfort",
         "text": [
-          "Comfortable all-day fit with a charging case, or a wireless charging case for $20 more."
+          "A redesigned fit that stays comfortable for hours, with Personalised Spatial Audio."
+        ]
+      },
+      {
+        "title": "Powerful sound",
+        "text": [
+          "The H2 chip, a custom driver and Voice Isolation for clear calls."
+        ]
+      },
+      {
+        "title": "USB-C case",
+        "text": [
+          "Up to 30 hours with the case, and a wireless charging case option."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 5 hours, 30 hours with case"
   },
   {
     "id": "apple-airpods-max-midnight",
@@ -281,7 +398,7 @@
     ],
     "capacity": "Standard",
     "priceRegular": 549.0,
-    "priceDiscount": 549.0,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "purple",
@@ -297,15 +414,29 @@
       {
         "title": "Over-ear, reimagined",
         "text": [
-          "High-fidelity over-ear headphones in six colours."
+          "High-fidelity over-ear headphones with a stainless steel frame and a knit-mesh canopy."
+        ]
+      },
+      {
+        "title": "Immersive sound",
+        "text": [
+          "Active noise cancellation, Transparency mode and Adaptive EQ with dynamic head tracking."
+        ]
+      },
+      {
+        "title": "USB-C and five colours",
+        "text": [
+          "Up to 20 hours of listening on one charge."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 20 hours"
   },
   {
     "id": "apple-airpods-max-purple",
@@ -317,7 +448,7 @@
     ],
     "capacity": "Standard",
     "priceRegular": 549.0,
-    "priceDiscount": 549.0,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "purple",
@@ -333,15 +464,29 @@
       {
         "title": "Over-ear, reimagined",
         "text": [
-          "High-fidelity over-ear headphones in six colours."
+          "High-fidelity over-ear headphones with a stainless steel frame and a knit-mesh canopy."
+        ]
+      },
+      {
+        "title": "Immersive sound",
+        "text": [
+          "Active noise cancellation, Transparency mode and Adaptive EQ with dynamic head tracking."
+        ]
+      },
+      {
+        "title": "USB-C and five colours",
+        "text": [
+          "Up to 20 hours of listening on one charge."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 20 hours"
   },
   {
     "id": "apple-airpods-max-orange",
@@ -353,7 +498,7 @@
     ],
     "capacity": "Standard",
     "priceRegular": 549.0,
-    "priceDiscount": 549.0,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "purple",
@@ -369,15 +514,29 @@
       {
         "title": "Over-ear, reimagined",
         "text": [
-          "High-fidelity over-ear headphones in six colours."
+          "High-fidelity over-ear headphones with a stainless steel frame and a knit-mesh canopy."
+        ]
+      },
+      {
+        "title": "Immersive sound",
+        "text": [
+          "Active noise cancellation, Transparency mode and Adaptive EQ with dynamic head tracking."
+        ]
+      },
+      {
+        "title": "USB-C and five colours",
+        "text": [
+          "Up to 20 hours of listening on one charge."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 20 hours"
   },
   {
     "id": "apple-airpods-max-starlight",
@@ -389,7 +548,7 @@
     ],
     "capacity": "Standard",
     "priceRegular": 549.0,
-    "priceDiscount": 549.0,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "purple",
@@ -405,15 +564,29 @@
       {
         "title": "Over-ear, reimagined",
         "text": [
-          "High-fidelity over-ear headphones in six colours."
+          "High-fidelity over-ear headphones with a stainless steel frame and a knit-mesh canopy."
+        ]
+      },
+      {
+        "title": "Immersive sound",
+        "text": [
+          "Active noise cancellation, Transparency mode and Adaptive EQ with dynamic head tracking."
+        ]
+      },
+      {
+        "title": "USB-C and five colours",
+        "text": [
+          "Up to 20 hours of listening on one charge."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 20 hours"
   },
   {
     "id": "apple-airpods-max-blue",
@@ -425,7 +598,7 @@
     ],
     "capacity": "Standard",
     "priceRegular": 549.0,
-    "priceDiscount": 549.0,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "purple",
@@ -441,14 +614,28 @@
       {
         "title": "Over-ear, reimagined",
         "text": [
-          "High-fidelity over-ear headphones in six colours."
+          "High-fidelity over-ear headphones with a stainless steel frame and a knit-mesh canopy."
+        ]
+      },
+      {
+        "title": "Immersive sound",
+        "text": [
+          "Active noise cancellation, Transparency mode and Adaptive EQ with dynamic head tracking."
+        ]
+      },
+      {
+        "title": "USB-C and five colours",
+        "text": [
+          "Up to 20 hours of listening on one charge."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
     "cell": [
       "Bluetooth"
-    ]
+    ],
+    "processor": "H2",
+    "battery": "Up to 20 hours"
   }
 ]

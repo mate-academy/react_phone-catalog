@@ -23,20 +23,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-256gb-spaceblack",
@@ -62,20 +76,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-512gb-silver",
@@ -101,20 +129,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-512gb-spaceblack",
@@ -140,20 +182,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-1tb-silver",
@@ -179,20 +235,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-1tb-spaceblack",
@@ -218,20 +288,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-2tb-silver",
@@ -257,20 +341,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-13-m5-2tb-spaceblack",
@@ -296,20 +394,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED, up to 1600 nits",
         "text": [
-          "A tandem OLED display in an impossibly thin body."
+          "A 13-inch Ultra Retina XDR display with two OLED layers for deep blacks and brilliant highlights."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip is far faster at graphics and on-device AI, with Wi-Fi 7 and fast storage."
+        ]
+      },
+      {
+        "title": "Thin and light",
+        "text": [
+          "Just 5.1 mm thin, with a front camera on the long edge for natural video calls and Apple Pencil Pro support."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "13\" Ultra Retina XDR",
+    "screen": "13\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-256gb-spaceblack",
@@ -335,20 +447,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-256gb-silver",
@@ -374,20 +500,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-512gb-spaceblack",
@@ -413,20 +553,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-512gb-silver",
@@ -452,20 +606,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-1tb-spaceblack",
@@ -491,20 +659,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-1tb-silver",
@@ -530,20 +712,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-2tb-spaceblack",
@@ -569,20 +765,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-pro-11-m5-2tb-silver",
@@ -608,20 +818,34 @@
     ],
     "description": [
       {
-        "title": "Ultra Retina XDR",
+        "title": "Tandem OLED in your hands",
         "text": [
-          "A tandem OLED display and M5 performance."
+          "An 11-inch Ultra Retina XDR display with up to 1600 nits peak brightness and ProMotion."
+        ]
+      },
+      {
+        "title": "M5 performance",
+        "text": [
+          "The M5 chip delivers a big jump in graphics and AI, with Wi-Fi 7 and up to 2 TB of storage."
+        ]
+      },
+      {
+        "title": "Ultra thin",
+        "text": [
+          "Only 5.3 mm thin, works with Apple Pencil Pro and the Magic Keyboard."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
-    "screen": "11\" Ultra Retina XDR",
+    "screen": "11\" Ultra Retina XDR (tandem OLED)",
     "processor": "Apple M5",
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-128gb-starlight",
@@ -636,7 +860,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 799,
-    "priceDiscount": 739,
+    "priceDiscount": 799,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -649,9 +873,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -662,7 +898,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-128gb-spacegray",
@@ -677,7 +915,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 799,
-    "priceDiscount": 739,
+    "priceDiscount": 799,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -690,9 +928,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -703,7 +953,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-128gb-purple",
@@ -718,7 +970,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 799,
-    "priceDiscount": 739,
+    "priceDiscount": 799,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -731,9 +983,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -744,7 +1008,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-128gb-blue",
@@ -759,7 +1025,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 799,
-    "priceDiscount": 739,
+    "priceDiscount": 799,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -772,9 +1038,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -785,7 +1063,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-256gb-starlight",
@@ -800,7 +1080,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 899,
-    "priceDiscount": 829,
+    "priceDiscount": 899,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -813,9 +1093,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -826,7 +1118,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-256gb-spacegray",
@@ -841,7 +1135,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 899,
-    "priceDiscount": 829,
+    "priceDiscount": 899,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -854,9 +1148,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -867,7 +1173,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-256gb-purple",
@@ -882,7 +1190,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 899,
-    "priceDiscount": 829,
+    "priceDiscount": 899,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -895,9 +1203,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -908,7 +1228,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-256gb-blue",
@@ -923,7 +1245,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 899,
-    "priceDiscount": 829,
+    "priceDiscount": 899,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -936,9 +1258,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -949,7 +1283,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-512gb-starlight",
@@ -964,7 +1300,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1049,
-    "priceDiscount": 969,
+    "priceDiscount": 1049,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -977,9 +1313,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -990,7 +1338,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-512gb-spacegray",
@@ -1005,7 +1355,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1049,
-    "priceDiscount": 969,
+    "priceDiscount": 1049,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1018,9 +1368,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1031,7 +1393,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-512gb-purple",
@@ -1046,7 +1410,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1049,
-    "priceDiscount": 969,
+    "priceDiscount": 1049,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1059,9 +1423,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1072,7 +1448,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-512gb-blue",
@@ -1087,7 +1465,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 1049,
-    "priceDiscount": 969,
+    "priceDiscount": 1049,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1100,9 +1478,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1113,7 +1503,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-1tb-starlight",
@@ -1128,7 +1520,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1299,
-    "priceDiscount": 1199,
+    "priceDiscount": 1299,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1141,9 +1533,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1154,7 +1558,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-1tb-spacegray",
@@ -1169,7 +1575,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1299,
-    "priceDiscount": 1199,
+    "priceDiscount": 1299,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1182,9 +1588,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1195,7 +1613,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-1tb-purple",
@@ -1210,7 +1630,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1299,
-    "priceDiscount": 1199,
+    "priceDiscount": 1299,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1223,9 +1643,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1236,7 +1668,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-13-m3-1tb-blue",
@@ -1251,7 +1685,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1299,
-    "priceDiscount": 1199,
+    "priceDiscount": 1299,
     "colorsAvailable": [
       "starlight",
       "spacegray",
@@ -1264,9 +1698,21 @@
     ],
     "description": [
       {
-        "title": "Room to create",
+        "title": "Big, bright, light",
         "text": [
-          "A big 13-inch Liquid Retina display with the M3 chip."
+          "A 13-inch Liquid Retina display with a True Tone anti-reflective coating in a slim aluminium body."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip handles editing, drawing and games, with Wi-Fi 6E and Apple Intelligence."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Supports Apple Pencil Pro and Magic Keyboard for a real laptop-style setup."
         ]
       }
     ],
@@ -1277,7 +1723,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-128gb-spacegray",
@@ -1292,7 +1740,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 599,
-    "priceDiscount": 549,
+    "priceDiscount": 599,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1305,9 +1753,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1318,7 +1778,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-128gb-starlight",
@@ -1333,7 +1795,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 599,
-    "priceDiscount": 549,
+    "priceDiscount": 599,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1346,9 +1808,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1359,7 +1833,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-128gb-purple",
@@ -1374,7 +1850,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 599,
-    "priceDiscount": 549,
+    "priceDiscount": 599,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1387,9 +1863,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1400,7 +1888,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-128gb-blue",
@@ -1415,7 +1905,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 599,
-    "priceDiscount": 549,
+    "priceDiscount": 599,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1428,9 +1918,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1441,7 +1943,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-256gb-spacegray",
@@ -1456,7 +1960,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 699,
-    "priceDiscount": 639,
+    "priceDiscount": 699,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1469,9 +1973,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1482,7 +1998,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-256gb-starlight",
@@ -1497,7 +2015,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 699,
-    "priceDiscount": 639,
+    "priceDiscount": 699,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1510,9 +2028,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1523,7 +2053,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-256gb-purple",
@@ -1538,7 +2070,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 699,
-    "priceDiscount": 639,
+    "priceDiscount": 699,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1551,9 +2083,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1564,7 +2108,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-256gb-blue",
@@ -1579,7 +2125,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 699,
-    "priceDiscount": 639,
+    "priceDiscount": 699,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1592,9 +2138,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1605,7 +2163,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-512gb-spacegray",
@@ -1620,7 +2180,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 849,
-    "priceDiscount": 779,
+    "priceDiscount": 849,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1633,9 +2193,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1646,7 +2218,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-512gb-starlight",
@@ -1661,7 +2235,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 849,
-    "priceDiscount": 779,
+    "priceDiscount": 849,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1674,9 +2248,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1687,7 +2273,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-512gb-purple",
@@ -1702,7 +2290,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 849,
-    "priceDiscount": 779,
+    "priceDiscount": 849,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1715,9 +2303,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1728,7 +2328,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-512gb-blue",
@@ -1743,7 +2345,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 849,
-    "priceDiscount": 779,
+    "priceDiscount": 849,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1756,9 +2358,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1769,7 +2383,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-1tb-spacegray",
@@ -1784,7 +2400,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1099,
-    "priceDiscount": 1009,
+    "priceDiscount": 1099,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1797,9 +2413,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1810,7 +2438,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-1tb-starlight",
@@ -1825,7 +2455,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1099,
-    "priceDiscount": 1009,
+    "priceDiscount": 1099,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1838,9 +2468,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1851,7 +2493,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-1tb-purple",
@@ -1866,7 +2510,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1099,
-    "priceDiscount": 1009,
+    "priceDiscount": 1099,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1879,9 +2523,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1892,7 +2548,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-air-11-m3-1tb-blue",
@@ -1907,7 +2565,7 @@
     ],
     "capacity": "1TB",
     "priceRegular": 1099,
-    "priceDiscount": 1009,
+    "priceDiscount": 1099,
     "colorsAvailable": [
       "spacegray",
       "starlight",
@@ -1920,9 +2578,21 @@
     ],
     "description": [
       {
-        "title": "Serious power, light feel",
+        "title": "Light. Bright. Full of might.",
         "text": [
-          "The M3 chip brings desktop-class speed to the thin and light iPad Air."
+          "An 11-inch Liquid Retina display in a body that weighs about 460 grams."
+        ]
+      },
+      {
+        "title": "M3 power",
+        "text": [
+          "The M3 chip, Wi-Fi 6E and Apple Intelligence support for study, creative work and play."
+        ]
+      },
+      {
+        "title": "Made for Apple Pencil",
+        "text": [
+          "Works with Apple Pencil Pro and Magic Keyboard, in four colours."
         ]
       }
     ],
@@ -1933,7 +2603,9 @@
     "cell": [
       "Wi-Fi 7",
       "Bluetooth 6"
-    ]
+    ],
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-128gb-blue",
@@ -1947,7 +2619,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 449.0,
-    "priceDiscount": 409,
+    "priceDiscount": 449.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -1960,16 +2632,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-128gb-silver",
@@ -1983,7 +2669,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 449.0,
-    "priceDiscount": 409,
+    "priceDiscount": 449.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -1996,16 +2682,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-128gb-pink",
@@ -2019,7 +2719,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 449.0,
-    "priceDiscount": 409,
+    "priceDiscount": 449.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2032,16 +2732,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-128gb-yellow",
@@ -2055,7 +2769,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 449.0,
-    "priceDiscount": 409,
+    "priceDiscount": 449.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2068,16 +2782,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-256gb-blue",
@@ -2091,7 +2819,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 549.0,
-    "priceDiscount": 509,
+    "priceDiscount": 549.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2104,16 +2832,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-256gb-silver",
@@ -2127,7 +2869,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 549.0,
-    "priceDiscount": 509,
+    "priceDiscount": 549.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2140,16 +2882,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-256gb-pink",
@@ -2163,7 +2919,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 549.0,
-    "priceDiscount": 509,
+    "priceDiscount": 549.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2176,16 +2932,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-256gb-yellow",
@@ -2199,7 +2969,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 549.0,
-    "priceDiscount": 509,
+    "priceDiscount": 549.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2212,16 +2982,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-512gb-blue",
@@ -2235,7 +3019,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 749.0,
-    "priceDiscount": 689,
+    "priceDiscount": 749.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2248,16 +3032,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-512gb-silver",
@@ -2271,7 +3069,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 749.0,
-    "priceDiscount": 689,
+    "priceDiscount": 749.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2284,16 +3082,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-512gb-pink",
@@ -2307,7 +3119,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 749.0,
-    "priceDiscount": 689,
+    "priceDiscount": 749.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2320,16 +3132,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-a16-512gb-yellow",
@@ -2343,7 +3169,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 749.0,
-    "priceDiscount": 689,
+    "priceDiscount": 749.0,
     "colorsAvailable": [
       "blue",
       "silver",
@@ -2356,16 +3182,30 @@
     ],
     "description": [
       {
-        "title": "The iPad for everyone",
+        "title": "The essential iPad",
         "text": [
-          "A colourful, capable iPad with the A16 chip."
+          "An 11-inch Liquid Retina display, a USB-C port and four bright colours at the lowest iPad price."
+        ]
+      },
+      {
+        "title": "A16 chip",
+        "text": [
+          "Fast enough for school, streaming and everyday games, with 5G available."
+        ]
+      },
+      {
+        "title": "Cameras for calls",
+        "text": [
+          "A 12 Mp Center Stage front camera on the landscape edge and a 12 Mp back camera for documents and photos."
         ]
       }
     ],
     "year": 2025,
     "generated": true,
     "screen": "11\" Liquid Retina",
-    "processor": "Apple A16"
+    "processor": "A16",
+    "camera": "12 Mp back, 12 Mp Center Stage front (landscape)",
+    "battery": "Up to 10 hours of web browsing"
   },
   {
     "id": "apple-ipad-mini-a17-pro-128gb-midnight",
@@ -2379,7 +3219,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 499,
-    "priceDiscount": 459,
+    "priceDiscount": 439,
     "colorsAvailable": [
       "midnight",
       "starlight"
@@ -2390,15 +3230,30 @@
     ],
     "description": [
       {
-        "title": "Mighty mini",
+        "title": "Mega power, mini size",
         "text": [
-          "The most portable iPad, now with the A17 Pro chip."
+          "An 8.3-inch Liquid Retina display in a body you can hold with one hand."
+        ]
+      },
+      {
+        "title": "A17 Pro chip",
+        "text": [
+          "Console-level graphics, Apple Intelligence and Wi-Fi 6E in the smallest iPad."
+        ]
+      },
+      {
+        "title": "Pencil Pro ready",
+        "text": [
+          "Supports Apple Pencil Pro and has a USB-C port with up to 10 hours of battery."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
-    "processor": "Apple A17 Pro"
+    "processor": "A17 Pro",
+    "camera": "12 Mp back, 12 Mp Center Stage front",
+    "battery": "Up to 10 hours of web browsing",
+    "screen": "8.3\" Liquid Retina"
   },
   {
     "id": "apple-ipad-mini-a17-pro-128gb-starlight",
@@ -2412,7 +3267,7 @@
     ],
     "capacity": "128GB",
     "priceRegular": 499,
-    "priceDiscount": 459,
+    "priceDiscount": 439,
     "colorsAvailable": [
       "midnight",
       "starlight"
@@ -2423,15 +3278,30 @@
     ],
     "description": [
       {
-        "title": "Mighty mini",
+        "title": "Mega power, mini size",
         "text": [
-          "The most portable iPad, now with the A17 Pro chip."
+          "An 8.3-inch Liquid Retina display in a body you can hold with one hand."
+        ]
+      },
+      {
+        "title": "A17 Pro chip",
+        "text": [
+          "Console-level graphics, Apple Intelligence and Wi-Fi 6E in the smallest iPad."
+        ]
+      },
+      {
+        "title": "Pencil Pro ready",
+        "text": [
+          "Supports Apple Pencil Pro and has a USB-C port with up to 10 hours of battery."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
-    "processor": "Apple A17 Pro"
+    "processor": "A17 Pro",
+    "camera": "12 Mp back, 12 Mp Center Stage front",
+    "battery": "Up to 10 hours of web browsing",
+    "screen": "8.3\" Liquid Retina"
   },
   {
     "id": "apple-ipad-mini-a17-pro-256gb-midnight",
@@ -2445,7 +3315,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 549,
-    "priceDiscount": 509,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "starlight"
@@ -2456,15 +3326,30 @@
     ],
     "description": [
       {
-        "title": "Mighty mini",
+        "title": "Mega power, mini size",
         "text": [
-          "The most portable iPad, now with the A17 Pro chip."
+          "An 8.3-inch Liquid Retina display in a body you can hold with one hand."
+        ]
+      },
+      {
+        "title": "A17 Pro chip",
+        "text": [
+          "Console-level graphics, Apple Intelligence and Wi-Fi 6E in the smallest iPad."
+        ]
+      },
+      {
+        "title": "Pencil Pro ready",
+        "text": [
+          "Supports Apple Pencil Pro and has a USB-C port with up to 10 hours of battery."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
-    "processor": "Apple A17 Pro"
+    "processor": "A17 Pro",
+    "camera": "12 Mp back, 12 Mp Center Stage front",
+    "battery": "Up to 10 hours of web browsing",
+    "screen": "8.3\" Liquid Retina"
   },
   {
     "id": "apple-ipad-mini-a17-pro-256gb-starlight",
@@ -2478,7 +3363,7 @@
     ],
     "capacity": "256GB",
     "priceRegular": 549,
-    "priceDiscount": 509,
+    "priceDiscount": 479,
     "colorsAvailable": [
       "midnight",
       "starlight"
@@ -2489,15 +3374,30 @@
     ],
     "description": [
       {
-        "title": "Mighty mini",
+        "title": "Mega power, mini size",
         "text": [
-          "The most portable iPad, now with the A17 Pro chip."
+          "An 8.3-inch Liquid Retina display in a body you can hold with one hand."
+        ]
+      },
+      {
+        "title": "A17 Pro chip",
+        "text": [
+          "Console-level graphics, Apple Intelligence and Wi-Fi 6E in the smallest iPad."
+        ]
+      },
+      {
+        "title": "Pencil Pro ready",
+        "text": [
+          "Supports Apple Pencil Pro and has a USB-C port with up to 10 hours of battery."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
-    "processor": "Apple A17 Pro"
+    "processor": "A17 Pro",
+    "camera": "12 Mp back, 12 Mp Center Stage front",
+    "battery": "Up to 10 hours of web browsing",
+    "screen": "8.3\" Liquid Retina"
   },
   {
     "id": "apple-ipad-mini-a17-pro-512gb-midnight",
@@ -2511,7 +3411,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 699,
-    "priceDiscount": 639,
+    "priceDiscount": 619,
     "colorsAvailable": [
       "midnight",
       "starlight"
@@ -2522,15 +3422,30 @@
     ],
     "description": [
       {
-        "title": "Mighty mini",
+        "title": "Mega power, mini size",
         "text": [
-          "The most portable iPad, now with the A17 Pro chip."
+          "An 8.3-inch Liquid Retina display in a body you can hold with one hand."
+        ]
+      },
+      {
+        "title": "A17 Pro chip",
+        "text": [
+          "Console-level graphics, Apple Intelligence and Wi-Fi 6E in the smallest iPad."
+        ]
+      },
+      {
+        "title": "Pencil Pro ready",
+        "text": [
+          "Supports Apple Pencil Pro and has a USB-C port with up to 10 hours of battery."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
-    "processor": "Apple A17 Pro"
+    "processor": "A17 Pro",
+    "camera": "12 Mp back, 12 Mp Center Stage front",
+    "battery": "Up to 10 hours of web browsing",
+    "screen": "8.3\" Liquid Retina"
   },
   {
     "id": "apple-ipad-mini-a17-pro-512gb-starlight",
@@ -2544,7 +3459,7 @@
     ],
     "capacity": "512GB",
     "priceRegular": 699,
-    "priceDiscount": 639,
+    "priceDiscount": 619,
     "colorsAvailable": [
       "midnight",
       "starlight"
@@ -2555,14 +3470,29 @@
     ],
     "description": [
       {
-        "title": "Mighty mini",
+        "title": "Mega power, mini size",
         "text": [
-          "The most portable iPad, now with the A17 Pro chip."
+          "An 8.3-inch Liquid Retina display in a body you can hold with one hand."
+        ]
+      },
+      {
+        "title": "A17 Pro chip",
+        "text": [
+          "Console-level graphics, Apple Intelligence and Wi-Fi 6E in the smallest iPad."
+        ]
+      },
+      {
+        "title": "Pencil Pro ready",
+        "text": [
+          "Supports Apple Pencil Pro and has a USB-C port with up to 10 hours of battery."
         ]
       }
     ],
-    "year": 2025,
+    "year": 2024,
     "generated": true,
-    "processor": "Apple A17 Pro"
+    "processor": "A17 Pro",
+    "camera": "12 Mp back, 12 Mp Center Stage front",
+    "battery": "Up to 10 hours of web browsing",
+    "screen": "8.3\" Liquid Retina"
   }
 ]
