@@ -1,0 +1,159 @@
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  width: 100%;
+  flex-shrink: 0;
+  margin-top: auto;
+  border-top: 1px solid #e2e6e9;
+  background: #fff;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1136px;
+  min-height: 96px;
+  margin: 0 auto;
+  padding: 0;
+  gap: 24px;
+}
+
+.footer .brand-logo {
+  display: block;
+  width: 89px;
+  height: 32px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.footer a {
+  color: #89939a;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 64px;
+}
+
+.footer-links a,
+.footer-links span,
+.back-to-top {
+  color: #89939a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.footer-links a:hover,
+.back-to-top:hover {
+  color: #313237;
+}
+
+.footer a:hover {
+  color: #313237;
+}
+
+.back-to-top {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  white-space: nowrap;
+  gap: 16px;
+}
+
+.back-to-top-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #b4bdc4;
+  background: #fff;
+  color: #313237;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.back-to-top:hover .back-to-top-icon {
+  border-color: #313237;
+  background: #f4f5f6;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 640px) and (max-width: 1199px) {
+  .footer-inner {
+    padding-right: 32px;
+    padding-left: 32px;
+    gap: 20px;
+  }
+
+  .footer-links {
+    gap: 32px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 639px) {
+  .footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 258px;
+    padding: 32px 16px;
+    gap: 24px;
+  }
+
+  .footer-logo {
+    display: block;
+  }
+
+  .footer-links {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-flow: column nowrap;
+    gap: 12px;
+  }
+
+  .footer-links a,
+  .footer-links span {
+    font-size: 12px;
+  }
+
+  .back-to-top {
+    align-self: center;
+    gap: 16px;
+    font-size: 12px;
+  }
+
+  .back-to-top-icon {
+    width: 32px;
+    height: 32px;
+  }
+}

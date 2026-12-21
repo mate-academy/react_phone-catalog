@@ -1,1 +1,21 @@
-// not empty
+@use './styles/fonts';
+@use './styles/global';
+@use './styles/layout';
+@use './styles/typography';
+@use './styles/home';
+@use './styles/hero';
+@use './styles/products';
+@use './styles/product-options';
+@use './styles/product-details';
+@use './styles/suggested-products';
+@use './styles/cart';
+@use './styles/empty-states';
+@use './styles/breadcrumbs';
+@use './styles/catalog-filters';
+@use './styles/details-gallery';
+@use './styles/home-products';
+@use './styles/home-categories';
+@use './styles/responsive';
+@use './styles/catalog-products';
+@use './styles/pagination';
+@use './styles/interactive-states';

@@ -1,0 +1,60 @@
+
+/* =========================================
+   HOME CATEGORY CARDS
+========================================= */
+
+/* Wspólne ustawienia */
+
+.home .categories > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.home .category-card {
+  display: block;
+  min-width: 0;
+}
+
+.home .category-card__image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.home .category-card--phones .category-card__image {
+  background: #6D6474;
+}
+
+.home .category-card--tablets .category-card__image {
+  background: #808080;
+}
+
+.home .category-card--accessories .category-card__image {
+  background: #973D5F;
+}
+
+.home .category-card__image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  object-fit: contain;
+  object-position: left top;
+  transform: none;
+}
+
+.home .category-card h3 {
+  margin: 12px 0 4px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.home .category-card span {
+  display: block;
+  font-size: 12px;
+}

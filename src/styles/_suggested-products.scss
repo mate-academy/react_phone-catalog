@@ -1,0 +1,82 @@
+
+/* =========================================
+   SUGGESTED PRODUCTS
+========================================= */
+
+.suggested-products {
+  margin-top: 64px;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.suggested-products .products-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  overflow: hidden;
+  gap: 16px;
+}
+
+.suggested-products .product-card {
+  flex: 0 0 263px;
+  width: 263px;
+  min-width: 0;
+}
+
+.suggested-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.suggested-heading h2 {
+  margin: 0;
+}
+
+.suggested-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.suggested-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #b4bdc4;
+  background: #fff;
+  color: #313237;
+  font-size: 18px;
+}
+
+.suggested-controls button:hover {
+  border-color: #313237;
+  background: #f4f5f6;
+}
+
+.suggested-products-track {
+  width: 100%;
+  overflow: hidden auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.suggested-products-track::-webkit-scrollbar {
+  display: none;
+}
+
+.suggested-products-track .products-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  gap: 16px;
+}
+
+.suggested-products-track .product-card {
+  flex: 0 0 263px;
+  width: 263px;
+}

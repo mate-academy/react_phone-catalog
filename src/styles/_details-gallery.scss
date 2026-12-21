@@ -1,0 +1,73 @@
+
+/* =========================================
+   PRODUCT DETAILS GALLERY
+========================================= */
+
+.details-page .details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: start;
+  min-width: 0;
+  margin-top: 32px;
+  gap: 32px;
+}
+
+.details-page .gallery {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  grid-template-areas: "thumbnails photo";
+  align-items: start;
+  width: 100%;
+  min-width: 0;
+  gap: 16px;
+}
+
+.details-page .main-photo {
+  display: block;
+  grid-area: photo;
+  width: 100%;
+  height: 420px;
+  min-width: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+.details-page .gallery-thumbnails {
+  display: flex;
+  grid-area: thumbnails;
+  flex-direction: column;
+  align-items: center;
+  width: 64px;
+  min-width: 0;
+  gap: 8px;
+}
+
+.details-page .gallery-thumbnails button {
+  display: flex;
+  flex: 0 0 64px;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  padding: 4px;
+  border: 1px solid #e2e6e9;
+  background: #fff;
+  cursor: pointer;
+}
+
+.details-page .gallery-thumbnails button img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.details-page .gallery-thumbnails button.active,
+.details-page .gallery-thumbnails button:hover {
+  border-color: #313237;
+}
+
+.details-page .gallery-thumbnails button:focus-visible {
+  outline: 2px solid #313237;
+  outline-offset: 2px;
+}
