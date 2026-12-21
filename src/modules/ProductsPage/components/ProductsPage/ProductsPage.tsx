@@ -9,16 +9,25 @@ import { ProductList } from '../../../shared/components/ProductList';
 import { sortBy } from '../../../shared/utils/products';
 import { Sort, sortOptions } from '../../../shared/constants/SortOptions';
 import { Loader } from '../../../shared/components/Loader';
+import { perPageOptions } from '../../../shared/constants/PerPageOptions';
+import { Pagination } from '../Pagination';
 
 export const ProductsPage = ({ category }: { category: CategoryName }) => {
   const [searchParams, setSearchParams] = useSearchParams();
   const sort = (searchParams.get('sort') || 'age') as Sort;
-  // const perPage = searchParams.get('perPage') || null;
+  const perPage =
+    perPageOptions.find(opt => opt === searchParams.get('perPage')) ?? 'all';
 
   const [products, setProducts] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
   const [retryCount, setRetryCount] = useState(0);
+
+  const pageFromUrl = Number(searchParams.get('page') || 1);
+  const totalPages =
+    perPage === 'all' ? 1 : Math.max(1, Math.ceil(products.length / +perPage));
+  const currentPage = Math.min(Math.max(pageFromUrl, 1), totalPages);
+  const start = (currentPage - 1) * +perPage;
 
   useEffect(() => {
     setIsLoading(true);
@@ -41,6 +50,25 @@ export const ProductsPage = ({ category }: { category: CategoryName }) => {
     () => sortBy(products, sort),
     [products, sort],
   );
+  const visibleProducts = () => {
+    if (perPage === 'all') {
+      return sortedProducts;
+    } else {
+      return sortedProducts.slice(start, start + +perPage);
+    }
+  };
+
+  const handlePageChange = (page: number) => {
+    const params = new URLSearchParams(searchParams);
+
+    if (page <= 1) {
+      params.delete('page');
+    } else {
+      params.set('page', String(page));
+    }
+
+    setSearchParams(params);
+  };
 
   return (
     <div className={styles.category}>
@@ -99,6 +127,7 @@ export const ProductsPage = ({ category }: { category: CategoryName }) => {
                     const params = new URLSearchParams(searchParams);
 
                     params.set('sort', e.target.value);
+                    params.delete('page');
                     setSearchParams(params);
                   }}
                 >
@@ -126,16 +155,42 @@ export const ProductsPage = ({ category }: { category: CategoryName }) => {
                   className={styles.category__sortBySelect}
                   name="itemsOnPage"
                   id="itemsOnPage"
+                  value={perPage}
+                  onChange={e => {
+                    const params = new URLSearchParams(searchParams);
+
+                    if (e.target.value === 'all') {
+                      params.delete('perPage');
+                    } else {
+                      params.set('perPage', e.target.value);
+                    }
+
+                    params.delete('page');
+
+                    setSearchParams(params);
+                  }}
                 >
-                  <option value="16">16</option>
+                  {perPageOptions.map(option => (
+                    <option key={option} value={option}>
+                      {option}
+                    </option>
+                  ))}
                 </select>
               </div>
             </div>
 
-            <ProductList products={sortedProducts} />
+            <ProductList products={visibleProducts()} />
           </div>
 
-          <div className={styles.category__pagination}>1 2 3 4 5</div>
+          <div className={styles.category__pagination}>
+            {totalPages > 1 && (
+              <Pagination
+                totalPages={totalPages}
+                currentPage={currentPage}
+                onPageChange={handlePageChange}
+              />
+            )}
+          </div>
         </>
       )}
     </div>

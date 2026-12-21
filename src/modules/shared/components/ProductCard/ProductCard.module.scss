@@ -30,6 +30,7 @@
   &__title {
     @include title-font;
 
+    min-height: 58px;
     padding-top: 16px;
   }
 
