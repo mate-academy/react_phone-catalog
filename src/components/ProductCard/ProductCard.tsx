@@ -13,7 +13,7 @@ export const ProductCard = ({ product }: { product: Product }) => {
     product.images?.length
       ? product.images
       : [product.image || 'img/product-not-found.png']
-  ).map(src => `/${src.replace(/^\/+/, '')}`);
+  ).map(src => src.replace(/^\/+/, ''));
 
   const id = product.itemId || product.id;
   const price = Number(product.price);

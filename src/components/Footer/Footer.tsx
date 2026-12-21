@@ -1,10 +1,12 @@
 import './Footer.scss';
+import { Link } from 'react-router-dom';
+
 export const Footer = () => (
   <footer className="footer">
     <div className="footer-inner">
-      <a href="/" className="footer-logo" aria-label="NICE GADGETS home">
+      <Link to="/" className="footer-logo" aria-label="NICE GADGETS home">
         <img src="img/logo.svg" alt="NICE👌 GADGETS" className="brand-logo" />
-      </a>
+      </Link>
 
       <nav className="footer-links" aria-label="Footer navigation">
         <a
