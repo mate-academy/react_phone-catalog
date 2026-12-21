@@ -1,0 +1,80 @@
+import cn from 'classnames';
+import { Link } from 'react-router-dom';
+import { Product } from '../../types/Product';
+
+import styles from './ProductCard.module.scss';
+import favouritesIcon from '../../images/icons/favourites.svg';
+
+type Props = {
+  product: Product;
+  showDiscount: boolean;
+};
+
+export const ProductCard = ({ product, showDiscount }: Props) => {
+  const productLink = `/product/${product.itemId}`;
+
+  const specs = [
+    { name: 'Screen', value: product.screen },
+    { name: 'Capacity', value: product.capacity },
+    { name: 'RAM', value: product.ram },
+  ];
+
+  return (
+    <article className={styles.product}>
+      <Link to={productLink} className={styles.product__link}>
+        <img
+          className={styles.product__image}
+          src={product.image}
+          alt={product.name}
+        />
+      </Link>
+
+      <Link to={productLink} className={styles.product__title}>
+        {product.name}
+      </Link>
+
+      <div className={styles['product__price-container']}>
+        <p className={styles.product__price}>${product.price}</p>
+        {showDiscount && (
+          <p className={styles.product__fullprice}>${product.fullPrice}</p>
+        )}
+      </div>
+
+      <dl className={styles.product__specs}>
+        {specs.map(({ name, value }) => (
+          <div key={name} className={styles.product__spec}>
+            <dt className={styles['product__spec-name']}>{name}</dt>
+            <dd className={styles['product__spec-value']}>{value}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <div className={styles.product__buttons}>
+        <button
+          className={cn(
+            styles.product__button,
+            styles['product__button--cart'],
+          )}
+          type="button"
+        >
+          Add to cart
+        </button>
+
+        <button
+          className={cn(
+            styles.product__button,
+            styles['product__button--favorite'],
+          )}
+          type="button"
+          aria-label="Add to favorites"
+        >
+          <img
+            className={styles['product__button-icon']}
+            src={favouritesIcon}
+            alt=""
+          />
+        </button>
+      </div>
+    </article>
+  );
+};

@@ -1,0 +1,20 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.homePage {
+  @include page-grid;
+
+  &__name {
+    @include visually-hidden;
+  }
+
+  &__title {
+    @include h1;
+
+    grid-column: 1 / -1;
+  }
+
+  &__section {
+    grid-column: 1 / -1;
+  }
+}

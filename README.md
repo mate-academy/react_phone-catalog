@@ -1,6 +1,6 @@
 # React Product Catalog
 
-Implement the catalog with a shopping cart and favorites page according to one of the next designs:
+Додайте каталог із кошиком для покупок і сторінкою вибраного відповідно до одного з наступних дизайнів:
 
 - [Original](https://www.figma.com/file/T5ttF21UnT6RRmCQQaZc6L/Phone-catalog-(V2)-Original)
 - [Original Dark](https://www.figma.com/design/WMdJ24eHk4EkSr25mrt7Y2/Phone-catalog--V2--Original-Dark)
@@ -8,37 +8,37 @@ Implement the catalog with a shopping cart and favorites page according to one o
 - [Rounded Purple](https://www.figma.com/file/xMK2Dy0mfBbJJSNctmOuLW/Phone-catalog-(V2)-Rounded-Style-1?node-id=0%3A1)
 - [Rounded Orange](https://www.figma.com/file/7JTa0q8n3dTSAyMNaA0u8o/Phone-catalog-(V2)-Rounded-Style-3?node-id=0%3A1)
 
-You may also implement color theme switching!
+Ви також можете реалізувати перемикання тем кольорів!
 
-## If you work in a team
+## Якщо ви працюєте в команді
 
 Follow the [Work in a team guideline](https://github.com/mate-academy/react_task-guideline/blob/master/team-flow.md#how-to-work-in-a-team)
 
-## Project Setup from scratch
+## Налаштування проекту з нуля
 
-Follow the [Instruction](https://github.com/mate-academy/react_phone-catalog/blob/master/setup.md) to setup your project, add Eslint, Prettier, Husky and enable auto deploy.
+Дотримуйтеся [інструкцій](https://github.com/mate-academy/react_phone-catalog/blob/master/setup.md), щоб налаштувати свій проект, додати Eslint, Prettier, Husky та ввімкнути автоматичне розгортання.
 
 ## Data
 
-Use the data from `/public/api` and images from `/public/img` folders. You can reorganize them the way you like.
+Використовуйте дані з `/public/api` і зображення з `/public/img` папки. Ви можете реорганізувати їх так, як вам подобається.
 
 ## App
 
-1. Put components into the `src/components` folder.
-   - Each component should be a folder with `index.ts`, `ComponentName.tsx`, `ComponentName.module.scss` files.
-   - Use CSS modules.
-   - Keep `.module.scss` files together with their components.
-2. Advanced project structure:
-   - `src/modules` folder. Inside per page modules `HomePage`, `CartPage`, etc., and `shared` folder with shared content between modules.
-   - Inside each module its own `components` folder with the structure described above. And optionally other files/folders: `hooks`, `constants`, and so on.
-3. Add the sticky header with a logo, navigation, favorites, and cart.
-4. The footer with the link to the GitHub repo and `Back to top` button.
-   - The content should be limited to the same width as the page content;
-   - `Back to top` button should scroll to the top smoothly;
-5. Add `NotFoundPage` containing text `Page not found` for all the unknown URLs.
-6. All changes the hover effects should be smooth.
-7. Scale all image links by 10% on hover.
-8. Implement all form elements and icons according to the UI Kit.
+1. Помістіть компоненти в папку `src/components`.
+   - Кожен компонент має бути папкою з файлами `index.ts`, `ComponentName.tsx`, `ComponentName.module.scss`.
+   - Використовуйте модулі CSS.
+   - Зберігайте файли `.module.scss` разом із їхніми компонентами.
+2. Розширена структура проекту:
+   - папка `src/modules`. Всередині сторінкових модулів `HomePage`, `CartPage` тощо, а також `shared` папка зі спільним вмістом між модулями.
+   - Всередині кожного модуля своя власна папка `components` зі структурою, описаною вище. І за бажанням інші файли/папки: `hooks`, `constants` тощо.
+3. Додайте липкий заголовок із логотипом, навігацією, вибраним і кошиком.
+4. Нижній колонтитул із посиланням на сховище GitHub і кнопкою «Назад».
+   - Вміст має бути обмежений тією ж шириною, що й вміст сторінки;
+   - кнопка `Повернутися до початку` повинна плавно прокручуватися вгору;
+5. Додайте `NotFoundPage`, що містить текст `Page not found` для всіх невідомих URL-адрес.
+6. Усі зміни ефектів наведення мають бути плавними.
+7. Масштабуйте всі посилання на зображення на 10% при наведенні.
+8. Реалізуйте всі елементи форми та піктограми відповідно до UI Kit.
 
 ## Home page
 
@@ -46,15 +46,15 @@ Implement Home page at available at `/`.
 
 1. `<h1>Product Catalog</h1>` should be visually hidden.
 2. `PicturesSlider`:
-   - Find your own images to personalize the App;
-   - Change pictures automatically every 5 seconds;
-   - The next buttons should show the first image after the last one;
-   - Dashes at the bottom should allow choosing an exact picture.
+   - Знайдіть власні зображення, щоб персоналізувати програму;
+   - Автоматична зміна картинок кожні 5 секунд;
+   - Наступні кнопки мають відображати перше зображення після останнього;
+   - Риски внизу повинні дозволяти вибрати точне зображення.
 3. `ProductsSlider` for the `Hot prices` block:
-   - The products with a discount starting from the biggest absolute value;
-   - `<` and `>` buttons should scroll products.
-4. `Shop by category` block with links to `/phones`, `/tablets`, and `/accessories`.
-5. Add Brand new block using ProductsSlider with products that are the newest according to the year field.
+   - товари зі знижкою від найбільшої абсолютної вартості;
+   - Кнопки `<` і `>` мають прокручувати продукти.
+4. Блок «Покупки за категоріями» з посиланнями на «/phones», «/tablets» і «/accessories».
+5. Додайте абсолютно новий блок за допомогою ProductsSlider із найновішими продуктами відповідно до поля року.
 
 ## Product pages
 
