@@ -39,6 +39,12 @@ type Shop = {
 
 const Context = createContext<Shop | null>(null);
 
+const getProductKey = (product: Product) =>
+  String(product.itemId ?? product.id);
+
+const matchesProductId = (product: Product, id: Product['id']) =>
+  product.id === id || product.itemId === String(id);
+
 export const ShopProvider = ({ children }: { children: React.ReactNode }) => {
   const [cart, setCart] = useState<CartLine[]>(() =>
     JSON.parse(localStorage.getItem('phone-cart') || '[]'),
@@ -63,18 +69,22 @@ export const ShopProvider = ({ children }: { children: React.ReactNode }) => {
 
       addCart: (product: Product) =>
         setCart(current =>
-          current.some(item => item.product.id === product.id)
+          current.some(
+            item => getProductKey(item.product) === getProductKey(product),
+          )
             ? current
             : [...current, { product, quantity: 1 }],
         ),
 
       removeCart: (id: Product['id']) =>
-        setCart(current => current.filter(item => item.product.id !== id)),
+        setCart(current =>
+          current.filter(item => !matchesProductId(item.product, id)),
+        ),
 
       changeQty: (id: Product['id'], quantity: number) =>
         setCart(current =>
           current.map(item =>
-            item.product.id === id
+            matchesProductId(item.product, id)
               ? {
                   ...item,
                   quantity: Math.max(1, quantity),
@@ -85,8 +95,12 @@ export const ShopProvider = ({ children }: { children: React.ReactNode }) => {
 
       toggleFavorite: (product: Product) =>
         setFavorites(current =>
-          current.some(item => item.id === product.id)
-            ? current.filter(item => item.id !== product.id)
+          current.some(
+            item => getProductKey(item) === getProductKey(product),
+          )
+            ? current.filter(
+                item => getProductKey(item) !== getProductKey(product),
+              )
             : [...current, product],
         ),
 

@@ -38,6 +38,29 @@ const colorValues: Record<string, string> = {
   yellow: '#f1d45b',
 };
 
+const getSuggestedProducts = (
+  products: Product[],
+  currentProductId: string,
+): Product[] => {
+  const available = products.filter(
+    item =>
+      String(item.id) !== currentProductId &&
+      String(item.itemId ?? '') !== currentProductId,
+  );
+
+  const shuffled = [...available];
+
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  return shuffled.slice(0, 12);
+};
+
+
+
 export const Details = () => {
   const { productId = '' } = useParams();
 
@@ -55,6 +78,8 @@ export const Details = () => {
   const [canScrollSuggestedRight, setCanScrollSuggestedRight] = useState(false);
 
   const { cart, favorites, addCart, toggleFavorite } = useShop();
+
+  const [suggestedProducts, setSuggestedProducts] = useState<Product[]>([]);
 
   useEffect(() => {
     const track = suggestedRef.current;
@@ -79,7 +104,7 @@ export const Details = () => {
       track.removeEventListener('scroll', updateScrollButtons);
       window.removeEventListener('resize', updateScrollButtons);
     };
-  }, [products.length, productId, loading]);
+  }, [suggestedProducts.length, productId, loading]);
 
   useEffect(() => {
     setLoading(true);
@@ -94,7 +119,12 @@ export const Details = () => {
       .then(([allProducts, ...categories]) => {
         const all = categories.flat();
 
-        setProducts(allProducts.map(normalizeProduct));
+        const normalizedProducts = allProducts.map(normalizeProduct);
+
+        setProducts(normalizedProducts);
+        setSuggestedProducts(
+          getSuggestedProducts(normalizedProducts, productId),
+        );
         setAllDetails(all);
 
         const found = all.find(item => item.id === productId);
@@ -113,12 +143,20 @@ export const Details = () => {
     item => String(item.itemId || item.id) === productId,
   );
 
+  const productKey = product
+    ? String(product.itemId ?? product.id)
+    : '';
+
   const isAdded = product
-    ? cart.some(item => item.product.id === product.id)
+    ? cart.some(
+        item => String(item.product.itemId ?? item.product.id) === productKey,
+      )
     : false;
 
   const isFavorite = product
-    ? favorites.some(item => item.id === product.id)
+    ? favorites.some(
+        item => String(item.itemId ?? item.id) === productKey,
+      )
     : false;
 
   const selectVariant = (color: string, capacity: string) => {
@@ -391,11 +429,7 @@ export const Details = () => {
         </div>
 
         <div className="suggested-products-track" ref={suggestedRef}>
-          <ProductsList
-            products={products
-              .filter(item => item.id !== product?.id)
-              .slice(0, 20)}
-          />
+          <ProductsList products={suggestedProducts} />
         </div>
       </section>
     </main>

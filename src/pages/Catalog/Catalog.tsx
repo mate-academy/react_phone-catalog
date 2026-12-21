@@ -23,8 +23,14 @@ export const Catalog = ({ type }: Props) => {
     setLoading(true);
     setError(false);
 
-    load<RawProduct[]>(`api/${type}.json`)
-      .then(data => setAll(data.map(normalizeProduct)))
+    load<RawProduct[]>('api/products.json')
+      .then(data => {
+        const products = data
+          .map(normalizeProduct)
+          .filter(product => product.category === type);
+
+        setAll(products);
+      })
       .catch(() => setError(true))
       .finally(() => setLoading(false));
   }, [type]);
