@@ -40,7 +40,7 @@ export const Cart = () => {
                   ×
                 </button>
 
-                <img src={`/${product.image}`} alt={product.name} />
+                <img src={product.image} alt={product.name} />
 
                 <b>{product.name}</b>
 

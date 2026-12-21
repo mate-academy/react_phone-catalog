@@ -195,7 +195,7 @@ export const Details = () => {
         <div className="gallery">
           <img
             className="main-photo"
-            src={`/${images[pic]}`}
+            src={images[pic]}
             alt={productName}
           />
 
@@ -208,7 +208,7 @@ export const Details = () => {
                 aria-label={`Show product image ${index + 1}`}
               >
                 <img
-                  src={`/${image}`}
+                  src={image}
                   alt={`${productName} view ${index + 1}`}
                 />
               </button>
