@@ -193,11 +193,7 @@ export const Details = () => {
 
       <div className="details">
         <div className="gallery">
-          <img
-            className="main-photo"
-            src={images[pic]}
-            alt={productName}
-          />
+          <img className="main-photo" src={images[pic]} alt={productName} />
 
           <div className="gallery-thumbnails">
             {images.map((image: string, index: number) => (
@@ -207,10 +203,7 @@ export const Details = () => {
                 onClick={() => setPic(index)}
                 aria-label={`Show product image ${index + 1}`}
               >
-                <img
-                  src={image}
-                  alt={`${productName} view ${index + 1}`}
-                />
+                <img src={image} alt={`${productName} view ${index + 1}`} />
               </button>
             ))}
           </div>
