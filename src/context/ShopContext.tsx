@@ -95,9 +95,7 @@ export const ShopProvider = ({ children }: { children: React.ReactNode }) => {
 
       toggleFavorite: (product: Product) =>
         setFavorites(current =>
-          current.some(
-            item => getProductKey(item) === getProductKey(product),
-          )
+          current.some(item => getProductKey(item) === getProductKey(product))
             ? current.filter(
                 item => getProductKey(item) !== getProductKey(product),
               )

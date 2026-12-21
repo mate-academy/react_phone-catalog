@@ -59,8 +59,6 @@ const getSuggestedProducts = (
   return shuffled.slice(0, 12);
 };
 
-
-
 export const Details = () => {
   const { productId = '' } = useParams();
 
@@ -143,9 +141,7 @@ export const Details = () => {
     item => String(item.itemId || item.id) === productId,
   );
 
-  const productKey = product
-    ? String(product.itemId ?? product.id)
-    : '';
+  const productKey = product ? String(product.itemId ?? product.id) : '';
 
   const isAdded = product
     ? cart.some(
@@ -154,9 +150,7 @@ export const Details = () => {
     : false;
 
   const isFavorite = product
-    ? favorites.some(
-        item => String(item.itemId ?? item.id) === productKey,
-      )
+    ? favorites.some(item => String(item.itemId ?? item.id) === productKey)
     : false;
 
   const selectVariant = (color: string, capacity: string) => {
