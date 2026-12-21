@@ -189,11 +189,7 @@ export const Header = () => {
           aria-label="NICE GADGETS home"
           onClick={closeMenu}
         >
-          <img
-            src="img/logo.svg"
-            alt="NICE👌 GADGETS"
-            className="brand-logo"
-          />
+          <img src="img/logo.svg" alt="NICE👌 GADGETS" className="brand-logo" />
         </NavLink>
 
         <nav className="desktop-nav" aria-label="Main navigation">
