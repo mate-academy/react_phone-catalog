@@ -14,6 +14,12 @@ module.exports = {
   ],
   overrides: [
     {
+      files: ['**/*.test.ts', '**/*.test.tsx', 'src/test/**'],
+      rules: {
+        'import/no-extraneous-dependencies': ['off'],
+      },
+    },
+    {
       'files': ['**/*.spec.jsx'],
       'rules': {
         'react/jsx-filename-extension': ['off'],
@@ -99,7 +105,7 @@ module.exports = {
       },
     ],
   },
-  ignorePatterns: ['dist', '.eslintrc.cjs', 'vite.config.ts', 'src/vite-env.d.ts', 'cypress'],
+  ignorePatterns: ['dist', '.eslintrc.cjs', 'vite.config.ts', 'src/vite-env.d.ts', 'cypress', 'e2e', 'playwright.config.ts'],
   settings: {
     react: {
       version: 'detect',

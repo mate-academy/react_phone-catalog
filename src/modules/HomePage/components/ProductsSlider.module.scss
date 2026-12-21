@@ -1,91 +1,88 @@
-.sliderSection {
-  width: 100%;
-  max-width: 100%;
-  min-width: 0;
-}
-
 .header {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
   margin-bottom: 24px;
-  min-width: 0;
 }
 
 .header h2 {
   margin: 0;
-  font-size: 32px;
-  line-height: 41px;
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: var(--color-muted);
+}
+
+.side {
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .buttons {
   display: flex;
-  gap: 16px;
+  gap: 8px;
 }
 
 .buttons button {
   display: grid;
   place-items: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--color-icons);
-  border-radius: 0;
-  background: var(--color-white);
-  padding: 0;
-  color: var(--color-primary);
-  cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-bg-alt);
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    opacity var(--dur-fast) var(--ease);
 }
 
 .buttons button:disabled {
-  border-color: var(--color-elements);
-  color: var(--color-icons);
+  opacity: 0.35;
   cursor: not-allowed;
-  opacity: 0.55;
 }
 
-.buttons button:not(:disabled):hover {
-  border-color: var(--color-primary);
-  background: var(--color-hover);
+.buttons button:hover:not(:disabled) {
+  background: var(--color-line-soft);
 }
 
 .list {
-  display: flex;
-  gap: 16px;
-  width: 100%;
-  padding-bottom: 4px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(260px, 280px);
+  gap: 20px;
+  margin: 0 calc(var(--page-padding) * -1);
+  padding: 8px var(--page-padding) 24px;
+  list-style: none;
   overflow-x: auto;
-  scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--page-padding);
   scrollbar-width: none;
-  max-width: 100%;
-  min-width: 0;
-}
-
-.item {
-  min-width: 0;
-  flex: 0 0 calc((100% - 48px) / 4);
-  scroll-snap-align: start;
-}
-
-@media (max-width: 900px) {
-  .item {
-    flex-basis: calc((100% - 32px) / 3);
-  }
-}
-
-@media (max-width: 640px) {
-  .header h2 {
-    font-size: 24px;
-    line-height: 31px;
-  }
-
-  .item {
-    flex-basis: min(272px, 82vw);
-  }
 }
 
 .list::-webkit-scrollbar {
   display: none;
+}
+
+.item {
+  scroll-snap-align: start;
+}
+
+@media (max-width: 734px) {
+  .all {
+    display: none;
+  }
+
+  .buttons {
+    display: none;
+  }
+
+  .list {
+    grid-auto-columns: 74%;
+    gap: 12px;
+  }
 }

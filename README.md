@@ -141,3 +141,13 @@ Show `input:search` in the header when a page contains a `ProductList` to search
 1. Save the `Search` value in the URL as a `?query=value` to apply on page load.
 2. Show `There are no phones/tablets/accessories/products matching the query` instead of `ProductList` when needed.
 3. Add `debounce` to the search field.
+
+## Portfolio redesign notes
+
+- Design: light, Apple-inspired minimalism (own brand "Nice Gadgets"), design tokens in `src/App.scss`.
+- Animations: [`motion`](https://motion.dev) (page transitions, cart drawer, carousel, list reveals); all of it respects `prefers-reduced-motion`.
+- Catalog: the 2025 lineup (iPhone 17 family and Air, MacBook Air/Pro, iMac and Mac mini, iPad Pro / Air / mini, Watch Series 11 / Ultra 3 / SE 3, AirPods) in `public/api/*.json`, grouped by model on listing pages. Prices are demo prices close to Apple's US list prices; "Hot prices" discounts are made up for the demo.
+- Bag: slide-in drawer, full bag page, demo promo codes (`WELCOME10`, `PORTFOLIO15`) and a demo checkout. Nothing is sent anywhere and no payment is processed.
+- Tests: `npm run test:unit` (Vitest), `npm run test:e2e` (Playwright, 375 / 768 / 1440).
+- Disclaimer: demo store, not affiliated with Apple Inc. Product names and any product photos belong to their respective owners.
+- Photos: `public/img/photos/*` are official press images from [Apple Newsroom](https://www.apple.com/newsroom/) (© Apple Inc.), used here only for a non-commercial portfolio demo. Other new models still use neutral placeholder illustrations from `public/img/new/`.

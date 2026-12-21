@@ -1,4 +1,11 @@
-import { createContext, useContext, useEffect, useState } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+} from 'react';
 import type { PropsWithChildren } from 'react';
 
 interface FavoritesContextValue {
@@ -9,43 +16,69 @@ interface FavoritesContextValue {
 }
 
 const FavoritesContext = createContext<FavoritesContextValue | null>(null);
-const storageKey = 'phone_catalog_favorites';
+const storageKey = 'nice_gadgets_favorites';
 
-function readFavorites(): string[] {
-  if (typeof window === 'undefined') {
-    return [];
-  }
-
+function parseFavorites(raw: string | null): string[] {
   try {
-    const saved = window.localStorage.getItem(storageKey);
+    const parsed: unknown = raw ? JSON.parse(raw) : [];
 
-    return saved ? JSON.parse(saved) : [];
+    return Array.isArray(parsed)
+      ? parsed.filter((id): id is string => typeof id === 'string')
+      : [];
   } catch {
     return [];
   }
 }
 
 export const FavoritesProvider = ({ children }: PropsWithChildren) => {
-  const [favorites, setFavorites] = useState<string[]>(() => readFavorites());
+  const [favorites, setFavorites] = useState<string[]>(() => {
+    try {
+      return parseFavorites(window.localStorage.getItem(storageKey));
+    } catch {
+      return [];
+    }
+  });
 
   useEffect(() => {
-    window.localStorage.setItem(storageKey, JSON.stringify(favorites));
+    try {
+      window.localStorage.setItem(storageKey, JSON.stringify(favorites));
+    } catch {
+      // ignore unavailable storage
+    }
   }, [favorites]);
 
-  const toggleFavorite = (id: string) => {
+  useEffect(() => {
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === storageKey) {
+        setFavorites(parseFavorites(event.newValue));
+      }
+    };
+
+    window.addEventListener('storage', onStorage);
+
+    return () => window.removeEventListener('storage', onStorage);
+  }, []);
+
+  const toggleFavorite = useCallback((id: string) => {
     setFavorites(current =>
       current.includes(id)
         ? current.filter(value => value !== id)
         : [...current, id],
     );
-  };
+  }, []);
 
-  const isFavorite = (id: string) => favorites.includes(id);
+  const value = useMemo(
+    () => ({
+      favorites,
+      toggleFavorite,
+      isFavorite: (id: string) => favorites.includes(id),
+      count: favorites.length,
+    }),
+    [favorites, toggleFavorite],
+  );
 
   return (
-    <FavoritesContext.Provider
-      value={{ favorites, toggleFavorite, isFavorite, count: favorites.length }}
-    >
+    <FavoritesContext.Provider value={value}>
       {children}
     </FavoritesContext.Provider>
   );

@@ -1,234 +1,150 @@
 .header {
   position: sticky;
   top: 0;
-  z-index: 10;
-  background: var(--color-white);
-  border-bottom: 1px solid var(--color-elements);
+  z-index: 100;
+  height: var(--header-height);
+  border-bottom: 1px solid var(--color-line-soft);
+  background: var(--color-glass);
+  backdrop-filter: saturate(180%) blur(20px);
 }
 
-.container {
-  display: grid;
-  grid-template-columns: 178px minmax(0, 1fr) auto;
+.bar {
+  display: flex;
   align-items: center;
-  gap: 0;
-  max-width: none;
-  width: 100%;
-  margin: 0 auto;
-  min-height: 64px;
-  padding: 0;
+  justify-content: space-between;
+  gap: 16px;
+  height: 100%;
 }
 
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 64px;
-  padding-inline: 24px;
+  gap: 10px;
+  font-size: var(--fs-md);
   font-weight: 700;
-  color: var(--color-primary);
-  text-decoration: none;
+  letter-spacing: -0.02em;
   white-space: nowrap;
 }
 
-.logo::before {
-  content: "";
-  width: 22px;
-  height: 22px;
-  border-radius: 5px;
-  background: linear-gradient(135deg, #4219d0 0 48%, #f4ba47 48% 100%);
+.mark {
+  flex-shrink: 0;
+  transition: transform var(--dur) var(--ease-out);
 }
 
-.navigation {
+.nav {
   display: flex;
-  gap: 0;
   align-items: center;
-  justify-content: flex-start;
-  min-width: 0;
-  height: 64px;
+  gap: 4px;
 }
 
-.navigation a {
+.link {
   position: relative;
-  display: inline-flex;
-  align-items: center;
-  height: 64px;
-  padding-inline: 20px;
-  color: var(--color-secondary);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-decoration: none;
-  text-transform: uppercase;
-  white-space: nowrap;
-  transition: color 0.2s ease;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+  transition:
+    color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
 }
 
-.navigation a:hover {
-  color: var(--color-primary);
+.link:hover {
+  color: var(--color-text);
+  background: var(--color-hover-bg);
 }
 
-.navigation a:hover::after {
-  position: absolute;
-  right: 20px;
-  bottom: 0;
-  left: 20px;
-  height: 3px;
-  background: var(--color-primary);
-  content: "";
-}
-
-.menuButton {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  justify-self: end;
-  width: 64px;
-  height: 64px;
-  border: 0;
-  border-left: 1px solid var(--color-elements);
-  border-radius: 0;
-  background: var(--color-white);
-  color: var(--color-primary);
-  cursor: pointer;
+.linkActive {
+  color: var(--color-text);
+  font-weight: 600;
 }
 
 .actions {
   display: flex;
   align-items: center;
-  gap: 0;
-  justify-content: flex-end;
-  min-width: 0;
-  transition: transform 0.28s ease;
-  will-change: transform;
+  gap: 2px;
 }
 
-.actionsWithFocusedSearch {
-  transform: none;
-}
-
-.search {
-  height: 64px;
-  width: 280px;
-  border: 0;
-  border-left: 1px solid var(--color-elements);
-  padding: 0 24px;
-  outline: none;
-  color: var(--color-primary);
-  transition: border-color 0.2s ease;
-}
-
-.search:focus {
-  border-color: var(--color-primary);
-  width: 280px;
-}
-
-.navButton {
+.iconButton {
   position: relative;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  width: 64px;
-  height: 64px;
-  border: none;
-  border-left: 1px solid var(--color-elements);
-  border-radius: 0;
-  background: var(--color-white);
-  cursor: pointer;
-  color: var(--color-primary);
-  padding: 0;
-  transition: background-color 0.2s ease;
-}
-
-.navButton::after {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 3px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
   background: transparent;
-  content: "";
+  color: var(--color-text);
+  transition: background-color var(--dur-fast) var(--ease);
 }
 
-.navButton:hover {
-  background: var(--color-hover);
-}
-
-.navButtonActive::after {
-  background: var(--color-primary);
-}
-
-.navButton:active {
-  transform: none;
-}
-
-.actionIcon {
-  display: block;
-  width: 16px;
-  height: 16px;
-  object-fit: contain;
+.iconButton:hover {
+  background: var(--color-hover-bg);
 }
 
 .badge {
   position: absolute;
-  top: 16px;
-  left: 36px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  top: 3px;
+  right: 1px;
   min-width: 18px;
   height: 18px;
-  border-radius: 50%;
-  background: #eb5757;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: var(--color-action);
   color: var(--color-white);
-  text-align: center;
-  font-weight: 700;
-  font-size: 12px;
+  font-size: var(--fs-2xs);
+  font-weight: 600;
   line-height: 18px;
-  padding: 0 3px;
+  text-align: center;
 }
 
-@media (max-width: 980px) {
-  .container {
-    grid-template-columns: 1fr auto auto;
-    min-height: 0;
+.menuButton {
+  display: none;
+}
+
+.sheet {
+  position: fixed;
+  inset: var(--header-height) 0 0;
+  z-index: 99;
+  padding: 24px var(--page-padding);
+  background: var(--color-surface);
+  overflow-y: auto;
+}
+
+.sheetNav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sheetNav a {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-line-soft);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 860px) {
+  .nav {
+    display: none;
   }
 
   .menuButton {
-    display: inline-flex;
+    display: grid;
+  }
+}
+
+@media (max-width: 420px) {
+  .bar {
+    gap: 8px;
   }
 
-  .navigation {
-    display: none;
-    grid-column: 1 / -1;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: flex-start;
-    gap: 0;
-    padding: 8px 16px;
-    border-top: 1px solid var(--color-elements);
-  }
-
-  .navigationOpen {
-    display: flex;
-  }
-
-  .navigation a {
-    height: 48px;
-    padding: 0;
+  .iconButton {
+    width: 36px;
+    height: 36px;
   }
 
   .actions {
-    grid-column: auto;
-    width: auto;
-    justify-content: flex-end;
-  }
-
-  .search {
-    grid-column: 1 / -1;
-    width: min(100%, 280px);
-  }
-
-  .search:focus {
-    width: min(100%, 320px);
+    gap: 0;
   }
 }

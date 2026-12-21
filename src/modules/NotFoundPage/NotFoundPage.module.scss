@@ -1,25 +1,27 @@
 .page {
   display: grid;
-  gap: 1rem;
   justify-items: center;
-  padding: 3rem 1rem;
+  gap: 12px;
+  padding-block: 96px;
   text-align: center;
 }
 
-.page img {
-  width: min(100%, 420px);
+.page h1 {
+  margin: 0;
+  font-size: var(--fs-3xl);
 }
 
-.homeLink {
-  display: inline-block;
-  border: 1px solid #cbd5e1;
-  border-radius: 999px;
-  padding: 0.75rem 1.25rem;
-  color: #1a1a1a;
-  text-decoration: none;
-  background: #fff;
+.page p {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+  font-size: var(--fs-lg);
 }
 
-.homeLink:hover {
-  background: #f8fafc;
+.page .code {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: var(--fs-display);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
 }

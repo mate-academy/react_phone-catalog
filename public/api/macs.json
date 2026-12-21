@@ -1,0 +1,2633 @@
+[
+  {
+    "id": "apple-macbook-air-13-m4-512gb-skyblue",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 512GB Sky Blue",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 919,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "skyblue",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/skyblue.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-512gb-midnight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 512GB Midnight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 919,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "midnight",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/midnight.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-512gb-starlight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 512GB Starlight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 919,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "starlight",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/starlight.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-512gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 512GB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 999,
+    "priceDiscount": 919,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-1tb-skyblue",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 1TB Sky Blue",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1149,
+    "priceDiscount": 1059,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "skyblue",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/skyblue.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-1tb-midnight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 1TB Midnight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1149,
+    "priceDiscount": 1059,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "midnight",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/midnight.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-1tb-starlight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 1TB Starlight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1149,
+    "priceDiscount": 1059,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "starlight",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/starlight.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-1tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 1TB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1149,
+    "priceDiscount": 1059,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-2tb-skyblue",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 2TB Sky Blue",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1449,
+    "priceDiscount": 1329,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "skyblue",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/skyblue.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-2tb-midnight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 2TB Midnight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1449,
+    "priceDiscount": 1329,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "midnight",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/midnight.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-2tb-starlight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 2TB Starlight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1449,
+    "priceDiscount": 1329,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "starlight",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/starlight.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m4-2tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-13-m4",
+    "name": "Apple MacBook Air 13\" (M4) 2TB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1449,
+    "priceDiscount": 1329,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-air-13-m5/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Supercharged by M4",
+        "text": [
+          "Fanless, silent and light, with all-day battery life."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "13.6\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-512gb-skyblue",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 512GB Sky Blue",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1199,
+    "priceDiscount": 1099,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "skyblue",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/skyblue.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-512gb-midnight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 512GB Midnight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1199,
+    "priceDiscount": 1099,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "midnight",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/midnight.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-512gb-starlight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 512GB Starlight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1199,
+    "priceDiscount": 1099,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "starlight",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/starlight.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-512gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 512GB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1199,
+    "priceDiscount": 1099,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-1tb-skyblue",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 1TB Sky Blue",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1349,
+    "priceDiscount": 1239,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "skyblue",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/skyblue.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-1tb-midnight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 1TB Midnight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1349,
+    "priceDiscount": 1239,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "midnight",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/midnight.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-1tb-starlight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 1TB Starlight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1349,
+    "priceDiscount": 1239,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "starlight",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/starlight.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-1tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 1TB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1349,
+    "priceDiscount": 1239,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-2tb-skyblue",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 2TB Sky Blue",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1699,
+    "priceDiscount": 1559,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "skyblue",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/skyblue.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-2tb-midnight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 2TB Midnight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1699,
+    "priceDiscount": 1559,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "midnight",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/midnight.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-2tb-starlight",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 2TB Starlight",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1699,
+    "priceDiscount": 1559,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "starlight",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/starlight.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-15-m4-2tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-air-15-m4",
+    "name": "Apple MacBook Air 15\" (M4) 2TB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 1699,
+    "priceDiscount": 1559,
+    "colorsAvailable": [
+      "skyblue",
+      "midnight",
+      "starlight",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-air-15-m5/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Room to work",
+        "text": [
+          "A 15.3-inch display in a body just 11.5 mm thin."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "15.3\" Liquid Retina",
+    "processor": "Apple M4",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-14-m5-512gb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-14-m5",
+    "name": "Apple MacBook Pro 14\" (M5) 512GB Space Black",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1599,
+    "priceDiscount": 1599,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-14-m6/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Pro, now with M5",
+        "text": [
+          "A ProMotion XDR display and ports for everything."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "14.2\" Liquid Retina XDR",
+    "processor": "Apple M5",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-14-m5-512gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-14-m5",
+    "name": "Apple MacBook Pro 14\" (M5) 512GB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1599,
+    "priceDiscount": 1599,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-14-m6/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Pro, now with M5",
+        "text": [
+          "A ProMotion XDR display and ports for everything."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "14.2\" Liquid Retina XDR",
+    "processor": "Apple M5",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-14-m5-1tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-14-m5",
+    "name": "Apple MacBook Pro 14\" (M5) 1TB Space Black",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-14-m6/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Pro, now with M5",
+        "text": [
+          "A ProMotion XDR display and ports for everything."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "14.2\" Liquid Retina XDR",
+    "processor": "Apple M5",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-14-m5-1tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-14-m5",
+    "name": "Apple MacBook Pro 14\" (M5) 1TB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-14-m6/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Pro, now with M5",
+        "text": [
+          "A ProMotion XDR display and ports for everything."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "14.2\" Liquid Retina XDR",
+    "processor": "Apple M5",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-14-m5-2tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-14-m5",
+    "name": "Apple MacBook Pro 14\" (M5) 2TB Space Black",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 2099,
+    "priceDiscount": 2099,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-14-m6/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Pro, now with M5",
+        "text": [
+          "A ProMotion XDR display and ports for everything."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "14.2\" Liquid Retina XDR",
+    "processor": "Apple M5",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-14-m5-2tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-14-m5",
+    "name": "Apple MacBook Pro 14\" (M5) 2TB Silver",
+    "capacityAvailable": [
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 2099,
+    "priceDiscount": 2099,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-14-m6/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Pro, now with M5",
+        "text": [
+          "A ProMotion XDR display and ports for everything."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "14.2\" Liquid Retina XDR",
+    "processor": "Apple M5",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-pro-1tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-pro",
+    "name": "Apple MacBook Pro 16\" (M4 Pro) 1TB Space Black",
+    "capacityAvailable": [
+      "1TB",
+      "2TB",
+      "4TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 2499,
+    "priceDiscount": 2499,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-pro/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Workstation, in your bag",
+        "text": [
+          "The biggest MacBook Pro display with M4 Pro."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Pro",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-pro-1tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-pro",
+    "name": "Apple MacBook Pro 16\" (M4 Pro) 1TB Silver",
+    "capacityAvailable": [
+      "1TB",
+      "2TB",
+      "4TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 2499,
+    "priceDiscount": 2499,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-pro/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Workstation, in your bag",
+        "text": [
+          "The biggest MacBook Pro display with M4 Pro."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Pro",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-pro-2tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-pro",
+    "name": "Apple MacBook Pro 16\" (M4 Pro) 2TB Space Black",
+    "capacityAvailable": [
+      "1TB",
+      "2TB",
+      "4TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 2849,
+    "priceDiscount": 2849,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-pro/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Workstation, in your bag",
+        "text": [
+          "The biggest MacBook Pro display with M4 Pro."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Pro",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-pro-2tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-pro",
+    "name": "Apple MacBook Pro 16\" (M4 Pro) 2TB Silver",
+    "capacityAvailable": [
+      "1TB",
+      "2TB",
+      "4TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 2849,
+    "priceDiscount": 2849,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-pro/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Workstation, in your bag",
+        "text": [
+          "The biggest MacBook Pro display with M4 Pro."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Pro",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-pro-4tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-pro",
+    "name": "Apple MacBook Pro 16\" (M4 Pro) 4TB Space Black",
+    "capacityAvailable": [
+      "1TB",
+      "2TB",
+      "4TB"
+    ],
+    "capacity": "4TB",
+    "priceRegular": 3499,
+    "priceDiscount": 3499,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-pro/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Workstation, in your bag",
+        "text": [
+          "The biggest MacBook Pro display with M4 Pro."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Pro",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-pro-4tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-pro",
+    "name": "Apple MacBook Pro 16\" (M4 Pro) 4TB Silver",
+    "capacityAvailable": [
+      "1TB",
+      "2TB",
+      "4TB"
+    ],
+    "capacity": "4TB",
+    "priceRegular": 3499,
+    "priceDiscount": 3499,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-pro/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Workstation, in your bag",
+        "text": [
+          "The biggest MacBook Pro display with M4 Pro."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Pro",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-max-2tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-max",
+    "name": "Apple MacBook Pro 16\" (M4 Max) 2TB Space Black",
+    "capacityAvailable": [
+      "2TB",
+      "4TB",
+      "8TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 3499,
+    "priceDiscount": 3499,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-max/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Maximum performance",
+        "text": [
+          "M4 Max for the most demanding pro workflows."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Max",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-max-2tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-max",
+    "name": "Apple MacBook Pro 16\" (M4 Max) 2TB Silver",
+    "capacityAvailable": [
+      "2TB",
+      "4TB",
+      "8TB"
+    ],
+    "capacity": "2TB",
+    "priceRegular": 3499,
+    "priceDiscount": 3499,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-max/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Maximum performance",
+        "text": [
+          "M4 Max for the most demanding pro workflows."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Max",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-max-4tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-max",
+    "name": "Apple MacBook Pro 16\" (M4 Max) 4TB Space Black",
+    "capacityAvailable": [
+      "2TB",
+      "4TB",
+      "8TB"
+    ],
+    "capacity": "4TB",
+    "priceRegular": 4199,
+    "priceDiscount": 4199,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-max/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Maximum performance",
+        "text": [
+          "M4 Max for the most demanding pro workflows."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Max",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-max-4tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-max",
+    "name": "Apple MacBook Pro 16\" (M4 Max) 4TB Silver",
+    "capacityAvailable": [
+      "2TB",
+      "4TB",
+      "8TB"
+    ],
+    "capacity": "4TB",
+    "priceRegular": 4199,
+    "priceDiscount": 4199,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-max/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Maximum performance",
+        "text": [
+          "M4 Max for the most demanding pro workflows."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Max",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-max-8tb-spaceblack",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-max",
+    "name": "Apple MacBook Pro 16\" (M4 Max) 8TB Space Black",
+    "capacityAvailable": [
+      "2TB",
+      "4TB",
+      "8TB"
+    ],
+    "capacity": "8TB",
+    "priceRegular": 5399,
+    "priceDiscount": 5399,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "spaceblack",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-max/spaceblack.webp"
+    ],
+    "description": [
+      {
+        "title": "Maximum performance",
+        "text": [
+          "M4 Max for the most demanding pro workflows."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Max",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-macbook-pro-16-m4-max-8tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-macbook-pro-16-m4-max",
+    "name": "Apple MacBook Pro 16\" (M4 Max) 8TB Silver",
+    "capacityAvailable": [
+      "2TB",
+      "4TB",
+      "8TB"
+    ],
+    "capacity": "8TB",
+    "priceRegular": 5399,
+    "priceDiscount": 5399,
+    "colorsAvailable": [
+      "spaceblack",
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-macbook-pro-16-m5-max/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Maximum performance",
+        "text": [
+          "M4 Max for the most demanding pro workflows."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "16.2\" Liquid Retina XDR",
+    "processor": "Apple M4 Max",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-mac-mini-m4-256gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-mac-mini-m4",
+    "name": "Apple Mac mini 256GB Silver",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 599,
+    "priceDiscount": 549,
+    "colorsAvailable": [
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-mac-mini/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Mighty mini",
+        "text": [
+          "A computer small enough to hold in one hand, with front-facing ports."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-mac-mini-m4-512gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-mac-mini-m4",
+    "name": "Apple Mac mini 512GB Silver",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 749,
+    "priceDiscount": 689,
+    "colorsAvailable": [
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-mac-mini/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Mighty mini",
+        "text": [
+          "A computer small enough to hold in one hand, with front-facing ports."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-mac-mini-m4-1tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-mac-mini-m4",
+    "name": "Apple Mac mini 1TB Silver",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 849,
+    "priceDiscount": 779,
+    "colorsAvailable": [
+      "silver"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-mac-mini/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "Mighty mini",
+        "text": [
+          "A computer small enough to hold in one hand, with front-facing ports."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-blue",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Blue",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "blue",
+    "images": [
+      "img/products/apple-imac-24/blue.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-green",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Green",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "green",
+    "images": [
+      "img/products/apple-imac-24/green.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-pink",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Pink",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-imac-24/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Silver",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-imac-24/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-yellow",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Yellow",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "yellow",
+    "images": [
+      "img/products/apple-imac-24/yellow.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-orange",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Orange",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "orange",
+    "images": [
+      "img/products/apple-imac-24/orange.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-256gb-purple",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 256GB Purple",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "256GB",
+    "priceRegular": 1299,
+    "priceDiscount": 1299,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "purple",
+    "images": [
+      "img/products/apple-imac-24/purple.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-blue",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Blue",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "blue",
+    "images": [
+      "img/products/apple-imac-24/blue.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-green",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Green",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "green",
+    "images": [
+      "img/products/apple-imac-24/green.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-pink",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Pink",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-imac-24/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-silver",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Silver",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-imac-24/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-yellow",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Yellow",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "yellow",
+    "images": [
+      "img/products/apple-imac-24/yellow.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-orange",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Orange",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "orange",
+    "images": [
+      "img/products/apple-imac-24/orange.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-512gb-purple",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 512GB Purple",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "512GB",
+    "priceRegular": 1449,
+    "priceDiscount": 1449,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "purple",
+    "images": [
+      "img/products/apple-imac-24/purple.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-blue",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Blue",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "blue",
+    "images": [
+      "img/products/apple-imac-24/blue.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-green",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Green",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "green",
+    "images": [
+      "img/products/apple-imac-24/green.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-pink",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Pink",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "pink",
+    "images": [
+      "img/products/apple-imac-24/pink.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-silver",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Silver",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "silver",
+    "images": [
+      "img/products/apple-imac-24/silver.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-yellow",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Yellow",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "yellow",
+    "images": [
+      "img/products/apple-imac-24/yellow.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-orange",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Orange",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "orange",
+    "images": [
+      "img/products/apple-imac-24/orange.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  },
+  {
+    "id": "apple-imac-24-m4-1tb-purple",
+    "category": "mac",
+    "namespaceId": "apple-imac-24-m4",
+    "name": "Apple iMac 24\" 1TB Purple",
+    "capacityAvailable": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "capacity": "1TB",
+    "priceRegular": 1749,
+    "priceDiscount": 1749,
+    "colorsAvailable": [
+      "blue",
+      "green",
+      "pink",
+      "silver",
+      "yellow",
+      "orange",
+      "purple"
+    ],
+    "color": "purple",
+    "images": [
+      "img/products/apple-imac-24/purple.webp"
+    ],
+    "description": [
+      {
+        "title": "A big picture in colour",
+        "text": [
+          "A 4.5K Retina display in seven colours."
+        ]
+      }
+    ],
+    "year": 2025,
+    "generated": true,
+    "screen": "24\" 4.5K Retina",
+    "cell": [
+      "Wi-Fi 7",
+      "Bluetooth 6"
+    ]
+  }
+]

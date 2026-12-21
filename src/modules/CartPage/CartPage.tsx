@@ -1,163 +1,221 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { AnimatePresence, motion } from 'motion/react';
+import { FormEvent, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { Icon } from '../../components/Icon';
+import { QuantityStepper } from '../../components/QuantityStepper';
 import { useCart } from '../../contexts/CartContext';
-import { fetchListProducts } from '../../services/products';
-import { getAssetPath } from '../../utils/assets';
+import { useFavorites } from '../../contexts/FavoritesContext';
+import { PROMO_CODES } from '../../contexts/cartLogic';
+import { useDocumentTitle } from '../../hooks/useDocumentTitle';
+import { getColorName } from '../../utils/colors';
 import { formatCurrency } from '../../utils/format';
-import type { Product } from '../../types';
 import styles from './CartPage.module.scss';
 
-const getCartImage = (path?: string) => {
-  if (!path) {
-    return getAssetPath('img/product-not-found.png');
-  }
-
-  if (path.startsWith('http')) {
-    return path;
-  }
-
-  if (
-    import.meta.env.BASE_URL !== '/' &&
-    path.startsWith(import.meta.env.BASE_URL)
-  ) {
-    return path;
-  }
-
-  return getAssetPath(path);
-};
-
 export const CartPage = () => {
-  const navigate = useNavigate();
-  const [freshProducts, setFreshProducts] = useState<Product[]>([]);
   const {
     items,
     changeQuantity,
     removeFromCart,
-    totalAmount,
+    subtotal,
+    discount,
+    shipping,
+    total,
+    savings,
     totalQuantity,
-    clearCart,
+    promo,
+    applyPromo,
+    removePromo,
   } = useCart();
+  const { toggleFavorite, isFavorite } = useFavorites();
+  const [code, setCode] = useState('');
+  const [promoError, setPromoError] = useState('');
 
-  useEffect(() => {
-    fetchListProducts()
-      .then(setFreshProducts)
-      .catch(() => setFreshProducts([]));
-  }, []);
+  useDocumentTitle('Bag');
 
-  const canCheckout = items.length > 0;
-  const handleCheckout = () => {
-    if (
-      !window.confirm(
-        'Checkout is not implemented yet. Do you want to clear the Cart?',
-      )
-    ) {
-      return;
+  const submitPromo = (event: FormEvent) => {
+    event.preventDefault();
+
+    if (applyPromo(code)) {
+      setPromoError('');
+      setCode('');
+    } else {
+      setPromoError('This code is not valid');
     }
-
-    clearCart();
   };
 
-  const quantityText = useMemo(
-    () => `${totalQuantity} item${totalQuantity === 1 ? '' : 's'}`,
-    [totalQuantity],
-  );
-  const productsById = useMemo(
-    () =>
-      new Map(
-        freshProducts.map(product => [
-          (product.itemId || product.id).toString(),
-          product,
-        ]),
-      ),
-    [freshProducts],
-  );
+  const saveForLater = (id: string) => {
+    if (!isFavorite(id)) {
+      toggleFavorite(id);
+    }
+
+    removeFromCart(id);
+  };
 
   if (!items.length) {
     return (
-      <div className={styles.empty}>
-        <img src={getAssetPath('img/cart-is-empty.png')} alt="" />
-        <p>Your cart is empty</p>
+      <div className="container page">
+        <div className="empty-state">
+          <Icon name="bag" size={56} />
+          <h2>Your bag is empty</h2>
+          <p>Free delivery on orders over $500.</p>
+          <Link to="/phones" className="btn btn-primary">
+            Continue shopping
+          </Link>
+        </div>
       </div>
     );
   }
 
   return (
-    <main className={styles.page}>
-      <button
-        type="button"
-        className={styles.backButton}
-        onClick={() => navigate(-1)}
-      >
-        ← Back
-      </button>
-      <h1>Cart</h1>
-      <div className={styles.list}>
-        {items.map(item => {
-          const product = item.product;
-          const freshProduct = productsById.get(item.id);
-          const price =
-            product.price ?? product.priceDiscount ?? product.priceRegular ?? 0;
-          const image = getCartImage(
-            freshProduct?.image ?? product.image ?? product.images?.[0],
-          );
-          const detailsLink = `/product/${item.id}`;
+    <div className={`container page ${styles.page}`}>
+      <h1 className="page-title">Review your bag</h1>
+      <p className="page-subtitle">
+        {totalQuantity} {totalQuantity === 1 ? 'item' : 'items'}
+      </p>
 
-          return (
-            <div key={item.id} className={styles.item}>
-              <button
-                type="button"
-                className={styles.remove}
-                onClick={() => removeFromCart(item.id)}
-                aria-label={`Remove ${product.name} from cart`}
+      <div className={styles.layout}>
+        <ul className={styles.list}>
+          <AnimatePresence initial={false}>
+            {items.map(item => (
+              <motion.li
+                key={item.id}
+                layout
+                className={styles.item}
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, x: -40, height: 0, paddingBlock: 0 }}
+                transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                data-testid="cart-item"
               >
-                ×
+                <Link to={`/product/${item.id}`} className={styles.thumb}>
+                  <img
+                    src={item.product.image}
+                    alt=""
+                    width={120}
+                    height={120}
+                  />
+                </Link>
+                <div className={styles.info}>
+                  <Link to={`/product/${item.id}`} className={styles.name}>
+                    {item.product.name}
+                  </Link>
+                  <p className={styles.variant}>
+                    {[
+                      item.product.color && getColorName(item.product.color),
+                      item.product.capacity,
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')}
+                  </p>
+                  <div className={styles.links}>
+                    <button type="button" onClick={() => saveForLater(item.id)}>
+                      Save for later
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => removeFromCart(item.id)}
+                    >
+                      Remove
+                    </button>
+                  </div>
+                </div>
+                <div className={styles.side}>
+                  <strong className={styles.price}>
+                    {formatCurrency(item.product.price * item.quantity)}
+                  </strong>
+                  <QuantityStepper
+                    value={item.quantity}
+                    label={item.product.name}
+                    onChange={next => changeQuantity(item.id, next)}
+                  />
+                </div>
+              </motion.li>
+            ))}
+          </AnimatePresence>
+        </ul>
+
+        <aside className={styles.summary} aria-label="Order summary">
+          <h2>Summary</h2>
+
+          {promo ? (
+            <p className={styles.applied}>
+              <span>
+                <Icon name="check" size={16} /> {promo} ·{' '}
+                {PROMO_CODES[promo].label}
+              </span>
+              <button type="button" onClick={removePromo}>
+                Remove
               </button>
-              <Link
-                to={detailsLink}
-                className={styles.imageLink}
-                aria-label={`Open ${product.name} details`}
+            </p>
+          ) : (
+            <form className={styles.promo} onSubmit={submitPromo}>
+              <label className="visually-hidden" htmlFor="promo">
+                Promo code
+              </label>
+              <input
+                id="promo"
+                value={code}
+                onChange={event => {
+                  setCode(event.target.value);
+                  setPromoError('');
+                }}
+                placeholder="Promo code"
+                aria-invalid={Boolean(promoError)}
+                aria-describedby={promoError ? 'promo-error' : 'promo-hint'}
+                autoComplete="off"
+              />
+              <button
+                type="submit"
+                className="btn btn-secondary btn-sm"
+                disabled={!code.trim()}
               >
-                <img className={styles.image} src={image} alt={product.name} />
-              </Link>
-              <Link to={detailsLink} className={styles.title}>
-                {product.name}
-              </Link>
-              <div className={styles.controls}>
-                <button
-                  type="button"
-                  onClick={() => changeQuantity(item.id, item.quantity - 1)}
-                  aria-label={`Decrease quantity of ${product.name}`}
-                >
-                  -
-                </button>
-                <span>{item.quantity}</span>
-                <button
-                  type="button"
-                  onClick={() => changeQuantity(item.id, item.quantity + 1)}
-                  aria-label={`Increase quantity of ${product.name}`}
-                >
-                  +
-                </button>
-              </div>
-              <strong className={styles.itemPrice}>
-                {formatCurrency(price * item.quantity)}
-              </strong>
+                Apply
+              </button>
+              <p
+                id={promoError ? 'promo-error' : 'promo-hint'}
+                className={promoError ? styles.error : styles.hint}
+                role={promoError ? 'alert' : undefined}
+              >
+                {promoError || 'Try WELCOME10 or PORTFOLIO15'}
+              </p>
+            </form>
+          )}
+
+          <dl className={styles.totals}>
+            <div>
+              <dt>Subtotal</dt>
+              <dd>{formatCurrency(subtotal)}</dd>
             </div>
-          );
-        })}
+            {savings > 0 && (
+              <div className={styles.green}>
+                <dt>You save</dt>
+                <dd>−{formatCurrency(savings)}</dd>
+              </div>
+            )}
+            {discount > 0 && (
+              <div className={styles.green}>
+                <dt>Promo</dt>
+                <dd>−{formatCurrency(discount)}</dd>
+              </div>
+            )}
+            <div>
+              <dt>Shipping</dt>
+              <dd>{shipping === 0 ? 'Free' : formatCurrency(shipping)}</dd>
+            </div>
+            <div className={styles.total}>
+              <dt>Total</dt>
+              <dd data-testid="cart-total">{formatCurrency(total)}</dd>
+            </div>
+          </dl>
+
+          <Link to="/checkout" className={`btn btn-primary ${styles.checkout}`}>
+            Check out
+          </Link>
+          <Link to="/phones" className={`link-arrow ${styles.continue}`}>
+            Continue shopping
+          </Link>
+        </aside>
       </div>
-      <aside className={styles.summary}>
-        <strong>{formatCurrency(totalAmount)}</strong>
-        <span>Total for {quantityText}</span>
-        <button
-          type="button"
-          className={styles.checkout}
-          onClick={handleCheckout}
-          disabled={!canCheckout}
-        >
-          Checkout
-        </button>
-      </aside>
-    </main>
+    </div>
   );
 };

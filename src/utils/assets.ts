@@ -1,10 +1,14 @@
 export const getAssetPath = (path: string) => {
-  if (!path || path.startsWith('http')) {
+  if (!path || path.startsWith('http') || path.startsWith('data:')) {
     return path;
   }
 
-  const normalizedBase = import.meta.env.BASE_URL.replace(/\/$/, '');
-  const normalizedPath = path.replace(/^\//, '');
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const clean = path.replace(/^\//, '');
 
-  return `${normalizedBase}/${normalizedPath}`;
+  if (base && clean.startsWith(`${base.replace(/^\//, '')}/`)) {
+    return `/${clean}`;
+  }
+
+  return `${base}/${clean}`;
 };

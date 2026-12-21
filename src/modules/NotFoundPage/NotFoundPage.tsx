@@ -1,14 +1,20 @@
 import { Link } from 'react-router-dom';
-import { getAssetPath } from '../../utils/assets';
+import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import styles from './NotFoundPage.module.scss';
 
-export const NotFoundPage = () => (
-  <main className={styles.page}>
-    <img src={getAssetPath('img/page-not-found.png')} alt="" />
-    <h1>Page not found</h1>
-    <p>The page you are looking for does not exist.</p>
-    <Link to="/" className={styles.homeLink}>
-      Go to Home
-    </Link>
-  </main>
-);
+export const NotFoundPage = () => {
+  useDocumentTitle('Page not found');
+
+  return (
+    <div className={`container page ${styles.page}`}>
+      <p className={styles.code} aria-hidden="true">
+        404
+      </p>
+      <h1>Page not found</h1>
+      <p>The page you are looking for does not exist or has moved.</p>
+      <Link to="/" className="btn btn-primary">
+        Go to Home
+      </Link>
+    </div>
+  );
+};

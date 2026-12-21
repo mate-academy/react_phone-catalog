@@ -1,1 +1,1 @@
-export { CategoryPage } from './CategoryPage';
+export * from './CategoryPage';

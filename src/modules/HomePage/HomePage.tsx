@@ -1,74 +1,98 @@
-import { useEffect, useState } from 'react';
+import { useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { Loader } from '../../components/Loader';
+import { Reveal } from '../../components/Reveal';
+import { useCatalog } from '../../hooks/useCatalog';
+import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import {
-  fetchListProducts,
   getBrandNewProducts,
   getHotPriceProducts,
+  groupByModel,
 } from '../../services/products';
-import { ProductsSlider } from './components/ProductsSlider';
-import { PicturesSlider } from './components/PicturesSlider';
 import { CategoryLinks } from './components/CategoryLinks';
-import { getAssetPath } from '../../utils/assets';
+import { Perks } from './components/Perks';
+import { PicturesSlider } from './components/PicturesSlider';
+import { ProductsSlider } from './components/ProductsSlider';
+import type { Category } from '../../types';
 import styles from './HomePage.module.scss';
-import type { Product } from '../../types';
 
 export const HomePage = () => {
-  const [products, setProducts] = useState<Product[]>([]);
-  const [hotPriceProducts, setHotPriceProducts] = useState<Product[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(false);
+  const { products, loading, error, reload } = useCatalog();
 
-  useEffect(() => {
-    setLoading(true);
-    setError(false);
-    Promise.all([fetchListProducts(), getHotPriceProducts()])
-      .then(([loadedProducts, loadedHotProducts]) => {
-        setProducts(loadedProducts);
-        setHotPriceProducts(loadedHotProducts);
-      })
-      .catch(() => setError(true))
-      .finally(() => setLoading(false));
-  }, []);
+  useDocumentTitle();
 
-  if (loading) {
-    return <Loader />;
-  }
+  const { brandNew, hot, counts } = useMemo(() => {
+    const models = groupByModel(products);
+    const modelCounts: Partial<Record<Category, number>> = {};
 
-  if (error) {
-    return (
-      <div className={styles.empty}>
-        Something went wrong. Please try again later.
-      </div>
-    );
-  }
+    models.forEach(model => {
+      modelCounts[model.category] = (modelCounts[model.category] ?? 0) + 1;
+    });
 
-  const brandNewProducts = getBrandNewProducts(products, 8);
-  const slides = [
-    getAssetPath('img/figma/banner-iphone-14-pro.png'),
-    getAssetPath('img/figma/hero-iphone-11-pro-green.png'),
-    getAssetPath('img/figma/hero-iphone-11-red.png'),
-  ];
+    return {
+      brandNew: getBrandNewProducts(products, 10),
+      hot: getHotPriceProducts(products, 10),
+      counts: modelCounts,
+    };
+  }, [products]);
 
   return (
-    <main className={styles.page}>
-      <h1>Welcome to Nice Gadgets store!</h1>
-      <section className={styles.hero}>
-        <PicturesSlider images={slides} />
+    <div className={`container ${styles.page}`}>
+      <h1 className="visually-hidden">Product Catalog</h1>
+
+      <section className={styles.hero} aria-label="Highlights">
+        <PicturesSlider />
       </section>
-      <section className={styles.section}>
-        <ProductsSlider
-          title="Brand new models"
-          products={brandNewProducts}
-          showDiscount={false}
-        />
-      </section>
-      <section className={styles.section}>
-        <h2>Shop by category</h2>
-        <CategoryLinks />
-      </section>
-      <section className={styles.section}>
-        <ProductsSlider title="Hot prices" products={hotPriceProducts} />
-      </section>
-    </main>
+
+      {loading && <Loader count={4} />}
+
+      {error && (
+        <div className="empty-state">
+          <h2>Something went wrong</h2>
+          <p>We could not load the catalog.</p>
+          <button type="button" className="btn btn-primary" onClick={reload}>
+            Try again
+          </button>
+        </div>
+      )}
+
+      {!loading && !error && (
+        <>
+          <Reveal className={styles.section}>
+            <ProductsSlider
+              title="The latest"
+              subtitle="Take a look at what's new, right now."
+              products={brandNew}
+              showDiscount={false}
+            />
+          </Reveal>
+
+          <section className={styles.section}>
+            <h2 className={styles.title}>Shop by category</h2>
+            <CategoryLinks counts={counts} />
+          </section>
+
+          <Reveal className={styles.section}>
+            <ProductsSlider
+              title="Hot prices"
+              subtitle="Biggest savings on previous generations."
+              products={hot}
+            />
+          </Reveal>
+
+          <section className={styles.section}>
+            <Perks />
+          </section>
+
+          <Reveal className={styles.cta}>
+            <h2>Not sure what to pick?</h2>
+            <p>Browse the whole lineup and compare models side by side.</p>
+            <Link to="/phones" className="btn btn-primary">
+              Explore iPhone
+            </Link>
+          </Reveal>
+        </>
+      )}
+    </div>
   );
 };

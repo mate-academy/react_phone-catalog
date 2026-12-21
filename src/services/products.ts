@@ -1,238 +1,50 @@
-import { Category, Product } from '../types';
+import { Category, Product, ProductDetails } from '../types';
 import { getAssetPath } from '../utils/assets';
+import { getColorName } from '../utils/colors';
 
-const categoryFiles: Record<Category, string> = {
-  phones: getAssetPath('api/phones.json'),
-  tablets: getAssetPath('api/tablets.json'),
-  accessories: getAssetPath('api/accessories.json'),
+export type SortOrder = 'age' | 'title' | 'price';
+
+const detailFiles: Record<Category, string> = {
+  phones: 'api/phones.json',
+  tablets: 'api/tablets.json',
+  mac: 'api/macs.json',
+  accessories: 'api/accessories.json',
 };
 
-const listFile = getAssetPath('api/products.json');
-
-const proDescription = [
-  'A transformative triple-camera system that adds tons of capability ' +
-    'without complexity.',
-  'An unprecedented leap in battery life. And a mind-blowing chip that ' +
-    'doubles down on machine learning and pushes the boundaries of what ' +
-    'a smartphone can do.',
-];
-
-const brandNewProducts: Product[] = [
+export const categories: Array<{
+  category: Category;
+  label: string;
+  path: string;
+  tagline: string;
+}> = [
   {
-    id: 'apple-iphone-14-pro-128gb-silver',
-    itemId: 'apple-iphone-14-pro-128gb-silver',
     category: 'phones',
-    namespaceId: 'apple-iphone-14-pro',
-    name: 'Apple iPhone 14 Pro 128GB Silver (MQQ23)',
-    fullPrice: 999,
-    price: 999,
-    priceRegular: 999,
-    priceDiscount: 999,
-    screen: '6.1" OLED',
-    resolution: '2556x1179',
-    processor: 'Apple A16 Bionic',
-    ram: '6GB',
-    camera: '48 Mp + 12 Mp + 12MP',
-    zoom: 'Digital 5x, Optical 2x',
-    color: 'silver',
-    colorsAvailable: ['silver'],
-    capacity: '128GB',
-    capacityAvailable: ['128GB'],
-    image: 'img/figma/new-iphone-14-pro-silver.png',
-    images: ['img/figma/new-iphone-14-pro-silver.png'],
-    year: 2022,
-    cell: ['GPRS', 'EDGE', 'WCDMA', 'UMTS', 'HSPA', 'LTE', '5G'],
-    description: [
-      {
-        title: 'And then was a Pro',
-        text: proDescription,
-      },
-    ],
+    label: 'iPhone',
+    path: '/phones',
+    tagline: 'Pro. Beyond.',
   },
   {
-    id: 'apple-iphone-14-pro-128gb-deeppurple',
-    itemId: 'apple-iphone-14-pro-128gb-deeppurple',
-    category: 'phones',
-    namespaceId: 'apple-iphone-14-pro',
-    name: 'Apple iPhone 14 Pro 128GB Deep Purple (MQ0G3)',
-    fullPrice: 999,
-    price: 999,
-    priceRegular: 999,
-    priceDiscount: 999,
-    screen: '6.1" OLED',
-    resolution: '2556x1179',
-    processor: 'Apple A16 Bionic',
-    ram: '6GB',
-    camera: '48 Mp + 12 Mp + 12MP',
-    zoom: 'Digital 5x, Optical 2x',
-    color: 'deeppurple',
-    colorsAvailable: ['deeppurple'],
-    capacity: '128GB',
-    capacityAvailable: ['128GB'],
-    image: 'img/figma/new-iphone-14-pro-gold.png',
-    images: ['img/figma/new-iphone-14-pro-gold.png'],
-    year: 2022,
-    cell: ['GPRS', 'EDGE', 'WCDMA', 'UMTS', 'HSPA', 'LTE', '5G'],
-    description: [
-      {
-        title: 'And then was a Pro',
-        text: proDescription,
-      },
-    ],
+    category: 'mac',
+    label: 'Mac',
+    path: '/mac',
+    tagline: 'Supercharged by M4.',
   },
   {
-    id: 'apple-iphone-14-pro-128gb-gold',
-    itemId: 'apple-iphone-14-pro-128gb-gold',
-    category: 'phones',
-    namespaceId: 'apple-iphone-14-pro',
-    name: 'Apple iPhone 14 Pro 128GB Gold (MQ083)',
-    fullPrice: 999,
-    price: 999,
-    priceRegular: 999,
-    priceDiscount: 999,
-    screen: '6.1" OLED',
-    resolution: '2556x1179',
-    processor: 'Apple A16 Bionic',
-    ram: '6GB',
-    camera: '48 Mp + 12 Mp + 12MP',
-    zoom: 'Digital 5x, Optical 2x',
-    color: 'gold',
-    colorsAvailable: ['gold'],
-    capacity: '128GB',
-    capacityAvailable: ['128GB'],
-    image: 'img/figma/new-iphone-14-pro-purple.png',
-    images: ['img/figma/new-iphone-14-pro-purple.png'],
-    year: 2022,
-    cell: ['GPRS', 'EDGE', 'WCDMA', 'UMTS', 'HSPA', 'LTE', '5G'],
-    description: [
-      {
-        title: 'And then was a Pro',
-        text: proDescription,
-      },
-    ],
+    category: 'tablets',
+    label: 'iPad',
+    path: '/tablets',
+    tagline: 'Light. Bright. Full of might.',
   },
   {
-    id: 'apple-iphone-14-plus-128gb-red',
-    itemId: 'apple-iphone-14-plus-128gb-red',
-    category: 'phones',
-    namespaceId: 'apple-iphone-14-plus',
-    name: 'Apple iPhone 14 Plus 128GB PRODUCT Red (MQ513)',
-    fullPrice: 859,
-    price: 859,
-    priceRegular: 859,
-    priceDiscount: 859,
-    screen: '6.7" OLED',
-    resolution: '2778x1284',
-    processor: 'Apple A15 Bionic',
-    ram: '6GB',
-    camera: '12 Mp + 12 Mp',
-    zoom: 'Digital 5x, Optical 2x',
-    color: 'red',
-    colorsAvailable: ['red'],
-    capacity: '128GB',
-    capacityAvailable: ['128GB'],
-    image: 'img/figma/new-iphone-14-plus-red.png',
-    images: ['img/figma/new-iphone-14-plus-red.png'],
-    year: 2022,
-    cell: ['GPRS', 'EDGE', 'WCDMA', 'UMTS', 'HSPA', 'LTE', '5G'],
-    description: [
-      {
-        title: 'Big and bright',
-        text: [
-          'A roomy display, long battery life, and the familiar iPhone 14 ' +
-            'experience in a PRODUCT Red finish.',
-        ],
-      },
-    ],
+    category: 'accessories',
+    label: 'Watch & Audio',
+    path: '/accessories',
+    tagline: 'Wear it. Hear it.',
   },
 ];
-
-const hotPriceCards = [
-  {
-    itemId: 'apple-iphone-11-pro-max-512gb-midnightgreen',
-    name: 'Apple iPhone 11 Pro Max 512GB Midnight Green (iMT9G2FS/A)',
-    fullPrice: 1199,
-    price: 849,
-  },
-  {
-    itemId: 'apple-iphone-11-pro-max-64gb-gold',
-    name: 'Apple iPhone 11 Pro Max 64GB Gold (iMT9G2FS/A)',
-    fullPrice: 999,
-    price: 799,
-  },
-  {
-    itemId: 'apple-iphone-11-256gb-purple',
-    name: 'Apple iPhone 11 256GB Purple (iMT9G2FS/A)',
-    fullPrice: 859,
-    price: 729,
-  },
-  {
-    itemId: 'apple-iphone-11-128gb-red',
-    name: 'Apple iPhone 11 128GB (Product) Red (iMT9G2FS/A)',
-    fullPrice: 899,
-    price: 699,
-  },
-];
-
-function mergeUniqueProducts(products: Product[]) {
-  const productsById = new Map<string, Product>();
-
-  products.forEach(product => {
-    productsById.set(product.itemId ?? product.id, product);
-  });
-
-  return Array.from(productsById.values());
-}
-
-function mergeBrandNewProducts(products: Product[]) {
-  return mergeUniqueProducts([...products, ...brandNewProducts]);
-}
-
-function getHotPriceProductsFromList(products: Product[]): Product[] {
-  return products
-    .filter(product => {
-      const price = product.price ?? product.priceDiscount ?? 0;
-
-      return product.category === 'phones' && price <= 1930;
-    })
-    .map(product => {
-      const hotPriceCard = hotPriceCards.find(
-        card => card.itemId === product.itemId,
-      );
-
-      return {
-        ...product,
-        ...hotPriceCard,
-      };
-    });
-}
-
-export function getBrandNewProducts(products: Product[], limit = 8): Product[] {
-  return [...products]
-    .sort((a, b) => {
-      const discountA =
-        (a.fullPrice ?? a.priceRegular ?? 0) -
-        (a.price ?? a.priceDiscount ?? 0);
-      const discountB =
-        (b.fullPrice ?? b.priceRegular ?? 0) -
-        (b.price ?? b.priceDiscount ?? 0);
-
-      return discountB - discountA;
-    })
-    .slice(0, limit);
-}
-
-function getProductOverride(productId: string): Partial<Product> | undefined {
-  const brandNewProduct = brandNewProducts.find(
-    item => item.id === productId || item.itemId === productId,
-  );
-  const hotPriceCard = hotPriceCards.find(card => card.itemId === productId);
-
-  return brandNewProduct ?? hotPriceCard;
-}
 
 async function fetchJson<T>(path: string): Promise<T> {
-  const response = await fetch(path);
+  const response = await fetch(getAssetPath(path));
 
   if (!response.ok) {
     throw new Error(`Failed to load ${path}`);
@@ -241,112 +53,222 @@ async function fetchJson<T>(path: string): Promise<T> {
   return response.json();
 }
 
-function normalizeAssetPath(path = '') {
-  if (!path || path.startsWith('http')) {
-    return path;
-  }
+const getNamespace = (itemId: string) =>
+  itemId.replace(/-\d+(gb|tb|mm)-.*$/i, '');
 
-  return getAssetPath(path);
+interface RawProduct {
+  id?: string | number;
+  itemId?: string;
+  namespaceId?: string;
+  category: Category;
+  name: string;
+  price?: number;
+  fullPrice?: number;
+  priceDiscount?: number;
+  priceRegular?: number;
+  image?: string;
+  images?: string[];
+  year?: number;
+  [key: string]: unknown;
 }
 
-function normalizeProductImages(product: Product): Product {
+function normalizeProduct(raw: RawProduct): Product {
+  const itemId = String(raw.itemId ?? raw.id);
+  const price = raw.price ?? raw.priceDiscount ?? raw.priceRegular ?? 0;
+
   return {
-    ...product,
-    image: normalizeAssetPath(product.image),
-    images: product.images?.map(normalizeAssetPath),
+    ...(raw as unknown as Product),
+    itemId,
+    namespaceId: raw.namespaceId ?? getNamespace(itemId),
+    price,
+    fullPrice: raw.fullPrice ?? raw.priceRegular ?? price,
+    image: getAssetPath(raw.image ?? raw.images?.[0] ?? ''),
+    year: raw.year ?? 0,
   };
 }
 
-export async function fetchListProducts(): Promise<Product[]> {
-  const products = await fetchJson<Product[]>(listFile);
+let catalogPromise: Promise<Product[]> | null = null;
 
-  return mergeBrandNewProducts(products).map(normalizeProductImages);
+export function loadProducts(): Promise<Product[]> {
+  if (!catalogPromise) {
+    catalogPromise = fetchJson<RawProduct[]>('api/products.json')
+      .then(items => {
+        const unique = new Map<string, Product>();
+
+        items.forEach(item => {
+          const product = normalizeProduct(item);
+
+          unique.set(product.itemId, product);
+        });
+
+        return Array.from(unique.values());
+      })
+      .catch(error => {
+        catalogPromise = null;
+        throw error;
+      });
+  }
+
+  return catalogPromise;
 }
 
-export async function fetchListProductsByCategory(
-  category: Category,
-): Promise<Product[]> {
-  const products = await fetchListProducts();
-  const categoryProducts = products.filter(
-    product => product.category === category,
-  );
-  const categoryFeaturedProducts = getBrandNewProducts(products).filter(
-    product => product.category === category,
-  );
-  const categoryHotPriceProducts = getHotPriceProductsFromList(products).filter(
-    product => product.category === category,
-  );
+const detailsCache = new Map<Category, Promise<RawProduct[]>>();
 
-  return mergeUniqueProducts([
-    ...categoryProducts,
-    ...categoryFeaturedProducts,
-    ...categoryHotPriceProducts,
-  ]);
+export async function loadProductDetails(
+  itemId: string,
+): Promise<ProductDetails | undefined> {
+  const catalog = await loadProducts();
+  const base = catalog.find(product => product.itemId === itemId);
+
+  if (!base) {
+    return undefined;
+  }
+
+  if (!detailsCache.has(base.category)) {
+    detailsCache.set(
+      base.category,
+      fetchJson<RawProduct[]>(detailFiles[base.category]),
+    );
+  }
+
+  const rawList = await detailsCache.get(base.category)!;
+  const raw = rawList.find(item => String(item.id ?? item.itemId) === itemId);
+
+  if (!raw) {
+    return undefined;
+  }
+
+  const details = normalizeProduct({ ...raw, ...{ itemId } });
+
+  return {
+    ...(raw as unknown as ProductDetails),
+    ...details,
+    price: base.price,
+    fullPrice: base.fullPrice,
+    images: ((raw.images as string[] | undefined) ?? [base.image]).map(
+      getAssetPath,
+    ),
+    colorsAvailable: (raw.colorsAvailable as string[] | undefined) ?? [],
+    capacityAvailable: (raw.capacityAvailable as string[] | undefined) ?? [],
+    description: (raw.description as ProductDetails['description']) ?? [],
+  };
 }
 
-export async function fetchProductDetails(
-  productId: string,
-): Promise<Product | undefined> {
-  const allDetails = await Promise.all(
-    Object.values(categoryFiles).map(path => fetchJson<Product[]>(path)),
-  );
+const getDiscount = (product: Product) =>
+  Math.max(0, product.fullPrice - product.price);
 
-  const product = allDetails
-    .flat()
-    .find(item => item.id === productId || item.itemId === productId);
-  const productOverride = getProductOverride(productId);
+export function getModelName(product: Product): string {
+  const withoutConfig = product.name.replace(/\s+\d+\s?(GB|TB|mm)\b.*$/i, '');
 
-  return product || productOverride
-    ? normalizeProductImages({ ...product, ...productOverride } as Product)
-    : undefined;
+  if (withoutConfig !== product.name) {
+    return withoutConfig;
+  }
+
+  if (!product.color) {
+    return product.name;
+  }
+
+  const colorSuffix = new RegExp(`\\s+${getColorName(product.color)}$`, 'i');
+
+  return product.name.replace(colorSuffix, '');
 }
 
-export async function getHotPriceProducts(): Promise<Product[]> {
-  const products = await fetchListProducts();
+/** One entry per model: the cheapest configuration, with all its colours. */
+export function groupByModel(products: Product[]): Product[] {
+  const groups = new Map<string, Product[]>();
 
-  return getHotPriceProductsFromList(products);
+  products.forEach(product => {
+    const list = groups.get(product.namespaceId) ?? [];
+
+    list.push(product);
+    groups.set(product.namespaceId, list);
+  });
+
+  return Array.from(groups.values()).map(group => {
+    const sorted = [...group].sort((a, b) => a.price - b.price);
+    const colors = Array.from(
+      new Set(group.map(item => item.color).filter(Boolean) as string[]),
+    );
+
+    return {
+      ...sorted[0],
+      colors,
+      modelName: getModelName(sorted[0]),
+    };
+  });
 }
 
-export async function getSuggestedProducts(
-  productId: string,
+export function getBrandNewProducts(products: Product[], limit = 8) {
+  const newest = groupByModel(products)
+    .filter(product => product.year >= 2025)
+    .sort((a, b) => b.year - a.year || b.price - a.price);
+  const queues = new Map<string, Product[]>();
+
+  newest.forEach(product => {
+    queues.set(product.category, [
+      ...(queues.get(product.category) ?? []),
+      product,
+    ]);
+  });
+
+  // Round-robin over categories so the slider shows a mix of devices.
+  const mixed: Product[] = [];
+
+  while (
+    mixed.length < limit &&
+    Array.from(queues.values()).some(q => q.length)
+  ) {
+    queues.forEach(queue => {
+      const next = queue.shift();
+
+      if (next && mixed.length < limit) {
+        mixed.push(next);
+      }
+    });
+  }
+
+  return mixed;
+}
+
+export function getHotPriceProducts(products: Product[], limit = 10) {
+  return groupByModel(products)
+    .filter(product => getDiscount(product) > 0)
+    .sort((a, b) => getDiscount(b) - getDiscount(a) || a.price - b.price)
+    .slice(0, limit);
+}
+
+export function getSuggestedProducts(
+  products: Product[],
+  current: Pick<Product, 'itemId' | 'namespaceId' | 'category' | 'price'>,
   limit = 4,
-): Promise<Product[]> {
-  const allProducts = await fetchListProducts();
-  const candidates = allProducts.filter(
-    product => product.itemId !== productId && product.id !== productId,
-  );
-  const shuffled = candidates.sort(() => Math.random() - 0.5);
-
-  return shuffled.slice(0, Math.min(limit, shuffled.length));
+) {
+  // Same category first, then the rest, each ordered by price proximity.
+  return groupByModel(products)
+    .filter(item => item.namespaceId !== current.namespaceId)
+    .sort(
+      (a, b) =>
+        Number(b.category === current.category) -
+          Number(a.category === current.category) ||
+        Math.abs(a.price - current.price) - Math.abs(b.price - current.price),
+    )
+    .slice(0, limit);
 }
 
 export function sortProducts(
   products: Product[],
-  sortOrder: string,
+  sortOrder: SortOrder | string,
 ): Product[] {
-  if (sortOrder === 'age') {
-    return [...products].sort((a, b) => {
-      const yearA = a.year ?? 0;
-      const yearB = b.year ?? 0;
+  const copy = [...products];
 
-      return yearB - yearA;
-    });
+  switch (sortOrder) {
+    case 'title':
+      return copy.sort((a, b) => a.name.localeCompare(b.name));
+    case 'price':
+      return copy.sort((a, b) => a.price - b.price);
+    case 'age':
+    default:
+      return copy.sort((a, b) => b.year - a.year || b.price - a.price);
   }
-
-  if (sortOrder === 'title') {
-    return [...products].sort((a, b) => a.name.localeCompare(b.name));
-  }
-
-  if (sortOrder === 'price') {
-    return [...products].sort((a, b) => {
-      const priceA = a.price ?? a.priceDiscount ?? a.priceRegular ?? 0;
-      const priceB = b.price ?? b.priceDiscount ?? b.priceRegular ?? 0;
-
-      return priceA - priceB;
-    });
-  }
-
-  return products;
 }
 
 export function filterProductsByQuery(
@@ -360,60 +282,11 @@ export function filterProductsByQuery(
   }
 
   return products.filter(item => {
-    const price = item.price ?? item.priceDiscount ?? item.priceRegular ?? '';
-    const searchable = [
-      item.name,
-      item.id,
-      item.itemId,
-      item.color,
-      item.capacity,
-      item.category,
-      item.screen,
-      item.ram,
-      price.toString(),
-    ]
+    const searchable = [item.name, item.category, item.color, item.capacity]
       .filter(Boolean)
       .join(' ')
       .toLowerCase();
 
     return words.every(word => searchable.includes(word));
   });
-}
-
-export function getHotProducts(products: Product[], limit = 6): Product[] {
-  return [...products]
-    .sort((a, b) => {
-      const discountA =
-        (a.fullPrice ?? a.priceRegular ?? 0) -
-        (a.price ?? a.priceDiscount ?? 0);
-      const discountB =
-        (b.fullPrice ?? b.priceRegular ?? 0) -
-        (b.price ?? b.priceDiscount ?? 0);
-
-      return discountB - discountA;
-    })
-    .slice(0, limit);
-}
-
-export function getNewestProducts(products: Product[], limit = 6): Product[] {
-  return [...products]
-    .sort((a, b) => {
-      const yearA = a.year ?? 0;
-      const yearB = b.year ?? 0;
-
-      return yearB - yearA;
-    })
-    .slice(0, limit);
-}
-
-export function getShopByCategory(): Array<{
-  label: string;
-  path: string;
-  category: Category;
-}> {
-  return [
-    { label: 'Mobile phones', path: '/phones', category: 'phones' },
-    { label: 'Tablets', path: '/tablets', category: 'tablets' },
-    { label: 'Accessories', path: '/accessories', category: 'accessories' },
-  ];
 }

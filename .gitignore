@@ -13,3 +13,7 @@ raw_reports
 reports
 cypress/screenshots
 cypress/videos
+
+# tests
+test-results
+playwright-report

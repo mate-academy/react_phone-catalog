@@ -1,0 +1,20 @@
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-text);
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+.toggle:hover {
+  background: var(--color-hover-bg);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+}

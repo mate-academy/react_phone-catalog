@@ -1,39 +1,44 @@
 import { Link } from 'react-router-dom';
-import { getShopByCategory } from '../../../services/products';
+import { Reveal } from '../../../components/Reveal';
+import { categories } from '../../../services/products';
 import { getAssetPath } from '../../../utils/assets';
+import { Category } from '../../../types';
 import styles from './CategoryLinks.module.scss';
 
-const categoryImages: Record<string, string> = {
-  phones: getAssetPath('img/figma/category-phones.png'),
-  tablets: getAssetPath('img/figma/category-tablets.png'),
-  accessories: getAssetPath('img/figma/category-accessories.png'),
+const images: Record<Category, string> = {
+  phones: 'img/products/apple-iphone-17-pro/silver.webp',
+  mac: 'img/products/apple-macbook-air-13-m5/skyblue.webp',
+  tablets: 'img/products/apple-ipad-air-11-m4/blue.webp',
+  accessories: 'img/products/apple-airpods-pro-3/white.webp',
 };
 
-const categoryCounts: Record<string, string> = {
-  phones: '95 models',
-  tablets: '24 models',
-  accessories: '100 models',
-};
+interface CategoryLinksProps {
+  counts: Partial<Record<Category, number>>;
+}
 
-export const CategoryLinks = () => {
-  const categories = getShopByCategory();
-
-  return (
-    <section className={styles.categories}>
-      {categories.map(item => (
-        <Link
-          key={item.category}
-          to={`/${item.category}`}
-          className={styles.card}
-          aria-label={`Open ${item.label}`}
-        >
-          <div className={styles.imageWrap}>
-            <img src={categoryImages[item.category]} alt="" />
-          </div>
-          <h3>{item.label}</h3>
-          <p>{categoryCounts[item.category]}</p>
-        </Link>
-      ))}
-    </section>
-  );
-};
+export const CategoryLinks = ({ counts }: CategoryLinksProps) => (
+  <ul className={styles.categories}>
+    {categories.map((item, index) => (
+      <li key={item.category}>
+        <Reveal delay={index * 0.06} className={styles.reveal}>
+          <Link to={item.path} className={styles.card}>
+            <div className={styles.text}>
+              <h3>{item.label}</h3>
+              <p>{item.tagline}</p>
+              <span className={styles.count}>
+                {counts[item.category] ?? 0} models
+              </span>
+            </div>
+            <img
+              src={getAssetPath(images[item.category])}
+              alt=""
+              width={220}
+              height={220}
+              loading="lazy"
+            />
+          </Link>
+        </Reveal>
+      </li>
+    ))}
+  </ul>
+);

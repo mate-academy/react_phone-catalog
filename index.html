@@ -4,9 +4,70 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Apply the saved (or system) theme before first paint: no flash.
+      (function () {
+        var t = null;
+
+        try {
+          t = localStorage.getItem('nice_gadgets_theme');
+        } catch (e) {}
+
+        if (t !== 'light' && t !== 'dark') {
+          t = matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'dark'
+            : 'light';
+        }
+
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%img/photos/iphone-17-pro-lineup.jpg"
+      fetchpriority="high"
+    />
     <title>Nice Gadgets</title>
+    <meta
+      name="description"
+      content="Nice Gadgets is a demo electronics store: phones, tablets, Mac and accessories with a slide-in bag and demo checkout. A React + TypeScript portfolio project."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nice Gadgets – demo electronics store" />
+    <meta
+      property="og:description"
+      content="Phones, tablets, Mac and accessories. Built with React, TypeScript and Motion."
+    />
+    <meta
+      property="og:image"
+      content="https://banderos14.github.io/react_phone-catalog/img/photos/iphone-17-pro-lineup.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // GitHub Pages SPA fallback (see public/404.html): restore the real path.
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash,
+          );
+        }
+      })(window.location);
+    </script>
   </head>
   <body>
+    <noscript>Nice Gadgets needs JavaScript to run.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/index.tsx"></script>
   </body>

@@ -1,34 +1,54 @@
-export type Category = 'phones' | 'tablets' | 'accessories';
+export type Category = 'phones' | 'tablets' | 'mac' | 'accessories';
+
+interface DescriptionBlock {
+  title: string;
+  text: string[];
+}
 
 export interface Product {
-  id: string;
-  itemId?: string;
-  namespaceId?: string;
+  itemId: string;
+  namespaceId: string;
   category: Category;
   name: string;
-  fullPrice?: number;
-  price?: number;
-  priceRegular?: number;
-  priceDiscount?: number;
+  price: number;
+  fullPrice: number;
+  image: string;
+  year: number;
   screen?: string;
+  capacity?: string;
+  color?: string;
+  ram?: string;
+  /** Name without capacity/colour (set by groupByModel). */
+  modelName?: string;
+  /** Colours of every configuration of this model (set by groupByModel). */
+  colors?: string[];
+}
+
+export interface ProductDetails extends Product {
+  images: string[];
+  colorsAvailable: string[];
+  capacityAvailable: string[];
+  description: DescriptionBlock[];
   resolution?: string;
   processor?: string;
-  ram?: string;
   camera?: string;
   zoom?: string;
-  color?: string;
-  colorsAvailable?: string[];
-  capacity?: string;
-  capacityAvailable?: string[];
-  images?: string[];
-  image?: string;
-  description?: Array<{ title: string; text: string[] }>;
-  year?: number;
   cell?: string[];
+}
+
+export interface CartProduct {
+  itemId: string;
+  category: Category;
+  name: string;
+  price: number;
+  fullPrice: number;
+  image: string;
+  capacity?: string;
+  color?: string;
 }
 
 export interface CartItem {
   id: string;
   quantity: number;
-  product: Product;
+  product: CartProduct;
 }

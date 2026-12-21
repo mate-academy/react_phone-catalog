@@ -1,54 +1,50 @@
 .page {
-  display: grid;
-  gap: 80px;
-  width: 100%;
-  min-width: 0;
-}
-
-.page h1 {
-  margin-bottom: -40px;
-  font-size: 48px;
-  line-height: 56px;
-  letter-spacing: 0;
+  padding-block: 24px 96px;
 }
 
 .hero {
-  display: grid;
-  gap: 16px;
-  width: 100%;
-  max-width: var(--page-max-width);
-  margin-inline: auto;
-  min-width: 0;
+  margin-bottom: 72px;
 }
 
 .section {
-  width: 100%;
-  max-width: var(--page-max-width);
-  margin-inline: auto;
-  min-width: 0;
-  overflow: hidden;
+  margin-bottom: 72px;
 }
 
-.section h2 {
+.title {
   margin-bottom: 24px;
-  font-size: 32px;
-  line-height: 41px;
+  font-size: var(--fs-2xl);
+  font-weight: 700;
 }
 
-.empty {
+.cta {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 72px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-alt);
   text-align: center;
-  padding: 2rem;
-  color: #334155;
 }
 
-@media (max-width: 640px) {
+.cta h2 {
+  margin: 0;
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+}
+
+.cta p {
+  margin-bottom: 16px;
+  color: var(--color-muted);
+  font-size: var(--fs-lg);
+}
+
+@media (max-width: 734px) {
   .page {
-    gap: 56px;
+    padding-block: 12px 64px;
   }
 
-  .page h1 {
-    margin-bottom: -24px;
-    font-size: 32px;
-    line-height: 41px;
+  .hero,
+  .section {
+    margin-bottom: 48px;
   }
 }

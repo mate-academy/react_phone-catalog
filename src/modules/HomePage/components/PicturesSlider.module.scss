@@ -1,123 +1,175 @@
 .slider {
   position: relative;
+}
+
+.viewport {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.slide {
   display: grid;
-  grid-template-columns: 32px minmax(0, 1fr) 32px;
-  gap: 16px;
-  overflow: visible;
-  background: transparent;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 24px;
+  min-height: 520px;
+  padding: 56px 64px;
+  color: var(--color-ink);
+  cursor: grab;
+}
+
+.slide:active {
+  cursor: grabbing;
+}
+
+.dark {
+  color: var(--color-on-dark);
+}
+
+.copy {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.copy h2 {
+  margin: 0;
+  max-width: 12ch;
+  font-size: var(--fs-hero);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.text {
+  max-width: 38ch;
+  margin: 4px 0 12px;
+  font-size: var(--fs-lg);
+  opacity: 0.85;
+}
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.dark .learn {
+  color: var(--color-accent-on-dark);
+}
+
+.image {
   width: 100%;
-  max-width: 100%;
-  min-width: 0;
+  max-width: 560px;
+  height: auto;
+  margin-inline: auto;
+  mix-blend-mode: darken;
+  user-select: none;
 }
 
-.slider img {
-  grid-column: 2;
-  width: 100%;
-  max-height: 400px;
-  min-height: 320px;
-  display: block;
-  object-fit: contain;
-  object-position: center;
-  aspect-ratio: 1040 / 400;
+.dark .image {
+  mix-blend-mode: normal;
 }
 
-.orderButton {
-  position: absolute;
-  left: calc(28px + 7%);
-  bottom: 15%;
-  display: grid;
-  place-items: center;
-  width: min(20vw, 200px);
-  height: 60px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  border-radius: 999px;
-  color: transparent;
-  text-decoration: none;
-}
-
-.orderButton:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 3px;
-}
-
-.navigation {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  grid-template-columns: 32px minmax(0, 1fr) 32px;
-  pointer-events: none;
-}
-
-.navigation button {
-  width: 32px;
-  height: 100%;
-  border: 1px solid var(--color-icons);
-  background: var(--color-white);
-  padding: 0;
-  border-radius: 0;
-  cursor: pointer;
-  pointer-events: auto;
-  transition: background-color 0.2s ease, transform 0.2s ease,
-    box-shadow 0.2s ease;
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
 }
 
 .dots {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: -24px;
   display: flex;
-  gap: 14px;
+  gap: 8px;
 }
 
-.dots button {
-  flex: 0 0 14px;
-  width: 14px;
-  min-width: 14px;
-  max-width: 14px;
-  height: 4px;
-  min-height: 4px;
-  max-height: 4px;
-  border-radius: 0;
-  background: var(--color-elements);
-  border: none;
+.dot {
+  position: relative;
+  width: 36px;
+  height: 6px;
   padding: 0;
-  cursor: pointer;
-  appearance: none;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-line);
+  overflow: hidden;
+  transition: width var(--dur) var(--ease);
 }
 
-.dots button:hover,
-.dots button.active {
-  background: var(--color-primary);
+.dot[aria-selected='true'] {
+  width: 56px;
 }
 
-.navigation button:last-child {
-  grid-column: 3;
+.dot:hover {
+  background: var(--color-muted);
 }
 
-.navigation button:hover {
-  background: var(--color-hover);
-  box-shadow: none;
-  transform: none;
+.progress {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--color-text);
+  transform-origin: left;
 }
 
-@media (max-width: 560px) {
-  .slider {
+.arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.arrows button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-bg-alt);
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.arrows button:hover {
+  background: var(--color-line-soft);
+}
+
+.arrows button:active {
+  transform: scale(0.92);
+}
+
+@media (max-width: 860px) {
+  .slide {
     grid-template-columns: 1fr;
+    min-height: 0;
+    padding: 36px 24px 8px;
+    text-align: left;
   }
 
-  .slider img {
-    grid-column: 1;
-    max-height: 280px;
-    min-height: 240px;
-    aspect-ratio: 4 / 3;
+  .image {
+    max-width: 300px;
+    order: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .dots {
+    gap: 6px;
   }
 
-  .navigation {
-    display: none;
+  .dot {
+    width: 20px;
   }
 
-  .orderButton {
-    display: none;
+  .dot[aria-selected='true'] {
+    width: 36px;
   }
 }

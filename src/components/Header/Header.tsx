@@ -1,141 +1,165 @@
-import { useEffect, useMemo, useState } from 'react';
-import {
-  Link,
-  useLocation,
-  useNavigate,
-  useSearchParams,
-} from 'react-router-dom';
+import { AnimatePresence, motion } from 'motion/react';
+import { useEffect, useRef, useState } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useCart } from '../../contexts/CartContext';
 import { useFavorites } from '../../contexts/FavoritesContext';
-import { getAssetPath } from '../../utils/assets';
+import { useBodyLock } from '../../hooks/useBodyLock';
+import { useFocusTrap } from '../../hooks/useFocusTrap';
+import { categories } from '../../services/products';
+import { Icon } from '../Icon';
+import { LogoMark } from '../Logo';
+import { SearchOverlay } from '../SearchOverlay';
+import { ThemeToggle } from '../ThemeToggle';
 import styles from './Header.module.scss';
 
-const searchRoutes = ['/phones', '/tablets', '/accessories', '/favorites'];
-const favoriteIcon = getAssetPath('img/figma/Vector (Stroke).svg');
-const cartIcon = getAssetPath('img/figma/Group 17.svg');
+const Badge = ({ count }: { count: number }) => (
+  <AnimatePresence initial={false}>
+    {count > 0 && (
+      <motion.span
+        key={count}
+        className={styles.badge}
+        initial={{ scale: 0.4, opacity: 0 }}
+        animate={{ scale: 1, opacity: 1 }}
+        exit={{ scale: 0.4, opacity: 0 }}
+        transition={{ type: 'spring', stiffness: 700, damping: 18 }}
+        aria-hidden="true"
+      >
+        {count}
+      </motion.span>
+    )}
+  </AnimatePresence>
+);
 
 export const Header = () => {
   const location = useLocation();
-  const navigate = useNavigate();
-  const [searchParams, setSearchParams] = useSearchParams();
-  const [value, setValue] = useState(searchParams.get('query') ?? '');
-  const [isSearchFocused, setIsSearchFocused] = useState(false);
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { totalQuantity } = useCart();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
+  const { totalQuantity, openDrawer } = useCart();
   const { count } = useFavorites();
-  const isFavoritesActive = location.pathname.startsWith('/favorites');
-  const isCartActive = location.pathname.startsWith('/cart');
 
-  const isSearchPage = useMemo(
-    () => searchRoutes.some(route => location.pathname.startsWith(route)),
-    [location.pathname],
-  );
+  useBodyLock(menuOpen);
+  useFocusTrap(menuRef, menuOpen, () => setMenuOpen(false));
 
   useEffect(() => {
-    setValue(new URLSearchParams(location.search).get('query') ?? '');
-    setIsMenuOpen(false);
-  }, [location.search]);
-
-  useEffect(() => {
-    setIsMenuOpen(false);
+    setMenuOpen(false);
   }, [location.pathname]);
 
   useEffect(() => {
-    if (!isSearchPage) {
-      return undefined;
-    }
-
-    const timer = window.setTimeout(() => {
-      const nextParams = new URLSearchParams(searchParams);
-
-      if (value) {
-        nextParams.set('query', value);
-      } else {
-        nextParams.delete('query');
+    const onKeyDown = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        setSearchOpen(open => !open);
       }
-
-      setSearchParams(nextParams, { replace: true });
-    }, 300);
-
-    return () => {
-      window.clearTimeout(timer);
     };
-  }, [value, isSearchPage, searchParams, setSearchParams]);
+
+    document.addEventListener('keydown', onKeyDown);
+
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   return (
-    <header className={styles.header}>
-      <div className={styles.container}>
-        <Link to="/" className={styles.logo}>
-          <span>Nice Gadgets</span>
-        </Link>
+    <>
+      <header className={styles.header}>
+        <div className={`container ${styles.bar}`}>
+          <Link to="/" className={styles.logo} aria-label="Nice Gadgets home">
+            <LogoMark size={26} className={styles.mark} />
+            Nice Gadgets
+          </Link>
 
-        <button
-          type="button"
-          className={styles.menuButton}
-          onClick={() => setIsMenuOpen(current => !current)}
-          aria-label="Toggle navigation"
-          aria-expanded={isMenuOpen}
-        >
-          <i
-            className={isMenuOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'}
-            aria-hidden="true"
-          />
-        </button>
+          <nav className={styles.nav} aria-label="Main">
+            {categories.map(item => (
+              <NavLink
+                key={item.category}
+                to={item.path}
+                className={({ isActive }) =>
+                  `${styles.link} ${isActive ? styles.linkActive : ''}`
+                }
+              >
+                {item.label}
+              </NavLink>
+            ))}
+          </nav>
 
-        <nav
-          className={`${styles.navigation} ${
-            isMenuOpen ? styles.navigationOpen : ''
-          }`}
-        >
-          <Link to="/phones">Phones</Link>
-          <Link to="/tablets">Tablets</Link>
-          <Link to="/accessories">Accessories</Link>
-          <Link to="/favorites">Favorites</Link>
-          <Link to="/cart">Cart</Link>
-        </nav>
-
-        <div
-          className={`${styles.actions} ${
-            isSearchFocused ? styles.actionsWithFocusedSearch : ''
-          }`}
-        >
-          {isSearchPage && (
-            <input
-              className={styles.search}
-              type="search"
-              placeholder="Search products"
-              value={value}
-              onChange={event => setValue(event.target.value)}
-              onBlur={() => setIsSearchFocused(false)}
-              onFocus={() => setIsSearchFocused(true)}
-            />
-          )}
-          <button
-            type="button"
-            className={`${styles.navButton} ${
-              isFavoritesActive ? styles.navButtonActive : ''
-            }`}
-            onClick={() => navigate('/favorites')}
-            aria-label="Open favorites"
-          >
-            <img src={favoriteIcon} alt="" className={styles.actionIcon} />
-            {count > 0 && <span className={styles.badge}>{count}</span>}
-          </button>
-          <button
-            type="button"
-            className={`${styles.navButton} ${
-              isCartActive ? styles.navButtonActive : ''
-            }`}
-            onClick={() => navigate('/cart')}
-            aria-label="Open cart"
-          >
-            <img src={cartIcon} alt="" className={styles.actionIcon} />
-            {totalQuantity > 0 && (
-              <span className={styles.badge}>{totalQuantity}</span>
-            )}
-          </button>
+          <div className={styles.actions}>
+            <ThemeToggle />
+            <button
+              type="button"
+              className={styles.iconButton}
+              onClick={() => setSearchOpen(true)}
+              aria-label="Search (Ctrl K)"
+            >
+              <Icon name="search" />
+            </button>
+            <Link
+              to="/favorites"
+              className={styles.iconButton}
+              aria-label={`Favorites, ${count} items`}
+            >
+              <Icon name="heart" />
+              <Badge count={count} />
+            </Link>
+            <button
+              type="button"
+              className={styles.iconButton}
+              onClick={openDrawer}
+              aria-label={`Open bag, ${totalQuantity} items`}
+              data-testid="bag-button"
+            >
+              <Icon name="bag" />
+              <Badge count={totalQuantity} />
+            </button>
+            <button
+              type="button"
+              className={`${styles.iconButton} ${styles.menuButton}`}
+              onClick={() => setMenuOpen(open => !open)}
+              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={menuOpen}
+            >
+              <Icon name={menuOpen ? 'close' : 'menu'} />
+            </button>
+          </div>
         </div>
-      </div>
-    </header>
+      </header>
+
+      <AnimatePresence>
+        {menuOpen && (
+          <motion.div
+            ref={menuRef}
+            className={styles.sheet}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.25 }}
+          >
+            <nav className={styles.sheetNav} aria-label="Mobile">
+              {[
+                { path: '/', label: 'Home' },
+                ...categories.map(item => ({
+                  path: item.path,
+                  label: item.label,
+                })),
+                { path: '/favorites', label: 'Favorites' },
+                { path: '/cart', label: 'Bag' },
+              ].map((item, index) => (
+                <motion.div
+                  key={item.path}
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.05 * index, duration: 0.4 }}
+                >
+                  <Link to={item.path}>{item.label}</Link>
+                </motion.div>
+              ))}
+            </nav>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      <SearchOverlay open={searchOpen} onClose={() => setSearchOpen(false)} />
+    </>
   );
 };
