@@ -42,7 +42,6 @@ export const ProductDetailsPage = () => {
   const namespaceRef = useRef('');
   const [status, setStatus] = useState<Status>('loading');
   const [currentImage, setCurrentImage] = useState('');
-  const [zoom, setZoom] = useState<{ x: number; y: number } | null>(null);
   const { addToCart, removeFromCart, isInCart } = useCart();
   const { toggleFavorite, isFavorite } = useFavorites();
 
@@ -180,18 +179,7 @@ export const ProductDetailsPage = () => {
 
       <section className={styles.details}>
         <div className={styles.gallery}>
-          <div
-            className={styles.stage}
-            onMouseMove={event => {
-              const rect = event.currentTarget.getBoundingClientRect();
-
-              setZoom({
-                x: ((event.clientX - rect.left) / rect.width) * 100,
-                y: ((event.clientY - rect.top) / rect.height) * 100,
-              });
-            }}
-            onMouseLeave={() => setZoom(null)}
-          >
+          <div className={styles.stage}>
             <AnimatePresence mode="popLayout" initial={false}>
               <motion.img
                 key={currentImage}
@@ -200,10 +188,6 @@ export const ProductDetailsPage = () => {
                 width={640}
                 height={640}
                 className={styles.mainImage}
-                style={{
-                  transformOrigin: zoom ? `${zoom.x}% ${zoom.y}%` : 'center',
-                  scale: zoom ? 1.7 : 1,
-                }}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}

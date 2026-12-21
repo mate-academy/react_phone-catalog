@@ -37,7 +37,6 @@
   border-radius: var(--radius-lg);
   background: var(--color-bg-alt);
   overflow: hidden;
-  cursor: zoom-in;
 }
 
 .mainImage {
@@ -45,7 +44,6 @@
   width: 86%;
   height: 86%;
   object-fit: contain;
-  transition: scale 0.25s var(--ease);
 }
 
 .thumbs {
@@ -333,10 +331,6 @@
 
   .gallery {
     position: static;
-  }
-
-  .stage {
-    cursor: default;
   }
 
   .info {

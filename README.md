@@ -151,3 +151,13 @@ Show `input:search` in the header when a page contains a `ProductList` to search
 - Tests: `npm run test:unit` (Vitest), `npm run test:e2e` (Playwright, 375 / 768 / 1440).
 - Disclaimer: demo store, not affiliated with Apple Inc. Product names and any product photos belong to their respective owners.
 - Photos: `public/img/photos/*` are official press images from [Apple Newsroom](https://www.apple.com/newsroom/) (© Apple Inc.), used here only for a non-commercial portfolio demo. Other new models still use neutral placeholder illustrations from `public/img/new/`.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Home, light](docs/screenshots/01-home-light.png) | ![Home, dark](docs/screenshots/02-home-dark.png) |
+| ![Hot prices](docs/screenshots/03-hot-prices.png) | ![Mac, dark](docs/screenshots/04-mac-dark.png) |
+| ![Product page](docs/screenshots/05-product-light.png) | ![Specs, dark](docs/screenshots/06-product-specs-dark.png) |
+| ![Bag drawer](docs/screenshots/07-bag-drawer.png) | ![Checkout](docs/screenshots/08-checkout.png) |
+| ![Order confirmed](docs/screenshots/09-order-confirmed.png) | ![Mobile product page](docs/screenshots/10-mobile-product.png) |
