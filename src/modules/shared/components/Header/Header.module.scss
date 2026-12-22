@@ -1,3 +1,6 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
 .header {
   position: sticky;
   top: 0;
@@ -62,13 +65,7 @@
   }
 
   &--active::after {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    height: 3px;
-    background-color: #313237;
-    content: '';
+    @include active-underline;
   }
 }
 
@@ -87,6 +84,8 @@
   color: #06070a;
   transition: color 0.2s;
 
+  position: relative;
+
   &:hover {
     color: #89939a;
   }
@@ -94,6 +93,31 @@
   &-icon {
     width: 16px;
     height: 16px;
+  }
+
+  &-notify {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+
+    min-width: 14px;
+    height: 14px;
+    padding: 0 3px;
+    box-shadow: 0 0 0 1px white;
+    border-radius: 50%;
+    background-color: $acentColor;
+    color: white;
+
+    @include notify-text;
+
+    top: calc(50% - 14px);
+    left: 50%;
+  }
+
+  &--active::after {
+    @include active-underline;
   }
 }
 

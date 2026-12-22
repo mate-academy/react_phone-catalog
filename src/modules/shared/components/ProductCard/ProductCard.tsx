@@ -4,6 +4,8 @@ import { Product } from '../../types/Product';
 
 import styles from './ProductCard.module.scss';
 import favouritesIcon from '../../images/icons/favourites.svg';
+import favouritesFilledIcon from '../../images/icons/favourites-filled.svg';
+import { useFavorites } from '../../context/FavoritesProvider';
 
 type Props = {
   product: Product;
@@ -11,7 +13,9 @@ type Props = {
 };
 
 export const ProductCard = ({ product, showDiscount }: Props) => {
+  const { favorites, toggleFavorite } = useFavorites();
   const productLink = `/product/${product.itemId}`;
+  const isFavorite = favorites.includes(product.itemId);
 
   const specs = [
     { name: 'Screen', value: product.screen },
@@ -66,11 +70,12 @@ export const ProductCard = ({ product, showDiscount }: Props) => {
             styles['product__button--favorite'],
           )}
           type="button"
-          aria-label="Add to favorites"
+          onClick={() => toggleFavorite(product.itemId)}
+          aria-label={isFavorite ? 'Remove from favorites' : 'Add to favorites'}
         >
           <img
             className={styles['product__button-icon']}
-            src={favouritesIcon}
+            src={isFavorite ? favouritesFilledIcon : favouritesIcon}
             alt=""
           />
         </button>

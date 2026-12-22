@@ -6,9 +6,13 @@ import favouritesIcon from '../../images/icons/favourites.svg';
 import menuIcon from '../../images/icons/menu.svg';
 import logoIcon from '../../images/Logo.png';
 import styles from './Header.module.scss';
+import { useFavorites } from '../../context/FavoritesProvider';
+import classNames from 'classnames';
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { favorites } = useFavorites();
+  // const { cart } = useCart();
 
   const closeMenu = () => setIsMenuOpen(false);
   const navItems = [
@@ -54,7 +58,11 @@ export const Header = () => {
 
       <div className={styles.header__actions}>
         <NavLink
-          className={styles.header__action}
+          className={({ isActive }) =>
+            classNames(styles.header__action, {
+              [styles['header__action--active']]: isActive,
+            })
+          }
           to="/favorites"
           aria-label="Favorites"
         >
@@ -63,9 +71,18 @@ export const Header = () => {
             src={favouritesIcon}
             alt=""
           />
+          {favorites.length > 0 && (
+            <span className={styles['header__action-notify']}>
+              {favorites.length}
+            </span>
+          )}
         </NavLink>
         <NavLink
-          className={styles.header__action}
+          className={({ isActive }) =>
+            classNames(styles.header__action, {
+              [styles['header__action--active']]: isActive,
+            })
+          }
           to="/cart"
           aria-label="Shopping cart"
         >
@@ -74,6 +91,11 @@ export const Header = () => {
             src={cartIcon}
             alt=""
           />
+          {/* {cart.length > 0 && (
+            <span className={styles['header__action-notify']}>
+              {cart.length}
+            </span>
+          )} */}
         </NavLink>
       </div>
 

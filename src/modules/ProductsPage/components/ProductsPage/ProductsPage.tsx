@@ -1,47 +1,33 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import classNames from 'classnames';
 import { useSearchParams } from 'react-router-dom';
 
 import styles from './ProductsPage.module.scss';
-import { CategoryName, Product } from '../../../shared/types/Product';
-import { getProducts } from '../../../shared/api/products';
+import { CategoryName } from '../../../shared/types/Product';
 import { ProductList } from '../../../shared/components/ProductList';
 import { sortBy } from '../../../shared/utils/products';
 import { Sort, sortOptions } from '../../../shared/constants/SortOptions';
 import { Loader } from '../../../shared/components/Loader';
 import { perPageOptions } from '../../../shared/constants/PerPageOptions';
 import { Pagination } from '../Pagination';
+import { useProducts } from '../../../shared/hooks/useProducts';
+import { ErrorMessage } from '../../../shared/components/ErrorMessage';
 
 export const ProductsPage = ({ category }: { category: CategoryName }) => {
+  const { products: allProducts, isLoading, hasError, reload } = useProducts();
+  const products = useMemo(() => {
+    return allProducts.filter(product => product.category === category);
+  }, [allProducts, category]);
   const [searchParams, setSearchParams] = useSearchParams();
   const sort = (searchParams.get('sort') || 'age') as Sort;
   const perPage =
     perPageOptions.find(opt => opt === searchParams.get('perPage')) ?? 'all';
 
-  const [products, setProducts] = useState<Product[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [hasError, setHasError] = useState(false);
-  const [retryCount, setRetryCount] = useState(0);
-
-  const pageFromUrl = Number(searchParams.get('page') || 1);
+  const pageFromUrl = Number(searchParams.get('page')) || 1;
   const totalPages =
     perPage === 'all' ? 1 : Math.max(1, Math.ceil(products.length / +perPage));
   const currentPage = Math.min(Math.max(pageFromUrl, 1), totalPages);
   const start = (currentPage - 1) * +perPage;
-
-  useEffect(() => {
-    setIsLoading(true);
-    setHasError(false);
-
-    getProducts()
-      .then(newProducts => {
-        setProducts(
-          newProducts.filter(product => product.category === category),
-        );
-      })
-      .catch(() => setHasError(true))
-      .finally(() => setIsLoading(false));
-  }, [category, retryCount]);
 
   const categoryTitleRaw = category[0].toUpperCase() + category.slice(1);
   const categoryTitle =
@@ -82,17 +68,7 @@ export const ProductsPage = ({ category }: { category: CategoryName }) => {
           <Loader />
         </div>
       )}
-      {hasError && (
-        <div className={styles.category__notify}>
-          <h2 className={styles.category__notifyTitle}>Something went wrong</h2>
-          <button
-            className={styles.category__notifyButton}
-            onClick={() => setRetryCount(prevRetryCount => prevRetryCount + 1)}
-          >
-            Reload
-          </button>
-        </div>
-      )}
+      {hasError && <ErrorMessage onReload={reload} />}
       {!isLoading && !hasError && products.length === 0 && (
         <h2 className={styles.category__notify}>There are no {category} yet</h2>
       )}

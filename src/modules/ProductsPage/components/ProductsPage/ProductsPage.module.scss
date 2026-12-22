@@ -16,6 +16,10 @@
     grid-column: 1 / -1
   }
 
+  &__notify {
+    grid-column: 1 / -1
+  }
+
   &__title {
     @include h1;
 
@@ -74,31 +78,5 @@
     display: flex;
     justify-self: center;
     grid-column: 1 / -1;
-  }
-
-  &__notify {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    grid-column: 1 / -1
-  }
-
-  &__notifyTitle {
-    @include h2;
-
-    color: $redColor;
-  }
-
-  &__notifyButton {
-    height: 48px;
-    border-radius: 48px;
-    padding: 12px;
-    color: $elementsColor;
-    background-color: $secondaryColor;
-      transition: background-color $transitionDuration;
-
-      &:hover {
-        background-color: $primaryColor;
-      }
   }
 }

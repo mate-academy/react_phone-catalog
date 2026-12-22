@@ -57,6 +57,12 @@
   line-height: 100%;
 }
 
+@mixin notify-text {
+  font-weight: 600;
+  font-size: 9px;
+  text-align: center;
+}
+
 @mixin title-font {
   font-weight: 600;
   font-size: 14px;
@@ -87,6 +93,16 @@
   font-size: 12px;
   line-height: 100%;
   text-align: right;
+}
+
+@mixin active-underline {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background-color: #313237;
+  content: '';
 }
 
 @mixin page-grid {
