@@ -1,11 +1,12 @@
 import cn from 'classnames';
 import { Link } from 'react-router-dom';
 import { Product } from '../../types/Product';
-
 import styles from './ProductCard.module.scss';
+
+import { useCart } from '../../context/CartProvider';
+import { useFavorites } from '../../context/FavoritesProvider';
 import favouritesIcon from '../../images/icons/favourites.svg';
 import favouritesFilledIcon from '../../images/icons/favourites-filled.svg';
-import { useFavorites } from '../../context/FavoritesProvider';
 
 type Props = {
   product: Product;
@@ -14,8 +15,10 @@ type Props = {
 
 export const ProductCard = ({ product, showDiscount }: Props) => {
   const { favorites, toggleFavorite } = useFavorites();
+  const { cartItems, addToCart } = useCart();
   const productLink = `/product/${product.itemId}`;
   const isFavorite = favorites.includes(product.itemId);
+  const isInCart = cartItems.some(item => item.id === product.itemId);
 
   const specs = [
     { name: 'Screen', value: product.screen },
@@ -57,11 +60,14 @@ export const ProductCard = ({ product, showDiscount }: Props) => {
         <button
           className={cn(
             styles.product__button,
-            styles['product__button--cart'],
+            isInCart
+              ? styles['product__button--cartAdded']
+              : styles['product__button--cart'],
           )}
           type="button"
+          onClick={() => addToCart(product)}
         >
-          Add to cart
+          {isInCart ? 'Added to cart' : 'Add to cart'}
         </button>
 
         <button

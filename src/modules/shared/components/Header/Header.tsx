@@ -8,11 +8,12 @@ import logoIcon from '../../images/Logo.png';
 import styles from './Header.module.scss';
 import { useFavorites } from '../../context/FavoritesProvider';
 import classNames from 'classnames';
+import { useCart } from '../../context/CartProvider';
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { favorites } = useFavorites();
-  // const { cart } = useCart();
+  const { totalQuantity } = useCart();
 
   const closeMenu = () => setIsMenuOpen(false);
   const navItems = [
@@ -91,11 +92,11 @@ export const Header = () => {
             src={cartIcon}
             alt=""
           />
-          {/* {cart.length > 0 && (
+          {totalQuantity > 0 && (
             <span className={styles['header__action-notify']}>
-              {cart.length}
+              {totalQuantity}
             </span>
-          )} */}
+          )}
         </NavLink>
       </div>
 
