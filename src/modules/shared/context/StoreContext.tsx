@@ -103,13 +103,12 @@ export const StoreProvider = ({ children }: { children: ReactNode }) => {
 
   useEffect(() => {
     let cancelled = false;
-    
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL
-  : `${import.meta.env.BASE_URL}/`;
 
-fetch(`${baseUrl}api/products.json`)
+    const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+      ? import.meta.env.BASE_URL
+      : `${import.meta.env.BASE_URL}/`;
 
+    fetch(`${baseUrl}api/products.json`)
       .then(res => {
         if (!res.ok) {
           throw new Error(`Failed to load products: ${res.status}`);
