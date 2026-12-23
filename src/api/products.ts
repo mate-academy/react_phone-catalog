@@ -1,4 +1,5 @@
 import { Product } from '@/types/Product';
+import { getAssetUrl } from '@/utils/assetUrl';
 
 export type Category = 'phones' | 'tablets' | 'accessories';
 
@@ -29,12 +30,10 @@ export interface ProductDetails {
   cell: string[];
 }
 
-const BASE_URL = '/api';
-
 const CATEGORY_FILES: Record<Category, string> = {
-  phones: `${BASE_URL}/phones.json`,
-  tablets: `${BASE_URL}/tablets.json`,
-  accessories: `${BASE_URL}/accessories.json`,
+  phones: getAssetUrl('api/phones.json'),
+  tablets: getAssetUrl('api/tablets.json'),
+  accessories: getAssetUrl('api/accessories.json'),
 };
 
 const fetchJson = async <T>(url: string): Promise<T> => {
@@ -64,7 +63,7 @@ const shuffleArray = <T>(items: T[]): T[] => {
 };
 
 export const getProducts = (): Promise<Product[]> =>
-  fetchJson<Product[]>(`${BASE_URL}/products.json`);
+  fetchJson<Product[]>(getAssetUrl('api/products.json'));
 
 export const getProductsByCategory = async (
   category: Category,

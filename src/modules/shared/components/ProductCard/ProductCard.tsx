@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import styles from './ProductCard.module.scss';
 import { Product, ProductSpec } from '@/types/Product';
 import { HeartIcon } from '@/icons/HeartIcon';
+import { getAssetUrl } from '@/utils/assetUrl';
 
 type ProductCardProps = {
   product: Product;
@@ -16,15 +17,7 @@ const resolveImageSrc = (product: Product): string => {
   const candidate =
     product.image ?? (Array.isArray(product.images) ? product.images[0] : '');
 
-  if (!candidate) {
-    return '';
-  }
-
-  if (candidate.startsWith('/') || candidate.startsWith('http')) {
-    return candidate;
-  }
-
-  return `/${candidate}`;
+  return getAssetUrl(candidate);
 };
 
 export const ProductCard = ({

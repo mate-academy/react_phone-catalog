@@ -8,6 +8,7 @@ import {
   useState,
 } from 'react';
 import { Product } from '@/types/Product';
+import { getAssetUrl } from '@/utils/assetUrl';
 
 type CartQuantities = Record<string, number>;
 
@@ -104,11 +105,7 @@ export const StoreProvider = ({ children }: { children: ReactNode }) => {
   useEffect(() => {
     let cancelled = false;
 
-    const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-      ? import.meta.env.BASE_URL
-      : `${import.meta.env.BASE_URL}/`;
-
-    fetch(`${baseUrl}api/products.json`)
+    fetch(getAssetUrl('api/products.json'))
       .then(res => {
         if (!res.ok) {
           throw new Error(`Failed to load products: ${res.status}`);

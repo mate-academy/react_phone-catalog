@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import styles from './ProductGallery.module.scss';
+import { getAssetUrl } from '@/utils/assetUrl';
 
 interface ProductGalleryProps {
   images: string[];
@@ -17,11 +18,12 @@ export const ProductGallery = ({
   }, [images]);
 
   const currentImage = images[activeIndex] ?? images[0];
+  const currentImageSrc = currentImage ? getAssetUrl(currentImage) : '';
 
   return (
     <div className={styles.gallery}>
       <div className={styles.gallery__main}>
-        {currentImage && <img src={`/${currentImage}`} alt={productName} />}
+        {currentImageSrc && <img src={currentImageSrc} alt={productName} />}
       </div>
 
       <ul className={styles.gallery__thumbs}>
@@ -36,7 +38,7 @@ export const ProductGallery = ({
               aria-label={`Show image ${index + 1}`}
               aria-pressed={index === activeIndex}
             >
-              <img src={`/${image}`} alt="" aria-hidden="true" />
+              <img src={getAssetUrl(image)} alt="" aria-hidden="true" />
             </button>
           </li>
         ))}
