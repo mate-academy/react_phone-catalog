@@ -55,6 +55,25 @@
     }
   }
 
+  &__top-text {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    color: $color-secondary;
+  }
+
+  &__top-icon {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #b4bdc4;
+
+    img {
+      display: block;
+      width: 16px;
+      height: 16px;
+    }
+  }
+
   &__top-btn {
     display: inline-flex;
     align-items: center;
@@ -80,25 +99,6 @@
       .footer__top-icon {
         border-color: $color-primary;
       }
-    }
-  }
-
-  &__top-text {
-    font-size: 12px;
-    font-weight: 700;
-    line-height: 1;
-    color: $color-secondary;
-  }
-
-  &__top-icon {
-    width: 32px;
-    height: 32px;
-    border: 1px solid #b4bdc4;
-
-    img {
-      display: block;
-      width: 16px;
-      height: 16px;
     }
   }
 

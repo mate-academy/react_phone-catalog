@@ -20,10 +20,6 @@
     color 0.2s ease,
     opacity 0.2s ease;
 
-  &:hover:not(:disabled) {
-    border-color: $color-primary;
-  }
-
   &:focus-visible {
     outline: 2px solid $color-primary;
     outline-offset: 2px;
@@ -49,6 +45,10 @@
     cursor: not-allowed;
     pointer-events: none;
   }
+
+   &:hover:not(:disabled) {
+    border-color: $color-primary;
+  }
 }
 
 .btn-circle {
@@ -68,10 +68,6 @@
     border-color 0.2s ease,
     opacity 0.2s ease;
 
-  &:hover:not(:disabled) {
-    border-color: $color-icons;
-  }
-
   &:focus-visible {
     outline: 2px solid $color-icons;
     outline-offset: 2px;
@@ -83,6 +79,11 @@
     &:hover:not(:disabled) {
       border-color: $color-icons;
     }
+  }
+
+
+  &:hover:not(:disabled) {
+    border-color: $color-icons;
   }
 }
 

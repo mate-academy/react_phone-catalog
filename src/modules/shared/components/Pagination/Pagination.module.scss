@@ -34,13 +34,8 @@
     background-color 180ms ease,
     color 180ms ease;
 
-  &:hover:not(:disabled):not([aria-current='page']) {
-    border-color: $color-primary;
-    transform: translateY(-1px);
-  }
-
-  &:active:not(:disabled) {
-    transform: scale(0.95);
+  &--arrow {
+    border-color: $color-icons;
   }
 
   &[aria-current='page'] {
@@ -50,15 +45,20 @@
     cursor: default;
   }
 
-  &--arrow {
-    border-color: $color-icons;
-  }
-
   &:disabled {
     border-color: $color-elements-default;
     color: $color-icons;
     transform: none;
     cursor: not-allowed;
+  }
+
+  &:hover:not(:disabled, [aria-current='page']) {
+    border-color: $color-primary;
+    transform: translateY(-1px);
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.95);
   }
 
   @media (prefers-reduced-motion: reduce) {

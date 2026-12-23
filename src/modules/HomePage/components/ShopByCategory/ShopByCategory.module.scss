@@ -20,10 +20,6 @@
     width: 100%;
     text-decoration: none;
     color: inherit;
-
-    &:hover .shopByCategory__img {
-      transform: scale(1.1);
-    }
   }
 
   &__img-box {
@@ -38,6 +34,10 @@
     height: 100%;
     object-fit: cover;
     transition: transform 0.3s ease;
+  }
+
+  &__card:hover &__img {
+    transform: scale(1.1);
   }
 
   &__name {

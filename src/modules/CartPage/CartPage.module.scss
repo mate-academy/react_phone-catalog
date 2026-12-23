@@ -183,14 +183,14 @@
     line-height: 1;
     cursor: pointer;
 
-    &:hover:not(:disabled) {
-      border-color: $color-primary;
-    }
-
     &:disabled {
       border-color: $color-elements-default;
       color: $color-icons;
       cursor: not-allowed;
+    }
+
+    &:not(:disabled):hover {
+      border-color: $color-primary;
     }
   }
 

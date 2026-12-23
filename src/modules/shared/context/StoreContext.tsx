@@ -89,9 +89,7 @@ const loadCartFromStorage = (key: string): CartQuantities => {
 const saveToStorage = (key: string, value: unknown) => {
   try {
     localStorage.setItem(key, JSON.stringify(value));
-  } catch {
-    
-  }
+  } catch {}
 };
 
 export const StoreProvider = ({ children }: { children: ReactNode }) => {
@@ -105,8 +103,13 @@ export const StoreProvider = ({ children }: { children: ReactNode }) => {
 
   useEffect(() => {
     let cancelled = false;
+    
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 
-    fetch('/api/products.json')
+fetch(`${baseUrl}api/products.json`)
+
       .then(res => {
         if (!res.ok) {
           throw new Error(`Failed to load products: ${res.status}`);
