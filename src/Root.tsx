@@ -13,17 +13,17 @@ import { PageNotFound } from './pages/PageNotFound';
 import { RightsPage } from './pages/RightsPage';
 
 export const Root = () => {
-  // useEffect(() => {
-  //   history.scrollRestoration = 'manual';
+  useEffect(() => {
+    history.scrollRestoration = 'manual';
 
-  //   return () => {
-  //     history.scrollRestoration = 'auto';
-  //   };
-  // }, []);
+    return () => {
+      history.scrollRestoration = 'auto';
+    };
+  }, []);
 
   return (
     <HashRouter>
-      {/* <ScrollToTop /> */}
+      <ScrollToTop />
       <PageTitle />
 
       <Routes>

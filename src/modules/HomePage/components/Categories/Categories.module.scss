@@ -30,7 +30,7 @@
   &:hover {
     transform: scale(1.1);
 
-    @include on-desktop {
+    @include on-tablet {
       transform: scale(1.05);
     }
   }

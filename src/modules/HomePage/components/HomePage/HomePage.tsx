@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { CardSlider } from '../CardSlider';
 import { Categories } from '../Categories';
 import { Slider } from '../Slider';
@@ -10,16 +10,16 @@ export const HomePage = () => {
   const [goods, setGoods] = useState<Good[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
-  const timerLoaderRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
   useEffect(() => {
+    let timerLoader: ReturnType<typeof setTimeout> | null = null;
+
     const loadGoods = async () => {
       try {
         const products = await getAll();
 
         setGoods(products);
       } finally {
-        timerLoaderRef.current = setTimeout(() => {
+        timerLoader = setTimeout(() => {
           setIsLoading(false);
         }, 100);
       }
@@ -28,8 +28,8 @@ export const HomePage = () => {
     loadGoods();
 
     return () => {
-      if (timerLoaderRef.current) {
-        clearTimeout(timerLoaderRef.current);
+      if (timerLoader) {
+        clearTimeout(timerLoader);
       }
     };
   }, []);

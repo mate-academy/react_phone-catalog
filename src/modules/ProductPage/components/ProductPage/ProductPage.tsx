@@ -30,8 +30,6 @@ export const ProductPage: React.FC<Props> = ({ category }) => {
 
   const timerLoaderRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const timerScrollRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
   const [searchParams, setSearchParams] = useSearchParams();
 
   const isSort = (value: string): value is Sort => {
@@ -83,7 +81,7 @@ export const ProductPage: React.FC<Props> = ({ category }) => {
   }, [category]);
 
   useEffect(() => {
-    timerScrollRef.current = setTimeout(() => {
+    const timer = setTimeout(() => {
       window.scrollTo({
         top: 0,
         behavior: 'smooth',
@@ -91,9 +89,7 @@ export const ProductPage: React.FC<Props> = ({ category }) => {
     }, 400);
 
     return () => {
-      if (timerScrollRef.current) {
-        clearTimeout(timerScrollRef.current);
-      }
+      clearTimeout(timer);
     };
   }, [page]);
 

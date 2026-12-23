@@ -2,7 +2,7 @@ import { Breadcrumbs } from '../../../shared/components/Breadcrumbs';
 import styles from './ProductDetailsPage.module.scss';
 import { BackButton } from '../../../shared/components/BackButton';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Good } from '../../../../utils/types/Good';
 import {
   getAll,
@@ -27,14 +27,13 @@ export const ProductDetailsPage = () => {
   const [isLoading, setIsLoading] = useState(true);
   const [processedProductId, setProcessedProductId] =
     useState<ProcessedProductIdState>(undefined);
+  const [suggestedProducts, setSuggestedProducts] = useState<Good[]>([]);
 
   const { productId } = useParams();
 
   const { pathname, state } = useLocation();
 
-  const timerLoaderByIdRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  const isPageReload = useRef(
+  const isPageReloadRef = useRef(
     (
       performance.getEntriesByType('navigation')[0] as
         | PerformanceNavigationTiming
@@ -44,11 +43,42 @@ export const ProductDetailsPage = () => {
 
   const navigate = useNavigate();
 
-  const isFromSuggestedProducts = state === true;
+  const isFromSuggestedProducts = state === true && !isPageReloadRef.current;
 
   const productFromNavigation = state?.product;
 
   const isWaitingForCurrentProduct = processedProductId !== productId;
+
+  const showLoader =
+    !isFromSuggestedProducts && (isLoading || isWaitingForCurrentProduct);
+
+  const currentProduct = useMemo(
+    () => goods.find(good => good.itemId === productDetails?.id),
+    [goods, productDetails?.id],
+  );
+
+  useEffect(() => {
+    const products = getSuggestedProducts(goods, currentProduct?.id);
+
+    if (isPageReloadRef.current) {
+      setSuggestedProducts(products);
+
+      return;
+    }
+
+    let timerSuggestedProducts: ReturnType<typeof setTimeout> | null = null;
+
+    timerSuggestedProducts = setTimeout(
+      () => setSuggestedProducts(products),
+      800,
+    );
+
+    return () => {
+      if (timerSuggestedProducts) {
+        clearTimeout(timerSuggestedProducts);
+      }
+    };
+  }, [goods, currentProduct?.id]);
 
   useEffect(() => {
     document.title = `${productDetails?.name || 'Page not found'} | Nice Gadgets`;
@@ -65,7 +95,7 @@ export const ProductDetailsPage = () => {
   }, []);
 
   useEffect(() => {
-    if (productFromNavigation?.id === productId && !isPageReload.current) {
+    if (productFromNavigation?.id === productId && !isPageReloadRef.current) {
       setIsLoading(false);
       setProductDetails(productFromNavigation);
       setProcessedProductId(productId);
@@ -73,9 +103,11 @@ export const ProductDetailsPage = () => {
       return;
     }
 
-    isPageReload.current = false;
-
     setIsLoading(true);
+
+    let timerLoader: ReturnType<typeof setTimeout> | null = null;
+
+    let timerScroll: ReturnType<typeof setTimeout> | null = null;
 
     const loadProductById = async () => {
       if (!productId) {
@@ -102,14 +134,20 @@ export const ProductDetailsPage = () => {
           setIsLoading(false);
           setProcessedProductId(productId);
 
-          window.scrollTo({
-            top: 0,
-            behavior: 'smooth',
-          });
+          timerScroll = setTimeout(() => {
+            window.scrollTo({
+              top: 0,
+              behavior: 'smooth',
+            });
+          }, 400);
         } else {
-          timerLoaderByIdRef.current = setTimeout(() => {
+          timerLoader = setTimeout(() => {
             setIsLoading(false);
             setProcessedProductId(productId);
+
+            if (isPageReloadRef.current) {
+              isPageReloadRef.current = false;
+            }
           }, 500);
         }
       }
@@ -118,11 +156,15 @@ export const ProductDetailsPage = () => {
     loadProductById();
 
     return () => {
-      if (timerLoaderByIdRef.current) {
-        clearTimeout(timerLoaderByIdRef.current);
+      if (timerLoader) {
+        clearTimeout(timerLoader);
+      }
+
+      if (timerScroll) {
+        clearTimeout(timerScroll);
       }
     };
-  }, [productId, pathname, productFromNavigation]);
+  }, [productId, pathname, productFromNavigation, isFromSuggestedProducts]);
 
   const loadProductByOptions = async (color: string, capacity: string) => {
     if (!productDetails) {
@@ -142,10 +184,6 @@ export const ProductDetailsPage = () => {
     });
   };
 
-  const currentProduct = goods.find(good => good.itemId === productDetails?.id);
-
-  const suggestedProducts = getSuggestedProducts(goods, currentProduct?.id);
-
   return (
     <div className={styles.container}>
       <div className={styles.top_container}>
@@ -154,7 +192,7 @@ export const ProductDetailsPage = () => {
         <BackButton />
       </div>
 
-      {isLoading || isWaitingForCurrentProduct ? (
+      {showLoader ? (
         <Loader />
       ) : productDetails && currentProduct ? (
         <>
