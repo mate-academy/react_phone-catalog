@@ -1,6 +1,8 @@
-const normalizeBaseUrl = (baseUrl: string): string => {
-  if (!baseUrl) {
-    return '/';
+const REPO_BASE = '/react_phone-catalog/';
+
+const normalizeBaseUrl = (baseUrl?: string): string => {
+  if (!baseUrl || baseUrl === './' || !baseUrl.startsWith('/')) {
+    return import.meta.env.DEV ? '/' : REPO_BASE;
   }
 
   return baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
