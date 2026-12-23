@@ -1070,7 +1070,19 @@ function ProductDetailsPage() {
   }
 
   const isFavorite = favoriteIds.includes(productId);
-  const isAdded = cart.some(item => item.product.itemId === productId);
+  const selectedCatalogProduct =
+    products.find(
+      product =>
+        product.category === catalogProduct.category &&
+        product.capacity === catalogProduct.capacity &&
+        product.color === selectedColor,
+    ) || {
+      ...catalogProduct,
+      color: selectedColor,
+    };
+  const isAdded = cart.some(
+    item => item.product.itemId === selectedCatalogProduct.itemId,
+  );
   const detailImage = (image: string) =>
     assetUrl(image.replace(`/${details.color}/`, `/${selectedColor}/`));
   const techSpecs = [
@@ -1176,7 +1188,7 @@ function ProductDetailsPage() {
             <button
               className={`button button-primary add-button ${isAdded ? 'is-added' : ''}`}
               disabled={isAdded}
-              onClick={() => addToCart(catalogProduct)}
+              onClick={() => addToCart(selectedCatalogProduct)}
             >
               {isAdded ? 'Added to cart' : 'Add to cart'}
             </button>

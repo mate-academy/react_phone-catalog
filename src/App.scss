@@ -236,6 +236,7 @@ img {
 .hero-image {
   overflow: hidden;
   display: block;
+  height: 340px;
   min-width: 0;
   border-radius: 2px;
   background: var(--surface);
@@ -244,7 +245,7 @@ img {
 .hero-image img {
   width: 100%;
   height: 100%;
-  min-height: 340px;
+  min-height: 0;
   object-fit: cover;
   transition: transform 280ms ease;
 }
@@ -1178,7 +1179,11 @@ img {
   }
 
   .hero-image img {
-    min-height: 260px;
+    min-height: 0;
+  }
+
+  .hero-image {
+    height: 260px;
   }
 
   .hero-section {
@@ -1346,7 +1351,11 @@ img {
   }
 
   .hero-image img {
-    min-height: 210px;
+    min-height: 0;
+  }
+
+  .hero-image {
+    height: 210px;
   }
 
   .section-heading h2,
