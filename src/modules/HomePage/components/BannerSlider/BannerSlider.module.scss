@@ -1,0 +1,126 @@
+.hero {
+  width: 100%;
+
+  &__slider {
+    width: 100%;
+    min-width: 0;
+  }
+
+  &__viewport {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 16px;
+    align-items: stretch;
+    width: 100%;
+
+    @include on-tablet {
+      grid-template-columns: repeat(12, 1fr);
+    }
+
+    @include on-laptop {
+      grid-template-columns: repeat(24, 32px);
+    }
+  }
+
+  &__nav {
+    display: none;
+
+    &--prev {
+      grid-column: 1 / 2;
+      justify-self: end;
+    }
+
+    &--next {
+      grid-column: -2 / -1;
+      justify-self: start;
+    }
+
+    @include from-tablet {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      padding: 0;
+      border: 1px solid $color-elements-default;
+      background-color: $color-white;
+      color: $color-primary;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      user-select: none;
+      transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+
+      &:hover {
+        border-color: $color-primary;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-primary;
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  &__track {
+    grid-column: 1 / -1;
+    min-width: 0;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    @include from-tablet {
+      grid-column: 2 / -2;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
+    }
+  }
+
+  &__slide {
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &__dots {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    height: 32px;
+    user-select: none;
+  }
+
+  &__dot {
+    width: 14px;
+    height: 4px;
+    padding: 0;
+    border: none;
+    background-color: $color-elements-default;
+    cursor: pointer;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: background-color 0.3s ease;
+    }
+
+    &--active {
+      background-color: $color-primary;
+    }
+  }
+}

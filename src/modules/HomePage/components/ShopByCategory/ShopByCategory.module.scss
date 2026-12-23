@@ -1,0 +1,52 @@
+.shopByCategory {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+
+    @include from-tablet {
+      flex-direction: row;
+      gap: 16px;
+    }
+  }
+
+  &__card {
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+
+    &:hover .shopByCategory__img {
+      transform: scale(1.1);
+    }
+  }
+
+  &__img-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  &__name {
+    margin-top: 24px;
+    color: $color-primary;
+  }
+
+  &__count {
+    margin-top: 4px;
+    color: $color-secondary;
+  }
+}

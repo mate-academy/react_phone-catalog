@@ -1,0 +1,51 @@
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.main {
+  @include page-grid;
+
+  row-gap: 56px;
+  padding-bottom: 64px;
+
+  @include on-tablet {
+    row-gap: 64px;
+  }
+
+  @include on-laptop {
+    row-gap: 80px;
+  }
+
+  &__heading {
+    grid-column: 1 / -1;
+    margin-top: 24px;
+    font-family: 'Mont', sans-serif;
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 41px;
+    letter-spacing: -0.01em;
+
+    @include on-tablet {
+      margin-top: 32px;
+      font-size: 48px;
+      line-height: 56px;
+    }
+
+    @include on-laptop {
+      margin-top: 56px;
+    }
+  }
+
+  &__hero {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+}

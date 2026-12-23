@@ -1,0 +1,30 @@
+.about {
+  grid-column: 1 / -1;
+  margin-top: 56px;
+
+  @include on-tablet {
+    margin-top: 64px;
+  }
+
+  @include on-laptop {
+    grid-column: span 12;
+    margin-top: 109px;
+  }
+
+    &__heading {
+      padding-bottom: 16px;
+      border-bottom: solid 1px #{$color-elements-default};
+    }
+
+    &__section {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 32px;
+  }
+
+  &__text {
+    margin: 0;
+    color: #{$color-secondary};
+  }
+}

@@ -1,0 +1,21 @@
+.productspage {
+  @include page-grid;
+
+  &__title {
+    grid-column: 1 / -1;
+    margin-top: 24px;
+
+    @include from-tablet {
+      margin-top: 40px;
+    }
+  }
+
+  &__count {
+    color: #{$color-secondary};
+    margin: 8px 0 32px;
+  }
+
+  &__content {
+    grid-column: 1 / -1;
+  }
+}

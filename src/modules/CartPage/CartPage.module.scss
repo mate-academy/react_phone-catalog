@@ -1,0 +1,270 @@
+.cart {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px 56px;
+
+  @include on-tablet {
+    padding: 40px 24px 64px;
+  }
+
+  @include on-laptop {
+    padding: 40px 32px 80px;
+  }
+
+  &__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    width: fit-content;
+    margin-bottom: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: $color-secondary;
+    cursor: pointer;
+
+    &:hover {
+      color: $color-primary;
+    }
+
+    @include from-tablet {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__backIcon {
+    width: 16px;
+    height: 16px;
+    transform: rotate(-90deg);
+  }
+
+  &__title {
+    margin: 0 0 32px;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 41px;
+    color: $color-primary;
+
+    @include on-tablet {
+      font-size: 48px;
+      line-height: 56px;
+    }
+  }
+
+  &__empty {
+    margin: 0;
+    color: $color-secondary;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    @include on-laptop {
+      display: grid;
+      grid-template-columns: 1fr 368px;
+      align-items: start;
+      gap: 16px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+.cartItem {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid $color-elements-default;
+  background: $color-white;
+
+  @include on-tablet {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    gap: 24px;
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    @include on-tablet {
+      flex: 1;
+      gap: 24px;
+    }
+  }
+
+  &__remove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: $color-icons;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  &__imageLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  &__name {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 21px;
+    color: $color-primary;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    @include on-tablet {
+      gap: 24px;
+    }
+  }
+
+  &__quantity {
+    display: flex;
+    align-items: center;
+  }
+
+  &__qtyBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid $color-icons;
+    background: $color-white;
+    color: $color-primary;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+      border-color: $color-primary;
+    }
+
+    &:disabled {
+      border-color: $color-elements-default;
+      color: $color-icons;
+      cursor: not-allowed;
+    }
+  }
+
+  &__qtyValue {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    height: 32px;
+    font-size: 14px;
+    font-weight: 600;
+    color: $color-primary;
+  }
+
+  &__price {
+    min-width: 80px;
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 31px;
+    color: $color-primary;
+    text-align: right;
+  }
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  border: 1px solid $color-elements-default;
+  background: $color-white;
+
+  &__price {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 41px;
+    color: $color-primary;
+  }
+
+  &__count {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 21px;
+    color: $color-secondary;
+  }
+
+  &__divider {
+    width: 100%;
+    height: 1px;
+    margin: 16px 0;
+    background: $color-elements-default;
+
+    @include on-laptop {
+      margin: 24px 0;
+    }
+  }
+
+  &__checkout {
+    width: 100%;
+    height: 48px;
+    border: 0;
+    background: $color-primary;
+    color: $color-white;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 3px 13px 0 rgba(23, 32, 49, 0.4);
+    }
+  }
+}

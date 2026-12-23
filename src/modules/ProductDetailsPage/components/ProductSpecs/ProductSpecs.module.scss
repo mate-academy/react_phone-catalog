@@ -1,0 +1,39 @@
+.specs {
+  grid-column: 1 / -1;
+  margin-top: 56px;
+
+  @include on-tablet {
+    margin-top: 64px;
+  }
+
+  @include on-laptop {
+    grid-column: 14 / -1;
+    margin-top: 109px;
+  }
+
+  &__title {
+    padding-bottom: 16px;
+  border-bottom: solid 1px #{$color-elements-default};
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    gap: 8px;
+    margin-bottom: 0;
+
+    @include from-tablet {
+      margin-top: 25px;
+    }
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__label {
+    color: #{$color-secondary};
+  }
+}
