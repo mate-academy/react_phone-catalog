@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+}
+
+.top_container {
+  @include content-padding-inline;
+
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.error {
+  @include content-padding-inline;
+  @include state-message;
+
+  padding-top: 40px;
+
+   @media (min-width: 768px) {
+    padding-top: 80px;
+  }
+}

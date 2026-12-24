@@ -1,0 +1,94 @@
+.container {
+  @include page-grid;
+  @include content-padding-inline;
+
+  @include on-tablet {
+    align-items: center;
+  }
+
+  background-color: white;
+  row-gap: 32px;
+  padding-block: 32px;
+}
+
+.logo_link {
+  display: flex;
+  grid-column: 1 / -1;
+  justify-self: start;
+
+  @include on-tablet {
+    grid-column: 1 / 4;
+  }
+}
+
+.logo {
+  width: 89px;
+  height: 32px;
+}
+
+.nav {
+  grid-column: 1 / -1;
+
+  @include on-tablet {
+    grid-column: 4 / -4;
+    justify-self: center;
+  }
+
+  &_list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @include on-tablet {
+      flex-direction: row;
+      gap: 14px;
+    }
+
+    @include on-desktop {
+      gap: 107px;
+    }
+  }
+
+  &_item {
+    display: flex;
+  }
+
+  &_link {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 11px;
+    color: inherit;
+  }
+}
+
+.button_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  grid-column: 1 / -1;
+  justify-self: center;
+
+  text-decoration: none;
+  color: inherit;
+
+  @include on-tablet {
+    grid-column: -4 / -1;
+    justify-self: end;
+  }
+}
+
+.link {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 15px;
+  margin-right: 16px;
+}
+
+.button {
+  @include button-arrow;
+
+  transform: rotate(270deg);
+}
