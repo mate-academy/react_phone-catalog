@@ -5,6 +5,7 @@ import { useMemo } from 'react';
 import { Loader } from '../../../shared/components/Loader';
 import { ErrorMessage } from '../../../shared/components/ErrorMessage';
 import { ProductList } from '../../../shared/components/ProductList';
+import { Breadcrumbs } from '../../../shared/components/Breadcrumbs';
 
 export const Favorites = () => {
   const { products: allProducts, isLoading, hasError, reload } = useProducts();
@@ -16,7 +17,9 @@ export const Favorites = () => {
   return (
     <div className={styles.favorites}>
       <h1 className={styles.favorites__pageName}>Favorites</h1>
-      <div className={styles.favorites__location}>home {'>'} Favorites</div>
+      <div className={styles.favorites__location}>
+        <Breadcrumbs category="favorites" />
+      </div>
 
       {isLoading && (
         <div className={styles.favorites__notify}>

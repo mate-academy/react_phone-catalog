@@ -8,9 +8,14 @@ import favouritesFilledIcon from '../../../shared/images/icons/favourites-filled
 import { getProductDetails } from '../../../shared/api/products';
 import { ErrorMessage } from '../../../shared/components/ErrorMessage';
 import { Loader } from '../../../shared/components/Loader';
-import { getProductColor } from '../../../shared/constants/productColors';
+import {
+  getProductColor,
+  normalizeColor,
+} from '../../../shared/constants/productColors';
 import { useFavorites } from '../../../shared/context/FavoritesProvider';
 import { useCart } from '../../../shared/context/CartProvider';
+import { useNavigate } from 'react-router-dom';
+import { Breadcrumbs } from '../../../shared/components/Breadcrumbs';
 
 type ProductData = Awaited<ReturnType<typeof getProductDetails>>;
 
@@ -22,6 +27,7 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
   const [selectedImage, setSelectedImage] = useState(0);
   const { favorites, toggleFavorite } = useFavorites();
   const { cartItems, addToCart } = useCart();
+  const navigate = useNavigate();
 
   const reload = () => setRetryCount(prev => prev + 1);
 
@@ -66,7 +72,7 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
     return <h2>Product was not found</h2>;
   }
 
-  const { product, details } = data;
+  const { product, details, variants } = data;
   const isFavorite = favorites.includes(product.itemId);
   const isInCart = cartItems.some(item => item.id === product.itemId);
   const techSpecs = [
@@ -81,12 +87,23 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
   ].filter(spec => spec.value);
 
   const shortSpecs = techSpecs.slice(0, 4);
+  const changeVariant = (color: string, capacity: string) => {
+    const variant = variants.find(
+      item =>
+        normalizeColor(item.color) === normalizeColor(color) &&
+        item.capacity === capacity,
+    );
+
+    if (variant) {
+      navigate(`/product/${variant.id}`, { replace: true });
+    }
+  };
 
   return (
     <div className={styles.details}>
       <h1 className={styles.details__pageName}>{product.name} details</h1>
       <div className={styles.details__location}>
-        home {'>'} {product.name}
+        <Breadcrumbs category={product.category} title={details.name} />
         <button className={styles.details__backButton}></button>
       </div>
 
@@ -135,8 +152,12 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
                       type="radio"
                       name="color"
                       value={color}
-                      checked={color === details.color}
-                      onChange={() => {}}
+                      checked={
+                        normalizeColor(details.color) === normalizeColor(color)
+                      }
+                      onChange={() => {
+                        changeVariant(color, details.capacity);
+                      }}
                       aria-label={color}
                     />
                     <span
@@ -163,7 +184,9 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
                       name="capacity"
                       value={capacity}
                       checked={capacity === details.capacity}
-                      onChange={() => {}}
+                      onChange={() => {
+                        changeVariant(details.color, capacity);
+                      }}
                     />
                     <span className={styles.details__capacity}>{capacity}</span>
                   </label>
@@ -236,15 +259,17 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
             </div>
           ))}
         </div>
-        <dl className={styles.details__techSpecs}>
+        <div className={styles.details__techSpecs}>
           <h3 className={styles.details__techSpecsTitle}>Tech specs</h3>
-          {techSpecs.map(({ name, value }) => (
-            <div key={name} className={styles.details__spec}>
-              <dt className={styles['details__spec-name']}>{name}</dt>
-              <dd className={styles['details__spec-value']}>{value}</dd>
-            </div>
-          ))}
-        </dl>
+          <dl className={styles.details__specs}>
+            {techSpecs.map(({ name, value }) => (
+              <div key={name} className={styles.details__spec}>
+                <dt className={styles['details__spec-name']}>{name}</dt>
+                <dd className={styles['details__spec-value']}>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </div>
     </div>
   );

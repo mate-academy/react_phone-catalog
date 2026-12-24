@@ -1,0 +1,41 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  &__icon {
+    display: block;
+    width: 16px;
+    height: 16px;
+    background-color: currentColor;
+    mask: center / contain no-repeat;
+    color: $iconsColor;
+
+    &--home {
+      mask-image: url('../../images/icons/home.svg');
+      color: $primaryColor;
+    }
+
+    &--arrow {
+      mask-image: url('../../../shared/images/icons/arrow-right.svg');
+    }
+  }
+
+  &__categoryTitle {
+    width: max-content;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+  }
+
+  &__categoryProduct {
+    width: max-content;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 100%;
+    color: $secondaryColor;
+  }
+}

@@ -15,7 +15,11 @@ export const getProducts = (): Promise<Product[]> => {
 
 export const getProductDetails = async (
   itemId: string,
-): Promise<{ product: Product; details: ProductDetails | null } | null> => {
+): Promise<{
+  product: Product;
+  details: ProductDetails | null;
+  variants: ProductDetails[];
+} | null> => {
   const products = await getProducts();
   const product = products.find(p => p.itemId === itemId);
 
@@ -30,9 +34,14 @@ export const getProductDetails = async (
   }
 
   const items: ProductDetails[] = await response.json();
+  const details = items.find(item => item.id === itemId) || null;
+  const variants = details
+    ? items.filter(item => item.namespaceId === details.namespaceId)
+    : [];
 
   return {
     product,
-    details: items.find(item => item.id === itemId) || null,
+    details,
+    variants,
   };
 };

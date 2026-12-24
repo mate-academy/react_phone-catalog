@@ -21,5 +21,7 @@ export const productColors: Record<string, string> = {
   midnightgreen: '#4e5851',
 };
 
+export const normalizeColor = (color: string) => color.replace(/[\s-]/g, '');
+
 export const getProductColor = (color: string) =>
-  productColors[color.replace(/[\s-]/g, '')] ?? color;
+  productColors[normalizeColor(color)] ?? color;

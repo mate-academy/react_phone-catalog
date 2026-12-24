@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useMatch } from 'react-router-dom';
 import cartIcon from '../../images/icons/cart.svg';
 import closeIcon from '../../images/icons/close.svg';
 import favouritesIcon from '../../images/icons/favourites.svg';
@@ -9,11 +9,17 @@ import styles from './Header.module.scss';
 import { useFavorites } from '../../context/FavoritesProvider';
 import classNames from 'classnames';
 import { useCart } from '../../context/CartProvider';
+import { useProducts } from '../../hooks/useProducts';
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { favorites } = useFavorites();
   const { totalQuantity } = useCart();
+  const { products } = useProducts();
+  const match = useMatch('/product/:productId');
+  const productCategory = products.find(
+    product => product.itemId === match?.params.productId,
+  )?.category;
 
   const closeMenu = () => setIsMenuOpen(false);
   const navItems = [
@@ -46,7 +52,10 @@ export const Header = () => {
           <NavLink
             key={to}
             className={({ isActive }) =>
-              `${styles['header__nav-link']}${isActive ? ` ${styles['header__nav-link--active']}` : ''}`
+              classNames(styles['header__nav-link'], {
+                [styles['header__nav-link--active']]:
+                  isActive || to === `/${productCategory}`,
+              })
             }
             to={to}
             end={end}

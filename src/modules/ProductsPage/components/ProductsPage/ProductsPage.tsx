@@ -12,6 +12,7 @@ import { perPageOptions } from '../../../shared/constants/PerPageOptions';
 import { Pagination } from '../Pagination';
 import { useProducts } from '../../../shared/hooks/useProducts';
 import { ErrorMessage } from '../../../shared/components/ErrorMessage';
+import { Breadcrumbs } from '../../../shared/components/Breadcrumbs';
 
 export const ProductsPage = ({ category }: { category: CategoryName }) => {
   const { products: allProducts, isLoading, hasError, reload } = useProducts();
@@ -60,7 +61,7 @@ export const ProductsPage = ({ category }: { category: CategoryName }) => {
     <div className={styles.category}>
       <h1 className={styles.category__pageName}>{categoryTitleRaw} page</h1>
       <div className={styles.category__location}>
-        home {'>'} {categoryTitle}
+        <Breadcrumbs category={category} />
       </div>
 
       {isLoading && (

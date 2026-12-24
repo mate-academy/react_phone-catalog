@@ -26,7 +26,7 @@ export const CartPage = () => {
   return (
     <div className={styles.cart}>
       <h1 className={styles.cart__pageName}>cart</h1>
-      <div className={styles.cart__location}>home {'>'} cart</div>
+      <div className={styles.cart__location}></div>
 
       <h2 className={styles.cart__title}>Cart</h2>
 
