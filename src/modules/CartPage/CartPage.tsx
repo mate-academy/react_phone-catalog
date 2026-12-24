@@ -74,7 +74,7 @@ export const CartPage = () => {
       <button
         type="button"
         className={styles.cart__back}
-        onClick={() => navigate(-1)}
+        onClick={() => navigate('/')}
       >
         <img
           src={chevronUpIcon}
@@ -86,9 +86,11 @@ export const CartPage = () => {
       </button>
 
       <h1 className={styles.cart__title}>Cart</h1>
-      <p className={`text-small ${styles.cart__count}`}>
-        {totalItems} {totalItems === 1 ? 'item' : 'items'}
-      </p>
+      {totalItems > 0 && (
+        <p className={`text-small ${styles.cart__count}`}>
+          {totalItems} {totalItems === 1 ? 'item' : 'items'}
+        </p>
+      )}
 
       {cartItems.length === 0 ? (
         <p className={styles.cart__empty}>Your cart is empty</p>

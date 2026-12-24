@@ -40,6 +40,10 @@ export const ProductDetailsPage = () => {
   const [hasError, setHasError] = useState(false);
 
   useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [productId]);
+
+  useEffect(() => {
     if (!productId) {
       setProduct(null);
       setSuggested([]);

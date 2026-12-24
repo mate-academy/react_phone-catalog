@@ -7,7 +7,7 @@ type BannerSlide = {
   imageMobile: string;
   imageDesktop: string;
   alt: string;
-  productHref: string; // наприклад: '/phones/apple-iphone-14-pro-128gb-spaceblack'
+  productHref: string;
   ctaLabel?: string;
 };
 

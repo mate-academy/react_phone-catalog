@@ -32,7 +32,7 @@ export const FavouritesPage = () => {
       <button
         type="button"
         className={styles.favourites__back}
-        onClick={() => navigate(-1)}
+        onClick={() => navigate('/')}
       >
         <img
           src={chevronUpIcon}
@@ -44,9 +44,11 @@ export const FavouritesPage = () => {
       </button>
 
       <h1 className={styles.favourites__title}>Favourites</h1>
-      <p className={`text-small ${styles.favourites__count}`}>
-        {count} {count === 1 ? 'item' : 'items'}
-      </p>
+      {count > 0 && (
+        <p className={`text-small ${styles.favourites__count}`}>
+          {count} {count === 1 ? 'item' : 'items'}
+        </p>
+      )}
 
       {count > 0 ? (
         <ProductsList products={favouriteProducts} />
