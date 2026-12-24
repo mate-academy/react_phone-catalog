@@ -3,9 +3,18 @@ import styles from './Footer.module.scss';
 import logoIcon from '../../images/Logo.png';
 
 const navItems = [
-  { to: '/github', label: 'Github' },
-  { to: '/contacts', label: 'Contacts' },
-  { to: '/rights', label: 'Rights' },
+  {
+    href: 'https://github.com/Maksyttaaa/react_phone-catalog',
+    label: 'GitHub',
+  },
+  {
+    href: 'https://github.com/Maksyttaaa/react_phone-catalog',
+    label: 'Contacts',
+  },
+  {
+    href: 'https://github.com/Maksyttaaa/react_phone-catalog',
+    label: 'Rights',
+  },
 ];
 
 export const Footer = () => {
@@ -24,18 +33,29 @@ export const Footer = () => {
       </NavLink>
 
       <nav className={styles.footer__nav} aria-label="Footer navigation">
-        {navItems.map(({ to, label }) => (
-          <NavLink
-            key={to}
-            className={({ isActive }) =>
-              `${styles['footer__nav-link']}${isActive ? ` ${styles['footer__nav-link--active']}` : ''}`
-            }
-            to={to}
+        {navItems.map(({ href, label }) => (
+          <a
+            key={label}
+            className={styles['footer__nav-link']}
+            href={href}
+            target="_blank"
+            rel="noreferrer"
           >
             {label}
-          </NavLink>
+          </a>
         ))}
       </nav>
+
+      <button
+        className={styles.footer__button}
+        type="button"
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+      >
+        Back to top
+        <span className={styles['footer__button-frame']}>
+          <span className={styles['footer__button-icon']} />
+        </span>
+      </button>
     </footer>
   );
 };

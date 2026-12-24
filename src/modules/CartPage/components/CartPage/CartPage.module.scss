@@ -178,19 +178,11 @@
     }
 
     &-button {
-      @include buttons-text;
+      @include button-base(48px);
+      @include button-primary;
 
       margin-top: 24px;
-      height: 48px;
-      border-radius: 48px;
       width: 100%;
-      color: #fff;
-      background-color: $acentColor;
-      transition: background-color $transitionDuration;
-
-      &:hover {
-        background-color: $cartButtonHoverColor;
-      }
     }
   }
 }

@@ -45,3 +45,15 @@ export const getProductDetails = async (
     variants,
   };
 };
+
+export const getSuggestedProducts = async (
+  itemId: string,
+): Promise<Product[]> => {
+  const products = await getProducts();
+  const filteredProducts = products.filter(
+    product => product.itemId !== itemId,
+  );
+  const randomProducts = filteredProducts.sort(() => Math.random() - 0.5);
+
+  return randomProducts.slice(0, 12);
+};

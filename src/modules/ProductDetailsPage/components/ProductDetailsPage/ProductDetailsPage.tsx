@@ -5,7 +5,10 @@ import styles from './ProductDetailsPage.module.scss';
 import favouritesIcon from '../../../shared/images/icons/favourites.svg';
 // eslint-disable-next-line max-len
 import favouritesFilledIcon from '../../../shared/images/icons/favourites-filled.svg';
-import { getProductDetails } from '../../../shared/api/products';
+import {
+  getProductDetails,
+  getSuggestedProducts,
+} from '../../../shared/api/products';
 import { ErrorMessage } from '../../../shared/components/ErrorMessage';
 import { Loader } from '../../../shared/components/Loader';
 import {
@@ -16,6 +19,10 @@ import { useFavorites } from '../../../shared/context/FavoritesProvider';
 import { useCart } from '../../../shared/context/CartProvider';
 import { useNavigate } from 'react-router-dom';
 import { Breadcrumbs } from '../../../shared/components/Breadcrumbs';
+import { BackButton } from '../../../shared/components/BackButton';
+import { Product } from '../../../shared/types/Product';
+import { ProductsSlider } from '../../../shared/components/ProductsSlider';
+import { PageNotFound } from '../../../shared/components/PageNotFound';
 
 type ProductData = Awaited<ReturnType<typeof getProductDetails>>;
 
@@ -28,6 +35,7 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
   const { favorites, toggleFavorite } = useFavorites();
   const { cartItems, addToCart } = useCart();
   const navigate = useNavigate();
+  const [suggested, setSuggested] = useState<Product[]>([]);
 
   const reload = () => setRetryCount(prev => prev + 1);
 
@@ -60,6 +68,26 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
     };
   }, [productId, retryCount]);
 
+  useEffect(() => {
+    let ignore = false;
+
+    getSuggestedProducts(productId)
+      .then(result => {
+        if (!ignore) {
+          setSuggested(result);
+        }
+      })
+      .catch(() => {
+        if (!ignore) {
+          setSuggested([]);
+        }
+      });
+
+    return () => {
+      ignore = true;
+    };
+  }, [productId]);
+
   if (isLoading) {
     return <Loader />;
   }
@@ -69,7 +97,7 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
   }
 
   if (!data || !data.details) {
-    return <h2>Product was not found</h2>;
+    return <PageNotFound />;
   }
 
   const { product, details, variants } = data;
@@ -104,7 +132,7 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
       <h1 className={styles.details__pageName}>{product.name} details</h1>
       <div className={styles.details__location}>
         <Breadcrumbs category={product.category} title={details.name} />
-        <button className={styles.details__backButton}></button>
+        <BackButton />
       </div>
 
       <div className={styles.details__content}>
@@ -271,6 +299,16 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
           </dl>
         </div>
       </div>
+
+      {suggested.length > 0 && (
+        <div className={styles.details__slider}>
+          <ProductsSlider
+            title="You may also like"
+            products={suggested}
+            showDiscount={true}
+          />
+        </div>
+      )}
     </div>
   );
 };

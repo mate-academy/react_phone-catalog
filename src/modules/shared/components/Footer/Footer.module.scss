@@ -1,4 +1,5 @@
 @use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
 
 .footer {
   display: flex;
@@ -8,45 +9,79 @@
   align-items: center;
   justify-content: space-between;
 
-  // same width as the page content: 24 columns * 32px + 23 gaps * 16px
   padding: 32px max(24px, calc((100% - 1136px) / 2));
   border-top: 1px solid $elementsColor;
   background-color: #fff;
-}
 
-.footer__logo {
-  display: flex;
-  width: 128px;
-  height: 32px;
-  align-items: center;
-  justify-content: center;
-}
+  &__logo {
+    display: flex;
+    width: 128px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+  }
 
-.footer__logo-image {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: left;
-}
+  &__logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left;
+  }
 
-.footer__nav {
-  display: flex;
-  align-items: center;
-  gap: 64px;
-}
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+  }
 
-.footer__nav-link {
-  color: $secondaryColor;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-decoration: none;
-  text-transform: uppercase;
-  transition: color $transitionDuration;
+  &__nav-link {
+    color: $secondaryColor;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color $transitionDuration;
 
-  &:hover,
-  &--active {
-    color: $primaryColor;
+    &:hover {
+      color: $primaryColor;
+    }
+  }
+
+  &__button {
+    @include small-text;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: $secondaryColor;
+    transition: color $transitionDuration;
+
+    &:hover {
+      color: $primaryColor;
+    }
+
+    &-frame {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 32px;
+      height: 32px;
+      border: 1px solid $iconsColor;
+      border-radius: 48px;
+      transition: border-color $transitionDuration;
+    }
+
+    &:hover &-frame {
+      border-color: $primaryColor;
+    }
+
+    &-icon {
+      width: 16px;
+      height: 16px;
+      background-color: currentColor;
+      mask: center / contain no-repeat;
+      mask-image: url('../../images/icons/arrow-up.svg');
+    }
   }
 }
 
@@ -55,10 +90,10 @@
     height: auto;
     min-height: 96px;
     padding: 32px 24px;
-  }
 
-  .footer__nav {
-    gap: 32px;
+    &__nav {
+      gap: 32px;
+    }
   }
 }
 
@@ -71,12 +106,16 @@
     justify-content: center;
     gap: 32px;
     padding: 32px 16px;
-  }
 
-  .footer__nav {
-    width: 100%;
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 16px;
+    &__button {
+      align-self: center;
+    }
+
+    &__nav {
+      width: 100%;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 16px;
+    }
   }
 }

@@ -5,6 +5,7 @@
 body {
   color: $primaryColor;
   font-family: Mont, sans-serif;
+  background-color: #fff;
 }
 
 .app-shell {
@@ -14,6 +15,8 @@ body {
 }
 
 .App {
+  display: flex;
   flex: 1;
+  flex-direction: column;
   padding: 24px 0;
 }

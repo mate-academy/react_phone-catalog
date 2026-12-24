@@ -9,6 +9,10 @@
   }
 
   &__location {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
     grid-column: 1 / -1;
   }
 
@@ -173,49 +177,22 @@
   }
 
   &__button {
-    height: 40px;
-    border-radius: 48px;
-
-    @include buttons-text;
+    @include button-base;
 
     &--cart {
-      flex: 1;
-      color: #fff;
-      background-color: $acentColor;
-      transition: background-color $transitionDuration;
+      @include button-primary;
 
-      &:hover {
-        background-color: $cartButtonHoverColor;
-      }
+      flex: 1;
     }
 
     &--cartAdded {
-      flex: 1;
-      color: $acentColor;
-      background-color: transparent;
-      border: 1px solid $iconsColor;
-      transition:
-        background-color $transitionDuration,
-        color $transitionDuration,
-        border-color $transitionDuration;
+      @include button-added;
 
-      &:hover {
-        border-color: $primaryColor;
-      }
+      flex: 1;
     }
 
     &--favorite {
-      display: flex;
-      flex: 0 0 40px;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid $iconsColor;
-      background-color: #fff;
-      transition: border-color $transitionDuration;
-
-      &:hover {
-        border-color: $primaryColor;
-      }
+      @include button-favorite;
     }
 
     &-icon {
@@ -296,5 +273,9 @@
 
   &__id {
     grid-column: 23 / -1;
+  }
+
+  &__slider {
+    grid-column: 1 / -1;
   }
 }

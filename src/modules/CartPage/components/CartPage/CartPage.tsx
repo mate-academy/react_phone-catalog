@@ -2,6 +2,7 @@ import styles from './CartPage.module.scss';
 import { useCart } from '../../../shared/context/CartProvider';
 
 import classNames from 'classnames';
+import { BackButton } from '../../../shared/components/BackButton';
 
 export const CartPage = () => {
   const {
@@ -26,7 +27,9 @@ export const CartPage = () => {
   return (
     <div className={styles.cart}>
       <h1 className={styles.cart__pageName}>cart</h1>
-      <div className={styles.cart__location}></div>
+      <div className={styles.cart__location}>
+        <BackButton />
+      </div>
 
       <h2 className={styles.cart__title}>Cart</h2>
 

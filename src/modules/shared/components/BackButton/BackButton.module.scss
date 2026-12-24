@@ -1,0 +1,26 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: $secondaryColor;
+  transition: color $transitionDuration;
+
+  @include small-text;
+
+  &__icon {
+    display: block;
+    width: 16px;
+    height: 16px;
+    background-color: currentColor;
+    mask: center / contain no-repeat;
+    mask-image: url('../../images/icons/arrow-left.svg');
+    color: $primaryColor;
+  }
+
+  &:hover {
+    color: $primaryColor;
+  }
+}

@@ -65,6 +65,51 @@
   line-height: 21px;
 }
 
+@mixin button-base($height: 40px) {
+  @include buttons-text;
+
+  height: $height;
+  border-radius: 48px;
+}
+
+@mixin button-primary {
+  color: #fff;
+  background-color: $acentColor;
+  transition: background-color $transitionDuration;
+
+  &:hover {
+    background-color: $cartButtonHoverColor;
+  }
+}
+
+@mixin button-added {
+  color: $acentColor;
+  background-color: transparent;
+  border: 1px solid $iconsColor;
+  transition:
+    background-color $transitionDuration,
+    color $transitionDuration,
+    border-color $transitionDuration;
+
+  &:hover {
+    border-color: $primaryColor;
+  }
+}
+
+@mixin button-favorite {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid $iconsColor;
+  background-color: #fff;
+  transition: border-color $transitionDuration;
+
+  &:hover {
+    border-color: $primaryColor;
+  }
+}
+
 @mixin notify-text {
   font-weight: 600;
   font-size: 9px;
