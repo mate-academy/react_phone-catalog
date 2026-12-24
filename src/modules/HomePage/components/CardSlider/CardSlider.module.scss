@@ -40,4 +40,9 @@
   display: flex;
   gap: 16px;
   overflow-x: auto;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
