@@ -1,10 +1,13 @@
 import { useMemo } from 'react';
+import { useNavigate } from 'react-router-dom';
 import styles from './FavouritesPage.module.scss';
+import chevronUpIcon from '@/icons/Arrow_Up.svg';
 import { Breadcrumbs } from '../shared/components/Breadcrumbs';
 import { useStore } from '../shared/context/StoreContext';
 import { ProductsList } from '../shared/components/ProductsList';
 
 export const FavouritesPage = () => {
+  const navigate = useNavigate();
   const { products, favouriteIds } = useStore();
 
   const favouriteProducts = useMemo(
@@ -17,6 +20,8 @@ export const FavouritesPage = () => {
     [products, favouriteIds],
   );
 
+  const count = favouriteProducts.length;
+
   return (
     <section className={styles.favourites}>
       <Breadcrumbs
@@ -24,15 +29,31 @@ export const FavouritesPage = () => {
         className={styles.favourites__breadcrumbs}
       />
 
+      <button
+        type="button"
+        className={styles.favourites__back}
+        onClick={() => navigate(-1)}
+      >
+        <img
+          src={chevronUpIcon}
+          alt=""
+          aria-hidden="true"
+          className={styles.favourites__backIcon}
+        />
+        <span className="text-small">Back</span>
+      </button>
+
       <h1 className={styles.favourites__title}>Favourites</h1>
       <p className={`text-small ${styles.favourites__count}`}>
-        {favouriteProducts.length} items
+        {count} {count === 1 ? 'item' : 'items'}
       </p>
 
-      {favouriteProducts.length > 0 ? (
+      {count > 0 ? (
         <ProductsList products={favouriteProducts} />
       ) : (
-        <p>You have no favourite products yet</p>
+        <p className={styles.favourites__empty}>
+          You have no favourite products yet
+        </p>
       )}
     </section>
   );

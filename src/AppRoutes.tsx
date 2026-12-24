@@ -6,6 +6,8 @@ import { ProductsPage } from './modules/ProductsPage';
 import { ProductDetailsPage } from './modules/ProductDetailsPage';
 import { FavouritesPage } from './modules/FavouritesPage';
 import { CartPage } from './modules/CartPage';
+import { ContactsPage } from './modules/ContactsPage';
+import { RightsPage } from './modules/RightsPage';
 
 export const AppRoutes = () => {
   return (
@@ -49,6 +51,9 @@ export const AppRoutes = () => {
 
         <Route path="favourites" element={<FavouritesPage />} />
         <Route path="cart" element={<CartPage />} />
+
+        <Route path="contacts" element={<ContactsPage />} />
+        <Route path="rights" element={<RightsPage />} />
 
         <Route path="*" element={<NotFoundPage />} />
       </Route>

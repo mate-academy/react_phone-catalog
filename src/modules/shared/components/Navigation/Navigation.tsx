@@ -6,6 +6,7 @@ import menuIcon from '@/icons/Menu.svg';
 import closeIcon from '@/icons/Close.svg';
 import cartIcon from '@/icons/Cart.svg';
 import favouritesIcon from '@/icons/Favourites.svg';
+import { useStore } from '@/modules/shared/context/StoreContext';
 
 const getNavLinkClass =
   (baseClass: string) =>
@@ -14,6 +15,13 @@ const getNavLinkClass =
 
 export const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { favouriteIds, cartQuantities } = useStore();
+
+  const favouritesCount = favouriteIds.size;
+  const cartCount = Object.values(cartQuantities).reduce(
+    (sum, qty) => sum + qty,
+    0,
+  );
 
   useEffect(() => {
     document.body.style.overflow = isMenuOpen ? 'hidden' : '';
@@ -82,7 +90,12 @@ export const Navigation = () => {
               `${styles['header__buttons-icon']} ${styles['header__buttons-icon--favourites']}`,
             )}
           >
-            <img src={favouritesIcon} alt="Favourites icon" />
+            <span className={styles.iconWrapper}>
+              <img src={favouritesIcon} alt="Favourites icon" />
+              {favouritesCount > 0 && (
+                <span className={styles.badge}>{favouritesCount}</span>
+              )}
+            </span>
           </NavLink>
 
           <NavLink
@@ -92,7 +105,12 @@ export const Navigation = () => {
               `${styles['header__buttons-icon']} ${styles['header__buttons-icon--cart']}`,
             )}
           >
-            <img src={cartIcon} alt="Cart icon" />
+            <span className={styles.iconWrapper}>
+              <img src={cartIcon} alt="Cart icon" />
+              {cartCount > 0 && (
+                <span className={styles.badge}>{cartCount}</span>
+              )}
+            </span>
           </NavLink>
 
           <button
@@ -163,7 +181,12 @@ export const Navigation = () => {
             }
             onClick={closeMenu}
           >
-            <img src={favouritesIcon} alt="Favourites icon" />
+            <span className={styles.iconWrapper}>
+              <img src={favouritesIcon} alt="Favourites icon" />
+              {favouritesCount > 0 && (
+                <span className={styles.badge}>{favouritesCount}</span>
+              )}
+            </span>
           </NavLink>
 
           <NavLink
@@ -174,7 +197,12 @@ export const Navigation = () => {
             }
             onClick={closeMenu}
           >
-            <img src={cartIcon} alt="Cart icon" />
+            <span className={styles.iconWrapper}>
+              <img src={cartIcon} alt="Cart icon" />
+              {cartCount > 0 && (
+                <span className={styles.badge}>{cartCount}</span>
+              )}
+            </span>
           </NavLink>
         </div>
       </aside>

@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import styles from './CartPage.module.scss';
 import chevronUpIcon from '@/icons/Arrow_Up.svg';
 import closeIcon from '@/icons/Close.svg';
+import { Breadcrumbs } from '@/modules/shared/components/Breadcrumbs';
 import { useStore } from '@/modules/shared/context/StoreContext';
 import { Product } from '@/types/Product';
 
@@ -65,6 +66,11 @@ export const CartPage = () => {
 
   return (
     <section className={styles.cart}>
+      <Breadcrumbs
+        items={[{ label: 'Cart' }]}
+        className={styles.cart__breadcrumbs}
+      />
+
       <button
         type="button"
         className={styles.cart__back}
@@ -80,6 +86,9 @@ export const CartPage = () => {
       </button>
 
       <h1 className={styles.cart__title}>Cart</h1>
+      <p className={`text-small ${styles.cart__count}`}>
+        {totalItems} {totalItems === 1 ? 'item' : 'items'}
+      </p>
 
       {cartItems.length === 0 ? (
         <p className={styles.cart__empty}>Your cart is empty</p>

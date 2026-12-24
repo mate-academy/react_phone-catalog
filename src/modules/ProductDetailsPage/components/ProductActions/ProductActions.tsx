@@ -7,6 +7,8 @@ import { Product } from '@/types';
 
 const COLOR_MAP: Record<string, string> = {
   black: '#222222',
+  spaceblack: '#2b2a2f',
+  'space black': '#2b2a2f',
   spacegray: '#4f4d52',
   'space gray': '#4f4d52',
   silver: '#ebebe3',

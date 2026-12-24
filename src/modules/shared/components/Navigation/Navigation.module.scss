@@ -172,6 +172,10 @@
           display: none;
         }
       }
+
+      @include on-laptop {
+        width: 64px;
+      }
     }
   }
 }
@@ -250,6 +254,9 @@
 
   &__action {
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     flex: 1 1 50%;
     height: 100%;
     text-decoration: none;
@@ -275,4 +282,32 @@
       background-color: $color-primary;
     }
   }
+}
+
+.iconWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge {
+  position: absolute;
+  top: -7px;
+  right: -8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border-radius: 999px;
+  border: 1px solid $color-white;
+  background-color: $color-red;
+  color: $color-white;
+  font-family: $main-font;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  box-sizing: border-box;
 }

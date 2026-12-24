@@ -1,9 +1,11 @@
 .favourites {
   @include page-grid;
 
+  padding-top: 24px;
   margin-bottom: 56px;
 
   @include on-tablet {
+    padding-top: 40px;
     margin-bottom: 64px;
   }
 
@@ -11,17 +13,56 @@
     margin-bottom: 80px;
   }
 
+  &__breadcrumbs {
+    grid-column: 1 / -1;
+  }
+
+  &__back {
+    grid-column: 1 / -1;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    width: fit-content;
+    margin-top: 24px;
+    margin-bottom: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: $color-secondary;
+    cursor: pointer;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+
+  &__backIcon {
+    width: 16px;
+    height: 16px;
+    transform: rotate(-90deg);
+  }
+
   &__title {
     grid-column: 1 / -1;
-    margin-top: 24px;
+    margin: 16px 0 0;
   }
 
   &__count {
     grid-column: 1 / -1;
-    margin: 8px 0;
+    margin: 8px 0 24px;
+    color: $color-secondary;
 
     @include from-tablet {
-      margin-bottom: 16px;
+      margin-bottom: 32px;
     }
+  }
+
+  &__empty {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: $color-secondary;
   }
 }

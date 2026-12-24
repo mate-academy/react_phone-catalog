@@ -18,18 +18,24 @@ const bannerSlides = [
     imageMobile: bannerMobile1,
     imageDesktop: bannerDesktop1,
     alt: 'iPhone 14 Pro — Now available in our store',
+    productHref: '/phones/apple-iphone-14-pro-128gb-spaceblack',
+    ctaLabel: 'Order now',
   },
   {
     id: 'slide-2',
     imageMobile: bannerMobile2,
     imageDesktop: bannerDesktop2,
     alt: 'iPhone 14 Pro — Now available in our store',
+    productHref: '/phones/apple-iphone-14-pro-256gb-gold',
+    ctaLabel: 'Order now',
   },
   {
     id: 'slide-3',
     imageMobile: bannerMobile3,
     imageDesktop: bannerDesktop3,
     alt: 'iPhone 14 Pro — Now available in our store',
+    productHref: 'phones/apple-iphone-14-pro-1tb-spaceblack',
+    ctaLabel: 'Order now',
   },
 ];
 

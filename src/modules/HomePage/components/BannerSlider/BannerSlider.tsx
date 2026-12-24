@@ -1,11 +1,14 @@
 import styles from './BannerSlider.module.scss';
 import { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 
 type BannerSlide = {
   id: string;
   imageMobile: string;
   imageDesktop: string;
   alt: string;
+  productHref: string; // наприклад: '/phones/apple-iphone-14-pro-128gb-spaceblack'
+  ctaLabel?: string;
 };
 
 type Props = {
@@ -114,17 +117,26 @@ export const BannerSlider = ({ slides }: Props) => {
           >
             {slides.map(slide => (
               <div key={slide.id} className={styles.hero__slide}>
-                <picture>
-                  <source
-                    media="(min-width: 640px)"
-                    srcSet={slide.imageDesktop}
-                  />
-                  <img
-                    src={slide.imageMobile}
-                    alt={slide.alt}
-                    className={styles.hero__image}
-                  />
-                </picture>
+                <Link
+                  to={slide.productHref}
+                  className={styles.hero__link}
+                  aria-label={`Order ${slide.alt}`}
+                >
+                  <picture>
+                    <source
+                      media="(min-width: 640px)"
+                      srcSet={slide.imageDesktop}
+                    />
+                    <img
+                      src={slide.imageMobile}
+                      alt={slide.alt}
+                      className={styles.hero__image}
+                    />
+                  </picture>
+                  <span className={styles.hero__cta}>
+                    {slide.ctaLabel ?? 'Order now'}
+                  </span>
+                </Link>
               </div>
             ))}
           </div>
