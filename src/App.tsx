@@ -1,11 +1,17 @@
-// import { Navigate, Route, Routes } from 'react-router-dom';
-import { Outlet } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
 import { Header } from './modules/shared/components/Header';
 import { Footer } from './modules/shared/components/Footer';
 
 import './App.scss';
 
 export const App = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
   return (
     <div className="app-shell">
       <Header />

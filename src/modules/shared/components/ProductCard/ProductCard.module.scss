@@ -90,9 +90,7 @@
     height: 40px;
     border-radius: 48px;
 
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 21px;
+    @include buttons-text;
 
     &--cart {
       flex: 1;

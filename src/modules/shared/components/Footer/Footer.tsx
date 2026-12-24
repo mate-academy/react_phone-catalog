@@ -1,6 +1,5 @@
 import { NavLink } from 'react-router-dom';
 import styles from './Footer.module.scss';
-import { useState } from 'react';
 import logoIcon from '../../images/Logo.png';
 
 const navItems = [
@@ -10,17 +9,12 @@ const navItems = [
 ];
 
 export const Footer = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const closeMenu = () => setIsMenuOpen(false);
-
   return (
     <footer className={styles.footer}>
       <NavLink
         className={styles.footer__logo}
         to="/"
         aria-label="Nice Gadgets home"
-        onClick={closeMenu}
       >
         <img
           className={styles['footer__logo-image']}
@@ -29,10 +23,7 @@ export const Footer = () => {
         />
       </NavLink>
 
-      <nav
-        className={`${styles.footer__nav}${isMenuOpen ? ` ${styles['footer__nav--open']}` : ''}`}
-        aria-label="Footer navigation"
-      >
+      <nav className={styles.footer__nav} aria-label="Footer navigation">
         {navItems.map(({ to, label }) => (
           <NavLink
             key={to}
@@ -40,7 +31,6 @@ export const Footer = () => {
               `${styles['footer__nav-link']}${isActive ? ` ${styles['footer__nav-link--active']}` : ''}`
             }
             to={to}
-            onClick={closeMenu}
           >
             {label}
           </NavLink>

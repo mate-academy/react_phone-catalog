@@ -2,6 +2,10 @@
 @use '../../styles/variables' as *;
 
 .slider {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
   &__header {
     display: flex;
     justify-content: space-between;
@@ -44,11 +48,9 @@
     &:hover:not(:disabled) {
       border-color: $primaryColor;
     }
-
   }
 
   &__items {
-    padding-top: 24px;
     display: flex;
     flex-direction: row;
     gap: 16px;

@@ -27,7 +27,7 @@ export const ShopByCategory = ({ categories, itemsCount }: Props) => {
               />
             </Link>
 
-            <div className="categories__content">
+            <div className={styles.categories__content}>
               <h3 className={styles.categories__description}>
                 {category.description}
               </h3>

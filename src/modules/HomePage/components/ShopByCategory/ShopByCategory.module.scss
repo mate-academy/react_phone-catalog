@@ -61,16 +61,19 @@
     row-gap: 24px;
   }
 
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
   &__description {
     @include h3;
   }
 
   &__count {
-    font-weight: 500;
-    font-size: 14px;
-    line-height: 21px;
-    letter-spacing: -0.01em;
-    width: max-content;
+    @include body-text;
+
     color: $secondaryColor;
   }
 }

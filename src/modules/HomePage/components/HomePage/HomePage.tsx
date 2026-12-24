@@ -70,7 +70,9 @@ export const HomePage = () => {
           <Loader />
         </div>
       )}
-      {hasError && <h2 className="error">Something went wrong</h2>}
+      {hasError && (
+        <h2 className={styles.homePage__section}>Something went wrong</h2>
+      )}
 
       {!isLoading && !hasError && (
         <>

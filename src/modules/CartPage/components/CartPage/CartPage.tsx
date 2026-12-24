@@ -1,55 +1,51 @@
-import { useMemo } from 'react';
-
 import styles from './CartPage.module.scss';
 import { useCart } from '../../../shared/context/CartProvider';
-import { useProducts } from '../../../shared/hooks/useProducts';
-import { ErrorMessage } from '../../../shared/components/ErrorMessage';
-import { Loader } from '../../../shared/components/Loader';
 
-import removeButton from '../../../shared/images/icons/close.svg';
-import plusButton from '../../../shared/images/icons/plus.svg';
-import minusButton from '../../../shared/images/icons/minus.svg';
+import classNames from 'classnames';
 
 export const CartPage = () => {
-  const { products: allProducts, isLoading, hasError, reload } = useProducts();
-  const { cartItems } = useCart();
-  const products = useMemo(() => {
-    return allProducts.filter(product =>
-      cartItems.some(item => item.id === product.itemId),
-    );
-  }, [allProducts, cartItems]);
+  const {
+    cartItems,
+    removeFromCart,
+    changeQuantity,
+    clearCart,
+    totalQuantity,
+    totalPrice,
+  } = useCart();
+
+  const handleCheckout = () => {
+    if (
+      window.confirm(
+        'Checkout is not implemented yet. Do you want to clear the Cart?',
+      )
+    ) {
+      clearCart();
+    }
+  };
 
   return (
     <div className={styles.cart}>
       <h1 className={styles.cart__pageName}>cart</h1>
       <div className={styles.cart__location}>home {'>'} cart</div>
 
-      {isLoading && (
-        <div className={styles.cart__notify}>
-          <Loader />
-        </div>
-      )}
-      {hasError && <ErrorMessage onReload={reload} />}
-      {!isLoading && !hasError && products.length === 0 && (
-        <h2 className={styles.cart__notify}>There are no cart yet</h2>
+      <h2 className={styles.cart__title}>Cart</h2>
+
+      {cartItems.length === 0 && (
+        <h3 className={styles.cart__notify}>Your cart is empty</h3>
       )}
 
-      {!isLoading && !hasError && products.length !== 0 && (
+      {cartItems.length !== 0 && (
         <>
-          <h2 className={styles.cart__title}>Cart</h2>
-
           <div className={styles.cart__items}>
             {cartItems.map(item => (
               <div className={styles.cart__item} key={item.id}>
                 <button
                   className={styles['cart__item-removeButton']}
                   type="button"
+                  aria-label="Remove from cart"
+                  onClick={() => removeFromCart(item.id)}
                 >
-                  <img
-                    className={styles['cart__item-button-icon']}
-                    src={removeButton}
-                    alt=""
-                  />
+                  <span className={styles['cart__item-removeButton-icon']} />
                 </button>
 
                 <img
@@ -64,13 +60,17 @@ export const CartPage = () => {
 
                 <div className={styles['cart__item-quantityContainer']}>
                   <button
-                    className={styles['cart__item-quantity--button']}
+                    className={styles['cart__item-quantityButton']}
                     type="button"
+                    disabled={item.quantity === 1}
+                    onClick={() => changeQuantity(item.id, -1)}
+                    aria-label="Decrease quantity"
                   >
-                    <img
-                      className={styles['cart__item-button-icon']}
-                      src={minusButton}
-                      alt=""
+                    <span
+                      className={classNames(
+                        styles['cart__item-quantityButton-icon'],
+                        styles['cart__item-quantityButton-icon--minus'],
+                      )}
                     />
                   </button>
 
@@ -79,13 +79,16 @@ export const CartPage = () => {
                   </p>
 
                   <button
-                    className={styles['cart__item-quantity--button']}
+                    className={styles['cart__item-quantityButton']}
                     type="button"
+                    onClick={() => changeQuantity(item.id, 1)}
+                    aria-label="Increase quantity"
                   >
-                    <img
-                      className={styles['cart__item-button-icon']}
-                      src={plusButton}
-                      alt=""
+                    <span
+                      className={classNames(
+                        styles['cart__item-quantityButton-icon'],
+                        styles['cart__item-quantityButton-icon--plus'],
+                      )}
                     />
                   </button>
                 </div>
@@ -98,11 +101,18 @@ export const CartPage = () => {
           </div>
 
           <div className={styles.cart__checkout}>
-            <h2 className={styles['cart__checkout-totalSum']}></h2>
+            <h2 className={styles['cart__checkout-totalSum']}>${totalPrice}</h2>
 
-            <p className={styles['cart__checkout-totalItems']}></p>
+            <p className={styles['cart__checkout-totalItems']}>
+              Total for {totalQuantity} items
+            </p>
 
-            <button className={styles['cart__checkout-button']}></button>
+            <button
+              className={styles['cart__checkout-button']}
+              onClick={handleCheckout}
+            >
+              Checkout
+            </button>
           </div>
         </>
       )}

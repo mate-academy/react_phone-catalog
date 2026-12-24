@@ -19,10 +19,10 @@
     padding: 12px;
     color: $elementsColor;
     background-color: $secondaryColor;
-      transition: background-color $transitionDuration;
+    transition: background-color $transitionDuration;
 
-      &:hover {
-        background-color: $primaryColor;
-      }
+    &:hover {
+      background-color: $primaryColor;
+    }
   }
 }

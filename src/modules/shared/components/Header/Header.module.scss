@@ -9,7 +9,7 @@
   width: 100%;
   height: 64px;
   align-items: stretch;
-  border-bottom: 1px solid #e2e6e9;
+  border-bottom: 1px solid $elementsColor;
   background-color: #fff;
   gap: 24px;
 }
@@ -21,7 +21,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: #06070a;
+  color: $primaryColor;
   font-size: 11px;
   font-weight: 600;
   line-height: 9px;
@@ -35,11 +35,6 @@
   }
 }
 
-.header__logo-line {
-  display: flex;
-  align-items: center;
-}
-
 .header__nav {
   display: flex;
   height: 100%;
@@ -51,17 +46,17 @@
   position: relative;
   display: flex;
   align-items: center;
-  color: #89939a;
+  color: $secondaryColor;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-decoration: none;
   text-transform: uppercase;
-  transition: color 0.2s;
+  transition: color $transitionDuration;
 
   &:hover,
   &--active {
-    color: #313237;
+    color: $primaryColor;
   }
 
   &--active::after {
@@ -80,14 +75,14 @@
   width: 64px;
   align-items: center;
   justify-content: center;
-  border-left: 1px solid #e2e6e9;
-  color: #06070a;
-  transition: color 0.2s;
+  border-left: 1px solid $elementsColor;
+  color: $primaryColor;
+  transition: color $transitionDuration;
 
   position: relative;
 
   &:hover {
-    color: #89939a;
+    color: $secondaryColor;
   }
 
   &-icon {
@@ -106,7 +101,7 @@
     height: 14px;
     padding: 0 3px;
     box-shadow: 0 0 0 1px white;
-    border-radius: 50%;
+    border-radius: 7px;
     background-color: $acentColor;
     color: white;
 
@@ -163,7 +158,7 @@
     height: auto;
     flex-direction: column;
     gap: 0;
-    border-bottom: 1px solid #e2e6e9;
+    border-bottom: 1px solid $elementsColor;
     background-color: #fff;
   }
 
@@ -174,7 +169,7 @@
   .header__nav-link {
     min-height: 48px;
     padding: 0 16px;
-    border-top: 1px solid #e2e6e9;
+    border-top: 1px solid $elementsColor;
   }
 
   .header__nav-link--active::after {
@@ -197,9 +192,9 @@
     justify-content: center;
     margin-left: auto;
     border: 0;
-    border-left: 1px solid #e2e6e9;
+    border-left: 1px solid $elementsColor;
     background: #fff;
-    color: #06070a;
+    color: $primaryColor;
     cursor: pointer;
 
     img {

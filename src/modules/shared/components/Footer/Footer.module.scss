@@ -1,3 +1,5 @@
+@use '../../styles/variables' as *;
+
 .footer {
   display: flex;
   flex: 0 0 auto;
@@ -5,8 +7,10 @@
   width: 100%;
   align-items: center;
   justify-content: space-between;
-  padding: 32px 152px;
-  border-top: 1px solid #e2e6e9;
+
+  // same width as the page content: 24 columns * 32px + 23 gaps * 16px
+  padding: 32px max(24px, calc((100% - 1136px) / 2));
+  border-top: 1px solid $elementsColor;
   background-color: #fff;
 }
 
@@ -22,6 +26,7 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
+  object-position: left;
 }
 
 .footer__nav {
@@ -31,16 +36,17 @@
 }
 
 .footer__nav-link {
-  color: #89939a;
+  color: $secondaryColor;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-decoration: none;
   text-transform: uppercase;
+  transition: color $transitionDuration;
 
   &:hover,
   &--active {
-    color: #313237;
+    color: $primaryColor;
   }
 }
 

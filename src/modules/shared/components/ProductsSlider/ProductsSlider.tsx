@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import cn from 'classnames';
 
 import styles from './ProductsSlider.module.scss';
 import arrowLeft from '../../images/icons/arrow-left.svg';
@@ -60,10 +59,7 @@ export const ProductsSlider = ({ title, products, showDiscount }: Props) => {
 
         <div className={styles.slider__buttons}>
           <button
-            className={cn(
-              styles.slider__button,
-              styles['slider__button--prev'],
-            )}
+            className={styles.slider__button}
             type="button"
             aria-label="Prev item"
             onClick={() => scroll(-1)}
@@ -76,10 +72,7 @@ export const ProductsSlider = ({ title, products, showDiscount }: Props) => {
             />
           </button>
           <button
-            className={cn(
-              styles.slider__button,
-              styles['slider__button--next'],
-            )}
+            className={styles.slider__button}
             type="button"
             aria-label="Next item"
             onClick={() => scroll(1)}

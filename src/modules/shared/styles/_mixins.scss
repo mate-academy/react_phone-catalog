@@ -14,7 +14,6 @@
 
 @mixin h1 {
   font-weight: 700;
-  font-style: Bold;
   font-size: 48px;
   line-height: 56px;
   letter-spacing: -0.01em;
@@ -22,12 +21,10 @@
 
 @mixin h2-mobile {
   font-weight: 700;
-  font-style: Bold;
   font-size: 22px;
   line-height: 31px;
   letter-spacing: -0.01em;
 }
-
 
 @mixin h2 {
   font-weight: 700;
@@ -43,18 +40,29 @@
   letter-spacing: -0.01em;
 }
 
+@mixin h4 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+}
+
 @mixin body-text {
   font-weight: 600;
-  font-style: Regular;
   font-size: 14px;
   line-height: 21px;
 }
 
 @mixin small-text {
   font-weight: 700;
-  font-style: SemiBold;
   font-size: 12px;
   line-height: 100%;
+}
+
+@mixin buttons-text {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
 }
 
 @mixin notify-text {
@@ -101,15 +109,16 @@
   bottom: 0;
   left: 0;
   height: 3px;
-  background-color: #313237;
+  background-color: $primaryColor;
   content: '';
 }
 
-@mixin page-grid {
+// $row-gap: pass a value to keep the same row gap on every screen size
+@mixin page-grid($row-gap: null) {
   --columns: 4;
 
   display: grid;
-  gap: 56px 16px;
+  gap: if($row-gap, $row-gap, 56px) 16px;
   grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
   padding-inline: 16px;
 
@@ -117,7 +126,7 @@
     --columns: 12;
 
     padding-inline: 24px;
-    row-gap: 64px;
+    row-gap: if($row-gap, $row-gap, 64px);
   }
 
   @include on-desktop {
@@ -126,7 +135,7 @@
     grid-template-columns: repeat(var(--columns), 32px);
     justify-content: center;
     padding-inline: 0;
-    row-gap: 80px;
+    row-gap: if($row-gap, $row-gap, 80px);
   }
 }
 

@@ -2,32 +2,37 @@
 @use '../../../shared/styles/variables' as *;
 
 .cart {
-  @include page-grid;
+  @include page-grid(32px);
 
   &__notify {
-    grid-column: 1 / -1
+    grid-column: 1 / -1;
   }
 
   &__pageName {
-    @include visually-hidden
+    @include visually-hidden;
   }
 
   &__location {
-    grid-column: 1 / -1
+    grid-column: 1 / -1;
   }
 
   &__title {
     @include h1;
 
+    grid-column: 1 / -1;
     padding-bottom: 8px;
   }
 
   &__items {
     display: flex;
-    justify-content: center;
-    grid-column: 1 / 17;
     flex-direction: column;
     row-gap: 16px;
+
+    grid-column: 1 / -1;
+
+    @include on-desktop {
+      grid-column: 1 / 17;
+    }
   }
 
   &__item {
@@ -35,49 +40,99 @@
     justify-content: center;
     align-items: center;
     padding: 24px;
-    border: 1px solid $iconsColor;
+    border: 1px solid $elementsColor;
     gap: 24px;
     border-radius: 16px;
 
     &-removeButton {
-      width: 32px;
-      height: 32px;
+      flex-shrink: 0;
+      margin: -8px;
+      padding: 8px;
+      color: $iconsColor;
+      transition: color $transitionDuration;
+
+      &:hover {
+        color: $primaryColor;
+      }
+
+      &-icon {
+        display: block;
+        width: 16px;
+        height: 16px;
+        background-color: currentColor;
+        mask: center / contain no-repeat;
+        mask-image: url('../../../shared/images/icons/close.svg');
+      }
     }
 
-    &-button-icon {
-      width: 16px;
-      height: 16px;
+    &-quantityButton {
+      border: 1px solid $iconsColor;
+      border-radius: 48px;
+      padding: 7px;
+      color: $primaryColor;
+
+      transition:
+        border-color $transitionDuration,
+        color $transitionDuration,
+        background-color $transitionDuration;
+
+      &-icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 16px;
+        height: 16px;
+        background-color: currentColor;
+        mask: center / contain no-repeat;
+
+        &--plus {
+          mask-image: url('../../../shared/images/icons/plus.svg');
+        }
+
+        &--minus {
+          mask-image: url('../../../shared/images/icons/minus.svg');
+        }
+      }
+
+      &:hover {
+        border-color: $primaryColor;
+      }
+
+      &:disabled {
+        color: $elementsColor;
+        border-color: $elementsColor;
+      }
     }
 
     &-image {
+      flex-shrink: 0;
       width: 80px;
       height: 80px;
       object-fit: contain;
     }
 
     &-title {
-      max-width: 336px;
-      width: 100%;
+      @include body-text;
+
+      flex: 1;
     }
 
     &-quantityContainer {
       display: flex;
-      justify-content: center;
+      flex: 0 0 96px;
+      justify-content: space-between;
       align-items: center;
-      gap: 14px;
-      max-width: 96px;
-      width: 100%;
     }
 
-    &-quantity--button {
-      border: 1px solid $iconsColor;
-      border-radius: 48px;
-      padding: 8px;
+    &-quantity {
+      @include body-text;
     }
 
     &-totalPrice {
-      max-width: 80px;
-      width: 100%;
+      @include h3;
+
+      flex: 0 0 80px;
+      text-align: right;
     }
   }
 
@@ -85,7 +140,57 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    grid-column: 17 / -1;
-    align-self: start
+    align-self: start;
+    flex-direction: column;
+
+    border: 1px solid $elementsColor;
+    border-radius: 16px;
+    padding: 24px;
+
+    grid-column: 1 / -1;
+
+    @include on-desktop {
+      grid-column: 17 / -1;
+    }
+
+    &-totalSum {
+      @include h2;
+    }
+
+    &-totalItems {
+      @include body-text;
+
+      position: relative;
+      padding-bottom: 24px;
+      color: $secondaryColor;
+      width: 100%;
+      text-align: center;
+
+      &::after {
+        position: absolute;
+        border-bottom: 1px solid $elementsColor;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 0;
+        content: '';
+      }
+    }
+
+    &-button {
+      @include buttons-text;
+
+      margin-top: 24px;
+      height: 48px;
+      border-radius: 48px;
+      width: 100%;
+      color: #fff;
+      background-color: $acentColor;
+      transition: background-color $transitionDuration;
+
+      &:hover {
+        background-color: $cartButtonHoverColor;
+      }
+    }
   }
 }

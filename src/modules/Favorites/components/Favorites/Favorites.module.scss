@@ -2,22 +2,22 @@
 @use '../../../shared/styles/variables' as *;
 
 .favorites {
-  @include page-grid;
+  @include page-grid(40px);
 
   &__notify {
-    grid-column: 1 / -1
+    grid-column: 1 / -1;
   }
 
   &__pageName {
-    @include visually-hidden
+    @include visually-hidden;
   }
 
   &__location {
-    grid-column: 1 / -1
+    grid-column: 1 / -1;
   }
 
   &__content {
-    grid-column: 1 / -1
+    grid-column: 1 / -1;
   }
 
   &__title {

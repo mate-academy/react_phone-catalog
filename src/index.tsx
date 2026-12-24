@@ -1,4 +1,10 @@
-import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import {
+  HashRouter,
+  Navigate,
+  Route,
+  Routes,
+  useParams,
+} from 'react-router-dom';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import { HomePage } from './modules/HomePage';
@@ -8,6 +14,14 @@ import { Favorites } from './modules/Favorites/components/Favorites';
 import { ProductsPage } from './modules/ProductsPage/components';
 import { FavoritesProvider } from './modules/shared/context/FavoritesProvider';
 import { CartProvider } from './modules/shared/context/CartProvider';
+// eslint-disable-next-line max-len
+import { ProductDetailsPage } from './modules/ProductDetailsPage/components/ProductDetailsPage';
+
+const ProductDetailsRoute = () => {
+  const { productId } = useParams();
+
+  return <ProductDetailsPage productId={productId || ''} />;
+};
 
 createRoot(document.getElementById('root') as HTMLElement).render(
   <HashRouter>
@@ -31,6 +45,10 @@ createRoot(document.getElementById('root') as HTMLElement).render(
             />
             <Route path="favorites" element={<Favorites />} />
             <Route path="cart" element={<CartPage />} />
+            <Route
+              path="product/:productId"
+              element={<ProductDetailsRoute />}
+            />
 
             <Route path="*" element={<PageNotFound />} />
           </Route>
