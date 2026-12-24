@@ -158,7 +158,6 @@
   content: '';
 }
 
-// $row-gap: pass a value to keep the same row gap on every screen size
 @mixin page-grid($row-gap: null) {
   --columns: 4;
 

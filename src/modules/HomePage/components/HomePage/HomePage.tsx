@@ -8,6 +8,7 @@ import { getHotPrices, getBrandNew } from '../../../shared/utils/products';
 import { ShopByCategory } from '../ShopByCategory';
 import { Category } from '../../../shared/types/Category';
 import { Loader } from '../../../shared/components/Loader';
+import { PicturesSlider } from '../PicturesSlider';
 
 const categories: Category[] = [
   {
@@ -25,6 +26,12 @@ const categories: Category[] = [
     description: 'Accessories',
     img: 'img/category-accessories.png',
   },
+];
+
+const images = [
+  { src: 'img/banner-phones.png', alt: 'Phones' },
+  { src: 'img/banner-tablets.png', alt: 'Tablets' },
+  { src: 'img/banner-accessories.png', alt: 'Accessories' },
 ];
 
 export const HomePage = () => {
@@ -64,6 +71,10 @@ export const HomePage = () => {
     <div className={styles.homePage}>
       <h1 className={styles.homePage__name}>Product Catalog</h1>
       <h2 className={styles.homePage__title}>Welcome to Nice Gadgets store!</h2>
+
+      <div className={styles.homePage__section}>
+        <PicturesSlider images={images} />
+      </div>
 
       {isLoading && (
         <div className={styles.homePage__section}>
