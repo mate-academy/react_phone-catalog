@@ -1,0 +1,150 @@
+@use '../../../../styles/variables.scss' as *;
+@use '../../../../styles/mixins.scss' as *;
+
+.card {
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: column;
+  flex: 0 0 212px;
+  padding: 32px;
+  border: 1px solid $elements_color;
+  background-color: $white_color;
+
+  @include on-tablet {
+    flex-basis: 237px;
+  }
+
+  @include on-desktop {
+    flex-basis: 272px;
+  }
+
+  &_image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 202px;
+    object-fit: contain;
+    padding-bottom: 8px;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+
+  &_imageLink {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &_title {
+    @include buttons-text;
+  }
+
+  &_titleLink {
+    color: $primary_text_color;
+    text-decoration: none;
+  }
+
+  &_prices {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 8px;
+  }
+
+  &_price {
+    color: $primary_text_color;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 140%;
+  }
+
+  &_oldPrice {
+    color: $secondary_text_color;
+    font-weight: 600;
+    font-size: 22px;
+    text-decoration: line-through;
+  }
+
+  &_blank {
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: $elements_color;
+  }
+
+  &_specifications {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 16px 0;
+  }
+
+  &_specification {
+    display: flex;
+    justify-content: space-between;
+
+    @include small-text;
+  }
+
+  &_specificationName {
+    color: $secondary_text_color;
+  }
+
+  &_specificationValue {
+    color: $primary_text_color;
+  }
+
+  &_actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &_addToCart {
+    flex: 1;
+    height: 40px;
+    font-weight: 700;
+    cursor: pointer;
+
+    @include body-text;
+
+    &:disabled {
+      cursor: not-allowed;
+    }
+  }
+
+  &_added {
+    border: 1px solid $elements_color;
+    background-color: $white_color;
+    color: $green_color;
+  }
+
+  &_noAdded {
+    border: none;
+    background-color: $primary_text_color;
+    color: $white_color;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: #4a4d58;
+    }
+  }
+
+  &_favorite {
+    width: 40px;
+    height: 40px;
+    border: 1px solid $icons_color;
+    background-color: $white_color;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+
+    &:hover {
+      border-color: $primary_text_color;
+    }
+  }
+}

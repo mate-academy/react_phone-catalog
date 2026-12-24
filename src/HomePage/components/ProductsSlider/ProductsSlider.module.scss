@@ -1,0 +1,74 @@
+@use '../../../styles/variables.scss' as *;
+@use '../../../styles/mixins.scss' as *;
+
+.productsSlider {
+  @include content-padding-inline;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  &_title {
+    display: block;
+    margin: 0;
+    width: 136px;
+    color: $primary_text_color;
+    line-height: 140%;
+
+    @include title-h2-text;
+
+    @include on-tablet {
+      width: 491px;
+    }
+  }
+
+  &_controls {
+    display: flex;
+    gap: 16px;
+  }
+
+  &_control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid $icons_color;
+    background-color: $white_color;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.5;
+    }
+
+    &:not(:disabled):hover {
+      border-color: $primary_text_color;
+    }
+  }
+
+  &_iconArrow {
+    transform: rotate(180deg);
+  }
+}
+
+.products {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+
+  margin-right: -16px;
+
+  @include on-tablet {
+    margin-right: -24px;
+  }
+
+  @include on-desktop {
+    margin-right: 0;
+  }
+}

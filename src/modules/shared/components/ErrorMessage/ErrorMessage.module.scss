@@ -1,0 +1,33 @@
+@use '../../../../styles/variables.scss' as *;
+@use '../../../../styles/mixins.scss' as *;
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 16px;
+
+  &_message {
+    color: $red_color;
+    text-align: center;
+
+    @include title-h4-text;
+  }
+}
+
+.retryButton {
+    min-width: 120px;
+    height: 40px;
+    border: none;
+    background-color: $primary_text_color;
+    color: $white_color;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    @include buttons-text;
+
+    &:hover {
+      background-color: #4a4d58;
+    }
+  }

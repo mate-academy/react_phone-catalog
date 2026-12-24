@@ -1,0 +1,28 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 24px;
+
+  &_title {
+    color: $primary_text_color;
+
+    @include title-h1-text;
+  }
+
+  @include title-h4-text;
+
+  &_link {
+    color: $primary_text_color;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

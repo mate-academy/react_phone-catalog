@@ -1,1 +1,22 @@
-// not empty
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: Mont, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  &_main {
+  flex: 1;
+}
+}
