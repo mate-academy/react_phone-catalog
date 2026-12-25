@@ -3,7 +3,10 @@ import { useCart } from '../shared/context/CartContext';
 import { useFavorites } from '../shared/context/FavoritesContext';
 import { useEffect, useState } from 'react';
 import type { DetailedProduct, Product } from '../../types';
-import { getDetailedProduct } from '../../services/detailedProducts';
+import {
+  getDetailedProduct,
+  getProductVariant,
+} from '../../services/detailedProducts';
 import { getSuggestedProducts } from '../../services/products';
 import { ProductCard } from '../shared/components/ProductCard';
 import { Loader } from '../shared/components/Loader';
@@ -68,6 +71,25 @@ export const ProductDetailsPage = () => {
       })
       .finally(() => setIsLoading(false));
   }, [productId, retryCount]); //RetryCount змінюється, useEffect сам повторно завантажує товар
+
+  const handleVariantChange = async (color: string, capacity: string) => {
+    if (!product) {
+      return;
+    }
+
+    try {
+      const newProduct = await getProductVariant(
+        product.namespaceId,
+        color,
+        capacity,
+      );
+
+      setProduct(newProduct);
+      setSelectedColor(newProduct.color);
+      setSelectedCapacity(newProduct.capacity);
+      setSelectedImage(newProduct.images[0]);
+    } catch (error) {}
+  };
 
   if (isLoading) {
     return <Loader />;
@@ -191,7 +213,7 @@ export const ProductDetailsPage = () => {
             <div className={styles.gallery_mainImage}>
               <img
                 className={styles.gallery_image}
-                src={`/${selectedImage}`}
+                src={`./${selectedImage}`}
                 alt={product.name}
               />
             </div>
@@ -208,7 +230,7 @@ export const ProductDetailsPage = () => {
                 >
                   <img
                     className={styles.gallery_image}
-                    src={`/${image}`}
+                    src={`./${image}`}
                     alt={product.name}
                   />
                 </button>
@@ -236,7 +258,9 @@ export const ProductDetailsPage = () => {
                       name="color"
                       value={color}
                       checked={color === selectedColor}
-                      onChange={() => setSelectedColor(color)}
+                      onChange={() =>
+                        handleVariantChange(color, selectedCapacity)
+                      }
                     />
                   </label>
                 ))}
@@ -265,7 +289,9 @@ export const ProductDetailsPage = () => {
                       name="capacity"
                       value={capacity}
                       checked={capacity === selectedCapacity}
-                      onChange={() => setSelectedCapacity(capacity)}
+                      onChange={() =>
+                        handleVariantChange(selectedColor, capacity)
+                      }
                     />
 
                     {capacity}
