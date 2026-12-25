@@ -1,0 +1,20 @@
+.controls {
+  @include page-grid;
+
+  grid-column: 1 / -1;
+  padding: 0;
+  row-gap: 16px;
+}
+
+.controls__sort,
+.controls__per-page {
+  grid-column: span 2;
+
+  @include on-tablet {
+    grid-column: span 4;
+  }
+
+  @include on-laptop {
+    grid-column: span 4;
+  }
+}

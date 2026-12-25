@@ -1,0 +1,209 @@
+.btn {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid $color-elements-default;
+  background-color: $color-white;
+  color: $color-black;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    opacity 0.2s ease;
+
+  &:focus-visible {
+    outline: 2px solid $color-primary;
+    outline-offset: 2px;
+  }
+
+  &--selected {
+    background-color: $color-primary;
+    border-color: $color-primary;
+    color: $color-white;
+
+    &:hover:not(:disabled) {
+      background-color: $color-primary;
+      border-color: $color-primary;
+      color: $color-white;
+    }
+  }
+
+  &:disabled,
+  &--disabled {
+    border-color: $color-icons;
+    background-color: $color-white;
+    color: $color-icons;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+   &:hover:not(:disabled) {
+    border-color: $color-primary;
+  }
+}
+
+.btn-circle {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 2px;
+  border: 1px solid $color-elements-default;
+  border-radius: 50%;
+  background-color: $color-white;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+
+  &:focus-visible {
+    outline: 2px solid $color-icons;
+    outline-offset: 2px;
+  }
+
+  &--selected {
+    border-color: $color-primary;
+
+    &:hover:not(:disabled) {
+      border-color: $color-icons;
+    }
+  }
+
+
+  &:hover:not(:disabled) {
+    border-color: $color-icons;
+  }
+}
+
+.dropdown {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 176px;
+  font-family: $main-font;
+}
+
+.dropdown__label {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: $color-secondary;
+}
+
+.dropdown__control {
+  position: relative;
+}
+
+.dropdown__trigger {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background-color: $color-white;
+  border: 1px solid $color-icons;
+  color: $color-primary;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  transition:
+    border-color $anim-delay ease,
+    background-color $anim-delay ease;
+
+  &:hover {
+    border-color: $color-secondary;
+  }
+
+  &:focus-visible,
+  &--open {
+    border-color: $color-primary;
+    outline: none;
+  }
+}
+
+.dropdown__value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dropdown__chevron {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-right: 1.5px solid $color-secondary;
+  border-bottom: 1.5px solid $color-secondary;
+  transform: rotate(45deg) translateY(-2px);
+  transition:
+    transform $anim-delay ease,
+    border-color $anim-delay ease;
+
+  .dropdown__trigger:hover & {
+    border-color: $color-primary;
+  }
+
+  &--open {
+    border-color: $color-primary;
+    transform: rotate(-135deg) translateY(-1px);
+  }
+}
+
+.dropdown__menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background-color: $color-white;
+  border: 1px solid $color-elements-default;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown__item {
+  width: 100%;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  color: $color-secondary;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color $anim-delay ease,
+    color $anim-delay ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: $color-hover;
+    color: $color-primary;
+    outline: none;
+  }
+
+  &--selected {
+    color: $color-primary;
+    font-weight: 600;
+  }
+}
