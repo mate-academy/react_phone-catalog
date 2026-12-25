@@ -45,11 +45,11 @@
     color: $secondary_text_color;
     text-decoration: none;
 
+    @include small-text;
+
     &:hover {
       color: $primary_text_color;
     }
-
-    @include small-text;
   }
 
   &_backBlock {

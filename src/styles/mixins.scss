@@ -39,11 +39,11 @@
   cursor: pointer;
   transition: color 0.3s ease;
 
+  @include small-text;
+
   &:hover {
     color: $primary_text_color;
   }
-
-  @include small-text;
 
   @include on-tablet {
     margin-bottom: 16px;
@@ -89,10 +89,12 @@
 }
 
 @mixin title-h4-text {
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 20px;
-  letter-spacing: 0;
+  & {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0;
+  }
 
   @include on-tablet {
     font-size: 20px;

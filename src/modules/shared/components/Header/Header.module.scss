@@ -237,11 +237,11 @@
   color: $secondary_text_color;
   text-decoration: none;
 
+  @include uppercase-text;
+
   &:hover {
     color: $icons_color;
   }
-
-  @include uppercase-text;
 
   @include on-tablet {
     height: 48px;

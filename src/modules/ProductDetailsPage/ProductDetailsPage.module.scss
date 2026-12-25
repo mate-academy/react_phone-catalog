@@ -237,11 +237,11 @@
     cursor: pointer;
     transition: border-color 0.3s ease;
 
+    @include body-text;
+
     &:hover {
       border-color: $primary_text_color;
     }
-
-    @include body-text;
   }
 
   &_capacityInput {
