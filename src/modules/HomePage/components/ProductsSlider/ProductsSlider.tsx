@@ -86,7 +86,11 @@ export const ProductsSlider = ({
           const fallbackKey = String(product.id);
 
           return (
-            <div key={primaryKey} data-slider-item>
+            <div
+              key={primaryKey}
+              className={styles.productsSlider__item}
+              data-slider-item
+            >
               <ProductCard
                 product={product}
                 isAdded={
