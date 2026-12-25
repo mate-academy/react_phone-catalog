@@ -138,11 +138,15 @@ export const ProductDetailsPage = () => {
     <div className={styles.page}>
       <nav className={styles.page_breadcrumbs}>
         <Link className={styles.page_breadLink} to="/">
-          <img src="/img/icons/Home.svg" alt="home" />
+          <img src="./img/icons/Home.svg" alt="home" />
         </Link>
 
         <span>
-          <img className={styles.iconArrow} src="/img/icons/Arrow.svg" alt="" />
+          <img
+            className={styles.iconArrow}
+            src="./img/icons/Arrow.svg"
+            alt=""
+          />
         </span>
 
         <Link className={styles.page_breadLink} to={`/${product.category}`}>
@@ -150,7 +154,11 @@ export const ProductDetailsPage = () => {
         </Link>
 
         <span>
-          <img className={styles.iconArrow} src="/img/icons/Arrow.svg" alt="" />
+          <img
+            className={styles.iconArrow}
+            src="./img/icons/Arrow.svg"
+            alt=""
+          />
         </span>
 
         <span>{product.name}</span>
@@ -169,7 +177,7 @@ export const ProductDetailsPage = () => {
       >
         <img
           className={styles.iconBackArrow}
-          src="/img/icons/Arrow.svg"
+          src="./img/icons/Arrow.svg"
           alt="back"
         />
         <span>Back</span>
@@ -300,8 +308,8 @@ export const ProductDetailsPage = () => {
                 <img
                   src={
                     favorite
-                      ? '/img/icons/Heart_Like.svg'
-                      : '/img/icons/Favorites.svg'
+                      ? './img/icons/Heart_Like.svg'
+                      : './img/icons/Favorites.svg'
                   }
                   alt=""
                 />

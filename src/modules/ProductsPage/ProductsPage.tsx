@@ -178,10 +178,10 @@ export const ProductsPage = ({ category }: Props) => {
           navigate('/');
         }}
       >
-        <img src="/img/icons/Home.svg" alt="home" />
+        <img src="./img/icons/Home.svg" alt="home" />
         <img
           className={styles.page_iconArrow}
-          src="/img/icons/Arrow.svg"
+          src="./img/icons/Arrow.svg"
           alt="back"
         />
         <span>{pageTitle}</span>

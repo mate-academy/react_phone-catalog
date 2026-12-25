@@ -10,7 +10,7 @@ const categories = [
   {
     title: 'Mobile phones',
     category: 'phones',
-    image: '/img/category-phones.png',
+    image: './img/category-phones.png',
     link: '/phones',
     wrapperClass: 'category_phonesImage',
     imageClass: 'category_image_phonesImage',
@@ -18,7 +18,7 @@ const categories = [
   {
     title: 'Tablets',
     category: 'tablets',
-    image: '/img/category-tablets.png',
+    image: './img/category-tablets.png',
     link: '/tablets',
     wrapperClass: 'category_tabletsImage',
     imageClass: 'category_image_tabletsImage',
@@ -26,7 +26,7 @@ const categories = [
   {
     title: 'Accessories',
     category: 'accessories',
-    image: '/img/category-accessories.png',
+    image: './img/category-accessories.png',
     link: '/accessories',
     wrapperClass: 'category_accessoriesImage',
     imageClass: 'category_image_accessoriesImage',

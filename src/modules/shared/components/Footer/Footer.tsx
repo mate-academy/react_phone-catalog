@@ -6,7 +6,7 @@ export const Footer = () => {
     <footer className={styles.footer}>
       <div className={styles.footer_content}>
         <Link to="/" className={styles.footer_logo}>
-          <img src="/img/icons/Logo.svg" alt="Nice Gadgets" />
+          <img src="./img/icons/Logo.svg" alt="Nice Gadgets" />
         </Link>
 
         <div className={styles.footer_links}>
@@ -44,7 +44,7 @@ export const Footer = () => {
               });
             }}
           >
-            <img src="/img/icons/Arrow.svg" alt="Left button" />
+            <img src="./img/icons/Arrow.svg" alt="Left button" />
           </button>
         </div>
       </div>

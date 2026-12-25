@@ -29,10 +29,10 @@ export const FavoritesPage: React.FC = () => {
           navigate('/');
         }}
       >
-        <img src="/img/icons/Home.svg" alt="home" />
+        <img src="./img/icons/Home.svg" alt="home" />
         <img
           className={styles.iconArrow}
-          src="/img/icons/Arrow.svg"
+          src="./img/icons/Arrow.svg"
           alt="back"
         />
         <span>Favourites</span>

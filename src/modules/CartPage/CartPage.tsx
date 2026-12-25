@@ -39,7 +39,7 @@ export const CartPage: React.FC = () => {
       >
         <img
           className={styles.iconArrow}
-          src="/img/icons/Arrow.svg"
+          src="./img/icons/Arrow.svg"
           alt="back"
         />
         <span>Back</span>

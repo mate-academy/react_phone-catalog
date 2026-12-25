@@ -33,6 +33,11 @@
 
     @include on-tablet {
       flex-direction: row;
+      gap: 14px;
+    }
+
+    @include on-tablet {
+      gap: 107px;
     }
   }
 

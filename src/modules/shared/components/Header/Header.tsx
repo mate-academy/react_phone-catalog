@@ -56,7 +56,7 @@ export const Header = () => {
       >
         <img
           className={styles.header_logoImg}
-          src="/img/icons/Logo.svg"
+          src="./img/icons/Logo.svg"
           alt="Nice Gadgets"
         />
       </Link>
@@ -73,7 +73,7 @@ export const Header = () => {
         <NavLink to="/favorites" className={styles.header_action}>
           <img
             className={styles.header_icon}
-            src="/img/icons/Favorites.svg"
+            src="./img/icons/Favorites.svg"
             alt="Favorites"
           />
           {favoritesCount > 0 && (
@@ -84,7 +84,7 @@ export const Header = () => {
         <NavLink to="/cart" className={styles.header_action}>
           <img
             className={styles.header_icon}
-            src="/img/icons/Cart.svg"
+            src="./img/icons/Cart.svg"
             alt="Cart"
           />
 
@@ -102,13 +102,13 @@ export const Header = () => {
         {isMenuOpen ? (
           <img
             className={styles.header_actionIcon}
-            src="/img/icons/Close.svg"
+            src="./img/icons/Close.svg"
             alt="Close button"
           />
         ) : (
           <img
             className={styles.header_actionIcon}
-            src="/img/icons/Menu.svg"
+            src="./img/icons/Menu.svg"
             alt="Menu button"
           />
         )}
@@ -135,7 +135,7 @@ export const Header = () => {
             >
               <img
                 className={styles.header_icon}
-                src="/img/icons/Favorites.svg"
+                src="./img/icons/Favorites.svg"
                 alt="Favorites button"
               />
 
@@ -155,7 +155,7 @@ export const Header = () => {
             >
               <img
                 className={styles.header_icon}
-                src="/img/icons/Cart.svg"
+                src="./img/icons/Cart.svg"
                 alt="Cart button"
               />
 

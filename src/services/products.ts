@@ -1,7 +1,7 @@
 import type { Product } from '../types';
 
 export const getProducts = (): Promise<Product[]> => {
-  return fetch('/api/products.json').then(response => {
+  return fetch('./api/products.json').then(response => {
     if (!response.ok) {
       throw new Error('Failed to fetch products');
     }

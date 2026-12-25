@@ -105,8 +105,8 @@ export const ProductCard: React.FC<Props> = ({ product }) => {
           <img
             src={
               favorite
-                ? '/img/icons/Heart_Like.svg'
-                : '/img/icons/Favorites.svg'
+                ? './img/icons/Heart_Like.svg'
+                : './img/icons/Favorites.svg'
             }
             alt=""
           />

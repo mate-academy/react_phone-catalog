@@ -3,9 +3,9 @@ import styles from './PicturesSlider.module.scss';
 import classNames from 'classnames';
 
 const slides = [
-  '/img/banner-phones.png',
-  '/img/banner-tablets.png',
-  '/img/banner-accessories.png',
+  './img/banner-phones.png',
+  './img/banner-tablets.png',
+  './img/banner-accessories.png',
 ];
 
 export const PicturesSlider = () => {
@@ -38,7 +38,11 @@ export const PicturesSlider = () => {
           aria-label="Previous slide"
           onClick={handlePrevSlide}
         >
-          <img className={styles.arrowIcon} src="/img/icons/Arrow.svg" alt="" />
+          <img
+            className={styles.arrowIcon}
+            src="./img/icons/Arrow.svg"
+            alt=""
+          />
         </button>
 
         <div className={styles.slider}>
@@ -55,7 +59,7 @@ export const PicturesSlider = () => {
           aria-label="Next slide"
           onClick={handleNextSlide}
         >
-          <img src="/img/icons/Arrow.svg" alt="" />
+          <img src="./img/icons/Arrow.svg" alt="" />
         </button>
       </div>
 

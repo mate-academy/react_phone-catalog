@@ -58,7 +58,7 @@ export const ProductsSlider = ({ title, products }: Props) => {
           >
             <img
               className={styles.header_iconArrow}
-              src="/img/icons/Arrow.svg"
+              src="./img/icons/Arrow.svg"
               alt="Left button"
             />
           </button>
@@ -70,7 +70,7 @@ export const ProductsSlider = ({ title, products }: Props) => {
             aria-label="Scroll right"
             disabled={!canScrollRight}
           >
-            <img src="/img/icons/Arrow.svg" alt="Right button" />
+            <img src="./img/icons/Arrow.svg" alt="Right button" />
           </button>
         </div>
       </div>

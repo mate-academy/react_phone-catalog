@@ -4,7 +4,7 @@ export const getDetailedProduct = async (
   productId: string,
 ): Promise<DetailedProduct> => {
   const categories = ['phones', 'tablets', 'accessories'];
-  const requests = categories.map(category => fetch(`/api/${category}.json`));
+  const requests = categories.map(category => fetch(`./api/${category}.json`));
   const responses = await Promise.all(requests);
 
   if (responses.some(response => !response.ok)) {
