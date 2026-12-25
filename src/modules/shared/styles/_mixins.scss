@@ -140,6 +140,14 @@
   }
 }
 
+// picture for empty and "not found" states, fits low screens without scroll
+@mixin empty-state-image {
+  width: 100%;
+  max-width: 400px;
+  max-height: 35vh;
+  object-fit: contain;
+}
+
 @mixin nav-link-text {
   font-weight: 600;
   font-size: 12px;

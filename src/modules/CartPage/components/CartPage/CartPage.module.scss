@@ -16,8 +16,7 @@
     }
 
     &-image {
-      width: 100%;
-      max-width: 400px;
+      @include empty-state-image;
     }
   }
 
@@ -150,7 +149,8 @@
 
     &-quantityContainer {
       display: flex;
-      flex: 0 0 96px;
+      flex-shrink: 0;
+      width: 96px;
       justify-content: space-between;
       align-items: center;
     }
@@ -162,7 +162,8 @@
     &-totalPrice {
       @include h3;
 
-      flex: 0 0 80px;
+      flex-shrink: 0;
+      min-width: 80px;
       text-align: right;
     }
   }
