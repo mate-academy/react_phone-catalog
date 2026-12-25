@@ -65,7 +65,7 @@ export const CartPage: React.FC = () => {
 
                   <img
                     className={styles.productImage}
-                    src={`/${product.image}`}
+                    src={`./${product.image}`}
                     alt={product.name}
                   />
 

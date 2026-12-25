@@ -20,7 +20,7 @@ const getColorValue = (color: string) => {
 
 export const ProductDetailsPage = () => {
   const { productId } = useParams();
-  const { addToCart } = useCart();
+  const { cartItems, addToCart } = useCart();
   const { addToFavorites, removeFromFavorites, isFavorite } = useFavorites();
   const location = useLocation();
   const navigate = useNavigate();
@@ -147,6 +147,9 @@ export const ProductDetailsPage = () => {
   };
 
   const favorite = isFavorite(productActionData.id);
+  const isAddedToCart = cartItems.some(
+    item => item.product.itemId === product.id,
+  );
 
   const handleFavoriteClick = () => {
     if (favorite) {
@@ -316,11 +319,15 @@ export const ProductDetailsPage = () => {
 
             <div className={styles.actions}>
               <button
-                className={styles.actions_addToCart}
+                className={classNames(styles.actions_addToCart, {
+                  [styles.actions_added]: isAddedToCart,
+                  [styles.actions_noAdded]: !isAddedToCart,
+                })}
                 type="button"
                 onClick={() => addToCart(productActionData)}
+                disabled={isAddedToCart}
               >
-                Add to cart
+                {isAddedToCart ? 'Added' : 'Add to cart'}
               </button>
 
               <button

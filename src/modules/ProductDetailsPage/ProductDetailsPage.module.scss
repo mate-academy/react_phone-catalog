@@ -295,17 +295,30 @@
     width: 100%;
     max-width: 263px;
     height: 48px;
-    border: none;
-    background-color: $primary_text_color;
-    color: $white_color;
     font-weight: 700;
     cursor: pointer;
-    transition: background-color 0.3s ease;
 
     @include body-text;
 
+    &:disabled {
+      cursor: not-allowed;
+    }
+  }
+
+  &_added {
+    border: 1px solid $elements_color;
+    background-color: $white_color;
+    color: $green_color;
+  }
+
+  &_noAdded {
+    border: none;
+    background-color: $primary_text_color;
+    color: $white_color;
+    transition: background-color 0.3s ease;
+
     &:hover {
-      background-color: $hover_color;
+      background-color: #4a4d58;
     }
   }
 
