@@ -45,7 +45,7 @@ export const ProductCard: React.FC<Props> = ({ product }) => {
       <Link className={styles.card_imageLink} to={`/product/${product.itemId}`}>
         <img
           className={styles.card_image}
-          src={`/${product.image}`}
+          src={`./${product.image}`}
           alt={product.name}
         />
       </Link>
