@@ -1,201 +1,182 @@
 @use '../../styles/mixins' as *;
 @use '../../styles/variables' as *;
 
+$header-height: 48px;
+
 .header {
   position: sticky;
   top: 0;
   z-index: 1;
   display: flex;
+  justify-content: space-between;
   width: 100%;
-  height: 64px;
-  align-items: stretch;
+  height: $header-height;
   border-bottom: 1px solid $elementsColor;
   background-color: #fff;
-  gap: 24px;
-}
 
-.header__logo {
-  display: flex;
-  width: 128px;
-  flex: 0 0 128px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: $primaryColor;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 9px;
-  text-decoration: none;
-  padding: 16px 24px;
-
-  &-image {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
-}
-
-.header__nav {
-  display: flex;
-  height: 100%;
-  align-items: stretch;
-  gap: 32px;
-}
-
-.header__nav-link {
-  position: relative;
-  display: flex;
-  align-items: center;
-  color: $secondaryColor;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-decoration: none;
-  text-transform: uppercase;
-  transition: color $transitionDuration;
-
-  &:hover,
-  &--active {
-    color: $primaryColor;
+  @include on-desktop {
+    height: 64px;
   }
 
-  &--active::after {
-    @include active-underline;
-  }
-}
-
-.header__actions {
-  display: flex;
-  height: 100%;
-  margin-left: auto;
-}
-
-.header__action {
-  display: flex;
-  width: 64px;
-  align-items: center;
-  justify-content: center;
-  border-left: 1px solid $elementsColor;
-  color: $primaryColor;
-  transition: color $transitionDuration;
-
-  position: relative;
-
-  &:hover {
-    color: $secondaryColor;
-  }
-
-  &-icon {
-    width: 16px;
-    height: 16px;
-  }
-
-  &-notify {
-    position: absolute;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    line-height: 1;
-
-    min-width: 14px;
-    height: 14px;
-    padding: 0 3px;
-    box-shadow: 0 0 0 1px white;
-    border-radius: 7px;
-    background-color: $acentColor;
-    color: white;
-
-    @include notify-text;
-
-    top: calc(50% - 14px);
-    left: 50%;
-  }
-
-  &--active::after {
-    @include active-underline;
-  }
-}
-
-.header__menu-button {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .header {
-    height: 48px;
-  }
-
-  .header__logo {
+  &__logo {
+    flex-shrink: 0;
     width: 96px;
-    flex-basis: 96px;
+    height: 100%;
+    padding: 12px 16px;
+
+    @include on-desktop {
+      width: 128px;
+      padding: 16px 24px;
+    }
+
+    &-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
   }
 
-  .header__nav {
-    gap: 16px;
-  }
-
-  .header__nav-link {
-    font-size: 10px;
-  }
-
-  .header__action {
-    width: 48px;
-  }
-}
-
-@media (max-width: 599px) {
-  .header__logo {
-    width: 80px;
-    flex-basis: 80px;
-  }
-
-  .header__nav {
-    position: absolute;
-    top: 100%;
-    right: 0;
-    left: 0;
+  &__menu {
+    position: fixed;
+    inset: $header-height 0 0;
     display: none;
-    height: auto;
     flex-direction: column;
-    gap: 0;
-    border-bottom: 1px solid $elementsColor;
+    justify-content: space-between;
+    overflow-y: auto;
     background-color: #fff;
+
+    &--open {
+      display: flex;
+    }
+
+    @include on-tablet {
+      position: static;
+      display: flex;
+      flex: 1;
+      flex-direction: row;
+      overflow: visible;
+    }
   }
 
-  .header__nav--open {
+  &__nav {
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 16px;
+
+    @include on-tablet {
+      flex-direction: row;
+      align-items: stretch;
+      gap: 32px;
+      padding: 0 16px;
+    }
+
+    @include on-desktop {
+      padding: 0 24px;
+    }
   }
 
-  .header__nav-link {
-    min-height: 48px;
-    padding: 0 16px;
+  &__nav-link {
+    @include nav-link-text;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-block: 8px;
+    color: $secondaryColor;
+    transition: color $transitionDuration;
+
+    &:hover,
+    &--active {
+      color: $primaryColor;
+    }
+
+    &--active::after {
+      @include active-underline;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-shrink: 0;
+    height: 64px;
     border-top: 1px solid $elementsColor;
+
+    @include on-tablet {
+      height: 100%;
+      border-top: 0;
+    }
   }
 
-  .header__nav-link--active::after {
-    right: auto;
-    width: 3px;
-    height: auto;
-    top: 0;
-    bottom: 0;
-  }
-
-  .header__actions {
-    display: none;
-  }
-
-  .header__menu-button {
+  &__action {
+    position: relative;
     display: flex;
-    width: 48px;
-    flex: 0 0 48px;
+    flex: 1;
     align-items: center;
     justify-content: center;
-    margin-left: auto;
-    border: 0;
     border-left: 1px solid $elementsColor;
-    background: #fff;
-    color: $primaryColor;
-    cursor: pointer;
+    transition: background-color $transitionDuration;
+
+    &:first-child {
+      border-left: 0;
+    }
+
+    @include on-tablet {
+      flex: 0 0 48px;
+
+      &:first-child {
+        border-left: 1px solid $elementsColor;
+      }
+    }
+
+    @include on-desktop {
+      flex-basis: 64px;
+    }
+
+    &:hover {
+      background-color: $hoverAndBGColor;
+    }
+
+    &-icon {
+      width: 16px;
+      height: 16px;
+    }
+
+    &-notify {
+      @include notify-text;
+
+      position: absolute;
+      top: calc(50% - 14px);
+      left: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 14px;
+      height: 14px;
+      padding: 0 3px;
+      border-radius: 7px;
+      box-shadow: 0 0 0 1px #fff;
+      background-color: $acentColor;
+      color: #fff;
+      line-height: 1;
+    }
+
+    &--active::after {
+      @include active-underline;
+    }
+  }
+
+  &__menu-button {
+    display: flex;
+    flex: 0 0 $header-height;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid $elementsColor;
+
+    @include on-tablet {
+      display: none;
+    }
 
     img {
       width: 16px;

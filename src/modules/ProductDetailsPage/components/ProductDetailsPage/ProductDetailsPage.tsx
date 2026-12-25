@@ -97,7 +97,12 @@ export const ProductDetailsPage = ({ productId }: { productId: string }) => {
   }
 
   if (!data || !data.details) {
-    return <PageNotFound />;
+    return (
+      <PageNotFound
+        image={'img/product-not-found.png'}
+        text="Product was not found"
+      />
+    );
   }
 
   const { product, details, variants } = data;

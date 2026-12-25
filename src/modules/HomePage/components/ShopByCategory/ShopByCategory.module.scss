@@ -16,9 +16,12 @@
 
   &__items {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+    gap: 32px 16px;
     flex: 1;
+
+    @include on-tablet {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
 
   &__link {

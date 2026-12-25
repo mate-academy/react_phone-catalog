@@ -4,8 +4,21 @@
 .cart {
   @include page-grid(32px);
 
-  &__notify {
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
     grid-column: 1 / -1;
+
+    &-title {
+      @include h3;
+    }
+
+    &-image {
+      width: 100%;
+      max-width: 400px;
+    }
   }
 
   &__pageName {
@@ -37,12 +50,18 @@
 
   &__item {
     display: flex;
-    justify-content: center;
+    flex-wrap: wrap;
     align-items: center;
-    padding: 24px;
+    padding: 16px;
     border: 1px solid $elementsColor;
-    gap: 24px;
+    gap: 16px;
     border-radius: 16px;
+
+    @include on-tablet {
+      flex-wrap: nowrap;
+      padding: 24px;
+      gap: 24px;
+    }
 
     &-removeButton {
       flex-shrink: 0;
@@ -115,6 +134,18 @@
       @include body-text;
 
       flex: 1;
+    }
+
+    &-summary {
+      display: flex;
+      flex: 1 0 100%;
+      justify-content: space-between;
+      align-items: center;
+
+      @include on-tablet {
+        flex: 0 0 auto;
+        gap: 24px;
+      }
     }
 
     &-quantityContainer {

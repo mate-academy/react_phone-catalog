@@ -2,6 +2,8 @@ import styles from './Pagination.module.scss';
 
 import classNames from 'classnames';
 
+const MAX_VISIBLE_PAGES = 5;
+
 export const Pagination = ({
   totalPages,
   currentPage,
@@ -11,7 +13,12 @@ export const Pagination = ({
   currentPage: number;
   onPageChange: (page: number) => void;
 }) => {
-  const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
+  const visibleCount = Math.min(totalPages, MAX_VISIBLE_PAGES);
+  const firstPage = Math.min(
+    Math.max(currentPage - Math.floor(visibleCount / 2), 1),
+    totalPages - visibleCount + 1,
+  );
+  const pages = Array.from({ length: visibleCount }, (_, i) => firstPage + i);
 
   return (
     <div className={styles.pagination}>

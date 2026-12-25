@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { NavLink, useMatch } from 'react-router-dom';
 import cartIcon from '../../images/icons/cart.svg';
 import closeIcon from '../../images/icons/close.svg';
@@ -22,6 +22,24 @@ export const Header = () => {
   )?.category;
 
   const closeMenu = () => setIsMenuOpen(false);
+
+  useEffect(() => {
+    if (!isMenuOpen) {
+      return;
+    }
+
+    // same width as $tablet-min-width
+    const tablet = window.matchMedia('(min-width: 640px)');
+
+    document.body.style.overflow = 'hidden';
+    tablet.addEventListener('change', closeMenu);
+
+    return () => {
+      document.body.style.overflow = '';
+      tablet.removeEventListener('change', closeMenu);
+    };
+  }, [isMenuOpen]);
+
   const navItems = [
     { to: '/', label: 'Home', end: true },
     { to: '/phones', label: 'Phones' },
@@ -44,69 +62,74 @@ export const Header = () => {
         />
       </NavLink>
 
-      <nav
-        className={`${styles.header__nav}${isMenuOpen ? ` ${styles['header__nav--open']}` : ''}`}
-        aria-label="Main navigation"
+      <div
+        className={classNames(styles.header__menu, {
+          [styles['header__menu--open']]: isMenuOpen,
+        })}
       >
-        {navItems.map(({ to, label, end }) => (
+        <nav className={styles.header__nav} aria-label="Main navigation">
+          {navItems.map(({ to, label, end }) => (
+            <NavLink
+              key={to}
+              className={({ isActive }) =>
+                classNames(styles['header__nav-link'], {
+                  [styles['header__nav-link--active']]:
+                    isActive || to === `/${productCategory}`,
+                })
+              }
+              to={to}
+              end={end}
+              onClick={closeMenu}
+            >
+              {label}
+            </NavLink>
+          ))}
+        </nav>
+
+        <div className={styles.header__actions}>
           <NavLink
-            key={to}
             className={({ isActive }) =>
-              classNames(styles['header__nav-link'], {
-                [styles['header__nav-link--active']]:
-                  isActive || to === `/${productCategory}`,
+              classNames(styles.header__action, {
+                [styles['header__action--active']]: isActive,
               })
             }
-            to={to}
-            end={end}
+            to="/favorites"
             onClick={closeMenu}
+            aria-label="Favorites"
           >
-            {label}
+            <img
+              className={styles['header__action-icon']}
+              src={favouritesIcon}
+              alt=""
+            />
+            {favorites.length > 0 && (
+              <span className={styles['header__action-notify']}>
+                {favorites.length}
+              </span>
+            )}
           </NavLink>
-        ))}
-      </nav>
-
-      <div className={styles.header__actions}>
-        <NavLink
-          className={({ isActive }) =>
-            classNames(styles.header__action, {
-              [styles['header__action--active']]: isActive,
-            })
-          }
-          to="/favorites"
-          aria-label="Favorites"
-        >
-          <img
-            className={styles['header__action-icon']}
-            src={favouritesIcon}
-            alt=""
-          />
-          {favorites.length > 0 && (
-            <span className={styles['header__action-notify']}>
-              {favorites.length}
-            </span>
-          )}
-        </NavLink>
-        <NavLink
-          className={({ isActive }) =>
-            classNames(styles.header__action, {
-              [styles['header__action--active']]: isActive,
-            })
-          }
-          to="/cart"
-          aria-label="Shopping cart"
-        >
-          <img
-            className={styles['header__action-icon']}
-            src={cartIcon}
-            alt=""
-          />
-          {totalQuantity > 0 && (
-            <span className={styles['header__action-notify']}>
-              {totalQuantity}
-            </span>
-          )}
-        </NavLink>
+          <NavLink
+            className={({ isActive }) =>
+              classNames(styles.header__action, {
+                [styles['header__action--active']]: isActive,
+              })
+            }
+            to="/cart"
+            onClick={closeMenu}
+            aria-label="Shopping cart"
+          >
+            <img
+              className={styles['header__action-icon']}
+              src={cartIcon}
+              alt=""
+            />
+            {totalQuantity > 0 && (
+              <span className={styles['header__action-notify']}>
+                {totalQuantity}
+              </span>
+            )}
+          </NavLink>
+        </div>
       </div>
 
       <button

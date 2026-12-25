@@ -34,7 +34,14 @@ export const CartPage = () => {
       <h2 className={styles.cart__title}>Cart</h2>
 
       {cartItems.length === 0 && (
-        <h3 className={styles.cart__notify}>Your cart is empty</h3>
+        <div className={styles.cart__empty}>
+          <h3 className={styles['cart__empty-title']}>Your cart is empty</h3>
+          <img
+            className={styles['cart__empty-image']}
+            src="img/cart-is-empty.png"
+            alt=""
+          />
+        </div>
       )}
 
       {cartItems.length !== 0 && (
@@ -61,44 +68,46 @@ export const CartPage = () => {
                   {item.product.name}
                 </h3>
 
-                <div className={styles['cart__item-quantityContainer']}>
-                  <button
-                    className={styles['cart__item-quantityButton']}
-                    type="button"
-                    disabled={item.quantity === 1}
-                    onClick={() => changeQuantity(item.id, -1)}
-                    aria-label="Decrease quantity"
-                  >
-                    <span
-                      className={classNames(
-                        styles['cart__item-quantityButton-icon'],
-                        styles['cart__item-quantityButton-icon--minus'],
-                      )}
-                    />
-                  </button>
+                <div className={styles['cart__item-summary']}>
+                  <div className={styles['cart__item-quantityContainer']}>
+                    <button
+                      className={styles['cart__item-quantityButton']}
+                      type="button"
+                      disabled={item.quantity === 1}
+                      onClick={() => changeQuantity(item.id, -1)}
+                      aria-label="Decrease quantity"
+                    >
+                      <span
+                        className={classNames(
+                          styles['cart__item-quantityButton-icon'],
+                          styles['cart__item-quantityButton-icon--minus'],
+                        )}
+                      />
+                    </button>
 
-                  <p className={styles['cart__item-quantity']}>
-                    {item.quantity}
-                  </p>
+                    <p className={styles['cart__item-quantity']}>
+                      {item.quantity}
+                    </p>
 
-                  <button
-                    className={styles['cart__item-quantityButton']}
-                    type="button"
-                    onClick={() => changeQuantity(item.id, 1)}
-                    aria-label="Increase quantity"
-                  >
-                    <span
-                      className={classNames(
-                        styles['cart__item-quantityButton-icon'],
-                        styles['cart__item-quantityButton-icon--plus'],
-                      )}
-                    />
-                  </button>
+                    <button
+                      className={styles['cart__item-quantityButton']}
+                      type="button"
+                      onClick={() => changeQuantity(item.id, 1)}
+                      aria-label="Increase quantity"
+                    >
+                      <span
+                        className={classNames(
+                          styles['cart__item-quantityButton-icon'],
+                          styles['cart__item-quantityButton-icon--plus'],
+                        )}
+                      />
+                    </button>
+                  </div>
+
+                  <h3 className={styles['cart__item-totalPrice']}>
+                    ${item.product.price * item.quantity}
+                  </h3>
                 </div>
-
-                <h3 className={styles['cart__item-totalPrice']}>
-                  ${item.product.price * item.quantity}
-                </h3>
               </div>
             ))}
           </div>

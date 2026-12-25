@@ -12,11 +12,7 @@
   }
 
   &__title {
-    @include h2-mobile;
-
-    @include on-tablet {
-      @include h2;
-    }
+    @include h2;
   }
 
   &__buttons {
