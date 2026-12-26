@@ -1,0 +1,88 @@
+@use '../../../../styles/variables.scss' as *;
+@use '../../../../styles/mixins.scss' as *;
+
+.footer {
+  margin-top: 64px;
+  border-top: 1px solid $elements_color;
+
+  &_content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-block: 32px;
+    background-color: $white_color;
+
+    @include content-padding-inline;
+
+    @include on-tablet {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  &_logo {
+    margin: 0;
+    display: inline-block;
+  }
+
+  &_links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @include on-tablet {
+      flex-direction: row;
+      gap: 14px;
+    }
+
+    @include on-tablet {
+      gap: 107px;
+    }
+  }
+
+  &_link {
+    color: $secondary_text_color;
+    text-decoration: none;
+
+    @include small-text;
+
+    &:hover {
+      color: $primary_text_color;
+    }
+  }
+
+  &_backBlock {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &_backToTop {
+    color: $secondary_text_color;
+
+    @include small-text;
+  }
+
+  &_upButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid $icons_color;
+    background-color: $white_color;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    transform: rotate(270deg);
+
+    &:hover {
+      border-color: $primary_text_color;
+    }
+  }
+
+  @include on-desktop {
+    margin-top: 80px;
+  }
+}

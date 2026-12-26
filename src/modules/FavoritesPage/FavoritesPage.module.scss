@@ -1,0 +1,73 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.favoritesPage {
+  padding-block: 24px;
+
+  @include content-padding-inline;
+
+  &_title {
+    margin: 0 0 8px;
+    color: $primary_text_color;
+
+    @include title-h1-text;
+  }
+
+  &_totalItems {
+    margin: 0 0 32px;
+
+    color: $secondary_text_color;
+    font-weight: 600;
+
+    @include body-text;
+
+    @include on-tablet {
+      margin-bottom: 40px;
+    }
+  }
+
+  &_empty {
+    margin-top: 32px;
+
+    color: $secondary_text_color;
+
+    @include title-h4-text;
+  }
+
+  &_list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px 16px;
+
+    @include on-tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include on-desktop {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+}
+
+.iconArrow {
+  opacity: 0.5;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin: 0 0 24px;
+  padding: 0;
+  border: none;
+  color: $secondary_text_color;
+  background: none;
+  cursor: pointer;
+
+  @include small-text;
+
+  @include on-tablet {
+    margin-bottom: 40px;
+  }
+}

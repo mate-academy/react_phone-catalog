@@ -1,0 +1,107 @@
+@use '../../../styles/mixins.scss' as *;
+@use '../../../styles/variables.scss' as *;
+
+.categories {
+  &_title {
+    margin: 0;
+    margin-bottom: 24px;
+    color: $primary_text_color;
+
+    @include title-h2-text;
+  }
+
+  &_list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    @include on-tablet {
+      flex-direction: row;
+      gap: 16px;
+    }
+  }
+}
+
+.category {
+  display: flex;
+  flex-direction: column;
+  color: $primary_text_color;
+  text-decoration: none;
+
+  &_wrapper {
+    width: 288px;
+    height: 288px;
+    flex-shrink: 0;
+    overflow: hidden;
+    margin-bottom: 24px;
+
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+
+    @include on-tablet {
+      width: 100%;
+      aspect-ratio: 1;
+      height: auto;
+    }
+  }
+
+  &_image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    &_phonesImage {
+      transform: scale(2) translate(17%, 22%);
+    }
+
+    &_tabletsImage {
+      transform: scale(1.3) translate(20%, 19%);
+    }
+
+    &_accessoriesImage {
+      transform: scale(1.8) translate(32%, 5%);
+    }
+  }
+
+  &_phonesImage {
+    background-color: #6d6474;
+  }
+
+  &_tabletsImage {
+    background-color: #8d8d92;
+  }
+
+  &_accessoriesImage {
+    background-color: #973d5f;
+  }
+
+  &_title {
+    margin: 0;
+    color: $primary_text_color;
+    margin-bottom: 4px;
+
+    @include title-h3-text;
+
+    @include on-tablet {
+      font-weight: 700;
+      font-size: 20px;
+    }
+  }
+
+  &_amount {
+    margin: 0;
+    color: $secondary_text_color;
+    font-weight: 600;
+
+    @include body-text;
+  }
+
+  @include on-tablet {
+    flex: 1;
+    min-width: 0;
+  }
+}

@@ -1,0 +1,435 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  padding-block: 24px;
+
+  @include content-padding-inline;
+
+  &_breadcrumbs {
+    display: flex;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    margin-bottom: 24px;
+    color: $secondary_text_color;
+
+    @include small-text;
+  }
+
+  &_breadLink {
+    color: $primary_text_color;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &::first-letter {
+      text-transform: uppercase;
+    }
+
+    &:hover {
+      color: $secondary_text_color;
+    }
+  }
+
+  &_backButton {
+    @include history-back-button;
+  }
+
+  &_title {
+    margin: 0 0 32px;
+    color: $primary_text_color;
+
+    @include title-h2-text;
+
+    @include on-tablet {
+      margin-bottom: 40px;
+    }
+  }
+
+  &_productLayout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 56px;
+
+    @include on-desktop {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 64px;
+    }
+  }
+
+  &_productContent {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-width: 0;
+    gap: 32px;
+
+    @include on-tablet {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @include on-desktop {
+      grid-column: 1 / -1;
+      gap: 64px;
+    }
+  }
+
+  &_productInfo {
+    width: 100%;
+    max-width: 320px;
+    min-width: 0;
+  }
+}
+
+.iconArrow {
+  opacity: 0.5;
+}
+
+.iconBackArrow {
+  transform: rotate(180deg);
+}
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  &_image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  &_mainImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 464px;
+    height: 288px;
+    flex-shrink: 0;
+
+    @include on-tablet {
+      height: 287px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    @include on-desktop {
+      height: 464px;
+    }
+  }
+
+  &_thumbnails {
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-top: 16px;
+    overflow-x: auto;
+
+    @include on-tablet {
+      flex-direction: column;
+      margin-top: 0;
+    }
+  }
+
+  &_imgButton {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    padding: 4px;
+    box-sizing: border-box;
+    border: 1px solid $icons_color;
+    background-color: $white_color;
+    cursor: pointer;
+
+    @include on-tablet {
+      width: 35px;
+      height: 35px;
+      padding: 3px;
+    }
+
+    @include on-desktop {
+      width: 80px;
+      height: 80px;
+      padding: 7px;
+    }
+  }
+
+  &_selectedThumbnail {
+    border-color: $primary_text_color;
+  }
+
+  @include on-tablet {
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+.options {
+  &_title {
+    color: $secondary_text_color;
+
+    @include small-text;
+  }
+
+  &_colors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &_colorButton {
+    position: relative;
+    display: block;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    border: 1px solid $icons_color;
+    border-radius: 50%;
+    cursor: pointer;
+
+    &:hover {
+      border-color: $primary_text_color;
+    }
+  }
+
+  &_selectedColor {
+    outline: 2px solid $primary_text_color;
+    outline-offset: 3px;
+  }
+
+  &_colorInput {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &_divider {
+    width: 100%;
+    height: 1px;
+    margin-top: 24px;
+    background-color: $elements_color;
+  }
+
+  &_capacities {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+  }
+
+  &_capacityButton {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 56px;
+    height: 32px;
+    padding: 7px 8px;
+    border: 1px solid $icons_color;
+    background-color: $white_color;
+    color: $primary_text_color;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+
+    @include body-text;
+
+    &:hover {
+      border-color: $primary_text_color;
+    }
+  }
+
+  &_capacityInput {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &_selectedCapacity {
+    border: none;
+    background-color: $primary_text_color;
+    color: $white_color;
+  }
+}
+
+.title_capacity {
+  width: 100%;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+
+  &_price {
+    color: $primary_text_color;
+    font-weight: 800;
+    font-size: 32px;
+  }
+
+  &_oldPrice {
+    color: $secondary_text_color;
+    font-weight: 500;
+    font-size: 22px;
+    text-decoration: line-through;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+
+  &_addToCart {
+    width: 100%;
+    max-width: 263px;
+    height: 48px;
+    font-weight: 700;
+    cursor: pointer;
+
+    @include body-text;
+
+    &:disabled {
+      cursor: not-allowed;
+    }
+  }
+
+  &_added {
+    border: 1px solid $elements_color;
+    background-color: $white_color;
+    color: $green_color;
+  }
+
+  &_noAdded {
+    border: none;
+    background-color: $primary_text_color;
+    color: $white_color;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: #4a4d58;
+    }
+  }
+
+  &_favorite {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border: 1px solid $icons_color;
+    background-color: $white_color;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+
+    &:hover {
+      border-color: $primary_text_color;
+    }
+  }
+}
+
+.extraInfo {
+  margin-top: 32px;
+
+  &_specification {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 8px;
+
+    @include small-text;
+  }
+
+  &_itemName {
+    color: $secondary_text_color;
+  }
+
+  &_itemOption {
+    color: $primary_text_color;
+    text-align: right;
+  }
+}
+
+.about {
+  &_title {
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    color: $primary_text_color;
+    border-bottom: 1px solid $elements_color;
+
+    @include title-h3-text;
+  }
+
+  &_sectionTitle {
+    margin-bottom: 16px;
+    color: $primary_text_color;
+
+    @include title-h4-text;
+  }
+
+  &_paragraph {
+    margin-bottom: 32px;
+    color: $secondary_text_color;
+
+    @include buttons-text;
+  }
+}
+
+.techSpecs {
+  &_title {
+    margin-bottom: 30px;
+    padding-bottom: 16px;
+    color: $primary_text_color;
+    border-bottom: 1px solid $elements_color;
+
+    @include title-h3-text;
+  }
+
+  &_specification {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+    @include buttons-text;
+  }
+
+  &_itemName {
+    color: $secondary_text_color;
+  }
+
+  &_itemOption {
+    color: $primary_text_color;
+    text-align: right;
+  }
+}
+
+.suggested {
+  margin-top: 56px;
+
+  &_title {
+    margin-bottom: 24px;
+    color: $primary_text_color;
+
+    @include title-h2-text;
+  }
+}
+
+.suggestedList {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
