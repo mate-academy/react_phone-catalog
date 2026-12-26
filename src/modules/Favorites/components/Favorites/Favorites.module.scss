@@ -1,0 +1,35 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.favorites {
+  @include page-grid(40px);
+
+  &__notify {
+    grid-column: 1 / -1;
+  }
+
+  &__pageName {
+    @include visually-hidden;
+  }
+
+  &__location {
+    grid-column: 1 / -1;
+  }
+
+  &__content {
+    grid-column: 1 / -1;
+  }
+
+  &__title {
+    @include h1;
+
+    padding-bottom: 8px;
+  }
+
+  &__itemsCount {
+    @include body-text;
+
+    color: $secondaryColor;
+    padding-bottom: 40px;
+  }
+}

@@ -1,0 +1,95 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.category {
+  @include page-grid(40px);
+
+  &__pageName {
+    @include visually-hidden;
+  }
+
+  &__location {
+    grid-column: 1 / -1;
+  }
+
+  &__content {
+    grid-column: 1 / -1;
+  }
+
+  &__notify {
+    grid-column: 1 / -1;
+  }
+
+  &__title {
+    @include h1;
+
+    padding-bottom: 8px;
+  }
+
+  &__itemsCount {
+    @include body-text;
+
+    color: $secondaryColor;
+    padding-bottom: 40px;
+  }
+
+  &__sortContainer {
+    display: flex;
+    gap: 16px;
+    padding-bottom: 24px;
+  }
+
+  &__sortByContainer {
+    display: flex;
+    flex-direction: column;
+
+    &--sort {
+      width: 176px;
+    }
+
+    &--perPage {
+      width: 128px;
+    }
+  }
+
+  &__sortByTitle {
+    @include small-text;
+
+    padding-bottom: 4px;
+    color: $secondaryColor;
+  }
+
+  &__sortBySelect {
+    @include body-text;
+
+    border: 1px solid $iconsColor;
+    border-radius: 8px;
+    background-color: transparent;
+    background-image: url('../../../shared/images/icons/arrow-down.svg');
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    color: $primaryColor;
+    appearance: none;
+    height: 40px;
+
+    padding-left: 12px;
+    padding-right: 30px;
+    cursor: pointer;
+    transition: border-color $transitionDuration;
+
+    &:hover {
+      border-color: $secondaryColor;
+    }
+
+    &:focus {
+      border-color: $acentColor;
+      outline: none;
+    }
+  }
+
+  &__pagination {
+    display: flex;
+    justify-self: center;
+    grid-column: 1 / -1;
+  }
+}

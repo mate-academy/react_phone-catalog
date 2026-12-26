@@ -1,0 +1,66 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  @include on-tablet {
+    gap: 16px;
+  }
+
+  &__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+
+    border: 1px solid $iconsColor;
+    border-radius: 48px;
+    height: 32px;
+    width: 32px;
+    transition:
+      border-color $transitionDuration,
+      color $transitionDuration,
+      background-color $transitionDuration;
+
+    &-icon {
+      width: 16px;
+      height: 16px;
+      background-color: currentColor;
+      mask: center / contain no-repeat;
+
+      &--left {
+        mask-image: url('../../../shared/images/icons/arrow-left.svg');
+      }
+
+      &--right {
+        mask-image: url('../../../shared/images/icons/arrow-right.svg');
+      }
+    }
+
+    &--active {
+      color: white;
+      background-color: $primaryColor;
+      border-color: transparent;
+    }
+
+    &:hover {
+      border-color: $primaryColor;
+    }
+
+    &:disabled {
+      color: $elementsColor;
+      border-color: $elementsColor;
+    }
+  }
+
+  &__items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+}

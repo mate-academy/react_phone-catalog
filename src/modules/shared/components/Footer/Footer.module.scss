@@ -1,0 +1,102 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.footer {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  padding: 32px 16px;
+  border-top: 1px solid $elementsColor;
+  background-color: #fff;
+
+  @include on-tablet {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    // same width as the page content on desktop
+    padding-inline: max(24px, calc((100% - 1136px) / 2));
+  }
+
+  &__logo {
+    display: flex;
+    width: 128px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left;
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    @include on-tablet {
+      flex-direction: row;
+      gap: 32px;
+    }
+
+    @include on-desktop {
+      gap: 64px;
+    }
+  }
+
+  &__nav-link {
+    @include nav-link-text;
+
+    color: $secondaryColor;
+    transition: color $transitionDuration;
+
+    &:hover {
+      color: $primaryColor;
+    }
+  }
+
+  &__button {
+    @include small-text;
+
+    display: flex;
+    align-items: center;
+    align-self: center;
+    gap: 16px;
+    color: $secondaryColor;
+    transition: color $transitionDuration;
+
+    &:hover {
+      color: $primaryColor;
+    }
+
+    &-frame {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 32px;
+      height: 32px;
+      border: 1px solid $iconsColor;
+      border-radius: 48px;
+      transition: border-color $transitionDuration;
+    }
+
+    &:hover &-frame {
+      border-color: $primaryColor;
+    }
+
+    &-icon {
+      width: 16px;
+      height: 16px;
+      background-color: currentColor;
+      mask: center / contain no-repeat;
+      mask-image: url('../../images/icons/arrow-up.svg');
+    }
+  }
+}

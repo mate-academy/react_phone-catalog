@@ -1,0 +1,95 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.picturesSlider {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &__row {
+    display: flex;
+    gap: 16px;
+  }
+
+  &__dots {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+
+    &-button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 24px;
+      height: 24px;
+
+      &::before {
+        content: '';
+        display: block;
+        width: 14px;
+        height: 4px;
+        background-color: $elementsColor;
+      }
+
+      &--active::before {
+        background-color: $primaryColor;
+      }
+    }
+  }
+
+  &__window {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: 8px;
+
+    @include on-tablet {
+      aspect-ratio: auto;
+      height: 400px;
+    }
+  }
+
+  &__track {
+    display: flex;
+    height: 100%;
+    transition: transform $transitionDuration;
+  }
+
+  &__image {
+    flex: 0 0 100%;
+    min-width: 0;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__button {
+    @include button-base(auto);
+
+    display: flex;
+    flex: 0 0 32px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid $iconsColor;
+    transition: border-color $transitionDuration;
+
+    &:hover {
+      border-color: $primaryColor;
+    }
+
+    &-icon {
+      width: 16px;
+      height: 16px;
+      background-color: currentColor;
+      mask: center / contain no-repeat;
+
+      &--prev {
+        mask-image: url('../../../shared/images/icons/arrow-left.svg');
+      }
+
+      &--next {
+        mask-image: url('../../../shared/images/icons/arrow-right.svg');
+      }
+    }
+  }
+}

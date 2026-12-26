@@ -1,0 +1,82 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+  width: 100%;
+  height: 100%;
+
+  &__title {
+    @include h2;
+
+    align-self: start;
+  }
+
+  &__items {
+    display: grid;
+    gap: 32px 16px;
+    flex: 1;
+
+    @include on-tablet {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__link {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 8px;
+
+    &--phones {
+      background-color: $phonesBG;
+    }
+
+    &--tablets {
+      background-color: $tabletsBG;
+    }
+
+    &--accessories {
+      background-color: $accessoriesBG;
+    }
+  }
+
+  &__image {
+    position: absolute;
+    height: 100%;
+    top: 10%;
+    left: 20%;
+    max-width: none;
+    transition: transform $transitionDuration;
+  }
+
+  &__link:hover &__image {
+    transform: scale(1.1);
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__description {
+    @include h3;
+  }
+
+  &__count {
+    @include body-text;
+
+    color: $secondaryColor;
+  }
+}

@@ -1,0 +1,242 @@
+@use './variables' as *;
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@mixin h1-mobile {
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+@mixin h1 {
+  @include h1-mobile;
+
+  @include on-tablet {
+    font-size: 48px;
+    line-height: 56px;
+  }
+}
+
+@mixin h2-mobile {
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 31px;
+  letter-spacing: -0.01em;
+}
+
+@mixin h2 {
+  @include h2-mobile;
+
+  @include on-tablet {
+    font-size: 32px;
+    line-height: 41px;
+  }
+}
+
+@mixin h3-mobile {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+}
+
+@mixin h3 {
+  @include h3-mobile;
+
+  @include on-tablet {
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 31px;
+  }
+}
+
+@mixin h4-mobile {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+}
+
+@mixin h4 {
+  @include h4-mobile;
+
+  @include on-tablet {
+    font-size: 20px;
+    line-height: 26px;
+  }
+}
+
+@mixin body-text {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+@mixin small-text {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 100%;
+}
+
+@mixin buttons-text {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+@mixin button-base($height: 40px) {
+  @include buttons-text;
+
+  height: $height;
+  border-radius: 48px;
+}
+
+@mixin button-primary {
+  color: #fff;
+  background-color: $acentColor;
+  transition: background-color $transitionDuration;
+
+  &:hover {
+    background-color: $cartButtonHoverColor;
+  }
+}
+
+@mixin button-added {
+  color: $acentColor;
+  background-color: transparent;
+  border: 1px solid $iconsColor;
+  transition:
+    background-color $transitionDuration,
+    color $transitionDuration,
+    border-color $transitionDuration;
+
+  &:hover {
+    border-color: $primaryColor;
+  }
+}
+
+@mixin button-favorite {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid $iconsColor;
+  background-color: #fff;
+  transition: border-color $transitionDuration;
+
+  &:hover {
+    border-color: $primaryColor;
+  }
+}
+
+// picture for empty and "not found" states, fits low screens without scroll
+@mixin empty-state-image {
+  width: 100%;
+  max-width: 400px;
+  max-height: 35vh;
+  object-fit: contain;
+}
+
+@mixin nav-link-text {
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@mixin notify-text {
+  font-weight: 600;
+  font-size: 9px;
+  text-align: center;
+}
+
+@mixin title-font {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+@mixin price-font {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+}
+
+@mixin fullprice-font {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 100%;
+  text-decoration: line-through;
+}
+
+@mixin detail-title-font {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 100%;
+}
+
+@mixin detail-value-font {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 100%;
+  text-align: right;
+}
+
+@mixin active-underline {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background-color: $primaryColor;
+  content: '';
+}
+
+// $nested: true for a grid inside another page-grid (no side paddings)
+@mixin page-grid($row-gap: null, $nested: false) {
+  --columns: 4;
+
+  display: grid;
+  gap: if($row-gap, $row-gap, 56px) 16px;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  padding-inline: if($nested, 0, 16px);
+
+  @include on-tablet {
+    --columns: 12;
+
+    padding-inline: if($nested, 0, 24px);
+    row-gap: if($row-gap, $row-gap, 64px);
+  }
+
+  @include on-desktop {
+    --columns: 24;
+
+    grid-template-columns: repeat(var(--columns), 32px);
+    justify-content: center;
+    padding-inline: 0;
+    row-gap: if($row-gap, $row-gap, 80px);
+  }
+}
+
+@mixin on-desktop {
+  @media (min-width: $desktop-min-width) {
+    @content;
+  }
+}
+
+@mixin on-tablet {
+  @media (min-width: $tablet-min-width) {
+    @content;
+  }
+}

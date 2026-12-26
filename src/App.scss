@@ -1,1 +1,22 @@
-// not empty
+@use './modules/shared/styles/variables' as *;
+@use './modules/shared/styles/reset';
+@use './modules/shared/styles/fonts';
+
+body {
+  color: $primaryColor;
+  font-family: Mont, sans-serif;
+  background-color: #fff;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.App {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px 0;
+}

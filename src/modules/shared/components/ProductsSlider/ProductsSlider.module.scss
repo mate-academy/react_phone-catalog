@@ -1,0 +1,73 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.slider {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__title {
+    @include h2;
+  }
+
+  &__buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__button {
+    width: 32px;
+    height: 32px;
+    border: 1px solid $iconsColor;
+    border-radius: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: border-color $transitionDuration;
+
+    &-icon {
+      width: 16px;
+      height: 16px;
+    }
+
+    &:disabled {
+      border-color: $elementsColor;
+    }
+
+    &:hover:not(:disabled) {
+      border-color: $primaryColor;
+    }
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  &__item {
+    display: flex;
+    scroll-snap-align: start;
+
+    flex: 0 0 212px;
+
+    @include on-tablet {
+      flex-basis: 237px;
+    }
+
+    @include on-desktop {
+      flex-basis: calc((100% - 48px) / 4);
+    }
+  }
+}

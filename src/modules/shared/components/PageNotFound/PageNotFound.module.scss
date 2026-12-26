@@ -1,0 +1,45 @@
+@use '../../../shared/styles/mixins' as *;
+@use '../../../shared/styles/variables' as *;
+
+.notFound {
+  margin: auto 0;
+  padding-inline: 16px;
+
+  &__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__link {
+    max-width: 400px;
+  }
+
+  &__image {
+    @include empty-state-image;
+  }
+
+  &__title {
+    @include h1;
+  }
+
+  &__text {
+    @include body-text;
+
+    color: $secondaryColor;
+    text-align: center;
+    max-width: 400px;
+  }
+
+  &__button {
+    @include button-base(48px);
+    @include button-primary;
+
+    display: flex;
+    align-items: center;
+    padding-inline: 32px;
+    margin-top: 16px;
+  }
+}
