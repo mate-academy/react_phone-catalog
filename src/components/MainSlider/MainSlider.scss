@@ -1,0 +1,159 @@
+.main-slider {
+  width: 100%;
+  min-width: 0;
+
+  // SLIDER
+
+  &__list {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+
+    width: 100%;
+    height: 400px;
+
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__slide {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    touch-action: pan-y;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      user-select: none;
+    }
+  }
+
+  // ARROWS
+
+  &__arrow-item {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .input-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 100%;
+    padding: 0;
+
+    border: 1px solid #b4bdc3;
+    border-radius: 48px;
+    background-color: #fff;
+    color: #0f0f11;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    &:hover {
+      border-color: #0f0f11;
+    }
+
+    &:active {
+      background-color: #f3f0ff;
+    }
+  }
+
+  // DOTS
+
+  &__dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    margin-top: 8px;
+  }
+
+  &__dot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 24px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    &::after {
+      content: '';
+      width: 14px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: #e2e6e9;
+    }
+
+    &--active::after {
+      background-color: #0f0f11;
+    }
+  }
+}
+
+// TABLET 640px - 1199px
+
+@media (min-width: 640px) and (max-width: 1199px) {
+  .main-slider {
+    &__list {
+      height: 240px;
+    }
+
+    &__slide {
+      border-radius: 8px;
+    }
+
+    .input-slider {
+      width: 32px;
+    }
+  }
+}
+
+// MOBILE 320px - 639px
+
+@media (max-width: 639px) {
+  .main-slider {
+    &__list {
+      height: auto;
+      gap: 0;
+      margin-top: 24px;
+    }
+
+    &__slide {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      border-radius: 0;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+    }
+
+    &__arrow-item {
+      display: none;
+    }
+
+    &__dots {
+      margin-top: 8px;
+    }
+  }
+}

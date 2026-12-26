@@ -1,72 +1,25 @@
-import { useState } from 'react';
 import { Route, Routes } from 'react-router-dom';
 
 import { Header } from './components/Header/Header';
 import { HomePage } from './pages/HomePage/HomePage';
 import { CartPage } from './pages/CartPage/CartPage';
+import { Footer } from './components/Footer/Footer';
 
-import type { CartProduct } from './types/CartProduct';
+import { ProductDetailsPage } from './pages/ProductDetailsPage/ProductDetailsPage';
+
+import { CatalogPage } from './pages/CatalogPage/CatalogPage';
+import { FavouritesPage } from './pages/FavouritesPage/FavouritesPage';
+
+import { FavouritesProvider } from './context/FavouritesContext';
+import { CartProvider, useCart } from './context/CartContext';
+
+import { ProductsProvider } from './context/ProductsContext';
 
 import './App.scss';
 
-const initialProducts: CartProduct[] = [
-  {
-    id: 1,
-    name: 'Apple iPhone 14 Pro 128GB Space Black',
-    price: 999,
-    quantity: 1,
-    image: '/img/phones/apple-iphone-14-pro/spaceblack/00.webp',
-  },
-  {
-    id: 2,
-    name: 'Apple iPhone 14 128GB Purple',
-    price: 859,
-    quantity: 1,
-    image: '/img/phones/apple-iphone-14/purple/00.webp',
-  },
-  {
-    id: 3,
-    name: 'Apple iPhone 11 Pro Max 64GB Gold',
-    price: 799,
-    quantity: 1,
-    image: '/img/phones/apple-iphone-11-pro-max/gold/00.webp',
-  },
-];
-
-export const App = () => {
-  const [products, setProducts] = useState(initialProducts);
-
-  const changeQuantity = (id: number, difference: number) => {
-    setProducts(currentProducts => {
-      const updatedProducts = currentProducts.map(product => {
-        if (product.id !== id) {
-          return product;
-        }
-
-        return {
-          ...product,
-          quantity: Math.max(1, product.quantity + difference),
-        };
-      });
-
-      return updatedProducts;
-    });
-  };
-
-  const removeProduct = (id: number) => {
-    setProducts(currentProducts =>
-      currentProducts.filter(product => product.id !== id),
-    );
-  };
-
-  const clearCart = () => {
-    setProducts([]);
-  };
-
-  const cartCount = products.reduce(
-    (total, product) => total + product.quantity,
-    0,
-  );
+const AppContent = () => {
+  const { products, cartCount, changeQuantity, removeProduct, clearCart } =
+    useCart();
 
   return (
     <div className="app">
@@ -75,6 +28,42 @@ export const App = () => {
       <main className="main">
         <Routes>
           <Route path="/" element={<HomePage />} />
+
+          <Route
+            path="/phones"
+            element={
+              <CatalogPage
+                key="phones"
+                title="Mobile phones"
+                category="phones"
+              />
+            }
+          />
+
+          <Route
+            path="/tablets"
+            element={
+              <CatalogPage key="tablets" title="Tablets" category="tablets" />
+            }
+          />
+
+          <Route
+            path="/accessories"
+            element={
+              <CatalogPage
+                key="accessories"
+                title="Accessories"
+                category="accessories"
+              />
+            }
+          />
+
+          <Route
+            path="/:category/:productId"
+            element={<ProductDetailsPage />}
+          />
+
+          <Route path="/favourites" element={<FavouritesPage />} />
 
           <Route
             path="/cart"
@@ -89,6 +78,18 @@ export const App = () => {
           />
         </Routes>
       </main>
+
+      <Footer />
     </div>
   );
 };
+
+export const App = () => (
+  <ProductsProvider>
+    <CartProvider>
+      <FavouritesProvider>
+        <AppContent />
+      </FavouritesProvider>
+    </CartProvider>
+  </ProductsProvider>
+);

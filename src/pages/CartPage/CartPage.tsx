@@ -1,75 +1,33 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
+import type { CartProduct } from '../../types/CartProduct';
+
 import './CartPage.scss';
 
-type CartProduct = {
-  id: number;
-  name: string;
-  price: number;
-  quantity: number;
-  image: string;
+type Props = {
+  products: CartProduct[];
+  onChangeQuantity: (id: string, difference: number) => void;
+  onRemoveProduct: (id: string) => void;
+  onCheckout: () => void;
 };
 
-const initialProducts: CartProduct[] = [
-  {
-    id: 1,
-    name: 'Apple iPhone 14 Pro 128GB Space Black',
-    price: 999,
-    quantity: 1,
-    image: '/img/phones/apple-iphone-14-pro/spaceblack/00.webp',
-  },
-  {
-    id: 2,
-    name: 'Apple iPhone 14 128GB Purple',
-    price: 859,
-    quantity: 1,
-    image: '/img/phones/apple-iphone-14/purple/00.webp',
-  },
-  {
-    id: 3,
-    name: 'Apple iPhone 11 Pro Max 64GB Gold',
-    price: 799,
-    quantity: 1,
-    image: '/img/phones/apple-iphone-11-pro-max/gold/00.webp',
-  },
-];
-
-export const CartPage = () => {
+export const CartPage = ({
+  products,
+  onChangeQuantity,
+  onRemoveProduct,
+  onCheckout,
+}: Props) => {
   const navigate = useNavigate();
 
-  const [products, setProducts] = useState(initialProducts);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
-
-  const changeQuantity = (id: number, difference: number) => {
-    setProducts(currentProducts => {
-      const updatedProducts = currentProducts.map(product => {
-        if (product.id !== id) {
-          return product;
-        }
-
-        return {
-          ...product,
-          quantity: Math.max(1, product.quantity + difference),
-        };
-      });
-
-      return updatedProducts;
-    });
-  };
-
-  const removeProduct = (id: number) => {
-    setProducts(currentProducts =>
-      currentProducts.filter(product => product.id !== id),
-    );
-  };
 
   const handleCheckout = () => {
     setIsCheckoutOpen(true);
   };
 
   const confirmCheckout = () => {
-    setProducts([]);
+    onCheckout();
     setIsCheckoutOpen(false);
   };
 
@@ -114,7 +72,7 @@ export const CartPage = () => {
                     type="button"
                     className="cart-page__remove"
                     aria-label={`Remove ${product.name}`}
-                    onClick={() => removeProduct(product.id)}
+                    onClick={() => onRemoveProduct(product.id)}
                   >
                     ×
                   </button>
@@ -129,7 +87,7 @@ export const CartPage = () => {
                     <button
                       type="button"
                       disabled={product.quantity === 1}
-                      onClick={() => changeQuantity(product.id, -1)}
+                      onClick={() => onChangeQuantity(product.id, -1)}
                     >
                       −
                     </button>
@@ -138,7 +96,7 @@ export const CartPage = () => {
 
                     <button
                       type="button"
-                      onClick={() => changeQuantity(product.id, 1)}
+                      onClick={() => onChangeQuantity(product.id, 1)}
                     >
                       +
                     </button>
