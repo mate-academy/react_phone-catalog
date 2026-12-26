@@ -184,7 +184,7 @@ export const ProductsPage = ({ category }: Props) => {
           src="./img/icons/Arrow.svg"
           alt="back"
         />
-        <span>{pageTitle}</span>
+        <span>{pageTitle === 'Mobile phones' ? 'Phones' : `${pageTitle}`}</span>
       </button>
 
       <h1 className={styles.page_title}>{pageTitle}</h1>

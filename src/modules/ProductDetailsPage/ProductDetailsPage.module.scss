@@ -23,6 +23,10 @@
     text-decoration: none;
     transition: color 0.3s ease;
 
+    &::first-letter {
+      text-transform: uppercase;
+    }
+
     &:hover {
       color: $secondary_text_color;
     }
