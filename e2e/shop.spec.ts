@@ -59,6 +59,22 @@ test.describe('home', () => {
     await expect(slide(2)).toBeVisible();
   });
 
+  test('all slides have the same height, so autoplay does not shift the page', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('');
+    const heights: number[] = [];
+
+    for (let n = 1; n <= 6; n += 1) {
+      await page.getByRole('tab', { name: `Go to slide ${n}` }).click();
+      const slide = page.getByRole('group', { name: `${n} of 6` });
+
+      await expect(slide).toBeVisible();
+      heights.push(await slide.evaluate(el => (el as HTMLElement).offsetHeight));
+    }
+
+    expect(Math.max(...heights) - Math.min(...heights), heights.join()).toBeLessThanOrEqual(1);
+  });
+
   test('category tiles navigate', async ({ page }) => {
     await page.goto('');
     await page.getByRole('link', { name: /^Mac/ }).last().click();
@@ -105,6 +121,8 @@ test.describe('catalog', () => {
 
   test('global search overlay (Ctrl+K) finds products', async ({ page }) => {
     await page.goto('');
+    // The shortcut is bound right after the first paint.
+    await expect(page.getByRole('heading', { name: 'The latest' })).toBeVisible();
     await page.keyboard.press('Control+k');
     const dialog = page.getByRole('dialog', { name: 'Search' });
 
@@ -223,6 +241,48 @@ test.describe('bag and checkout', () => {
     await expect(page.getByRole('button', { name: /^Remove Apple iPhone 17 Pro .* from cart$/ }).first()).toBeVisible();
     await expect(page.getByTestId('bag-button')).toHaveAccessibleName(/1 items/);
   });
+});
+
+test('Back returns to the same place in the catalog', async ({ page }) => {
+  await page.goto('phones');
+  const lastLink = page.getByTestId('product-card').last().getByRole('link').first();
+
+  await lastLink.hover();
+  await page.waitForTimeout(600);
+  const before = await page.evaluate(() => window.scrollY);
+
+  expect(before).toBeGreaterThan(0);
+  await lastLink.click();
+  await expect(page.getByRole('heading', { name: 'Tech specs' })).toBeAttached();
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
+  await page.goBack();
+  await expect(page.getByTestId('product-card').first()).toBeAttached();
+  await expect
+    .poll(async () => Math.abs((await page.evaluate(() => window.scrollY)) - before))
+    .toBeLessThan(5);
+});
+
+test('hero prices match the catalog', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const response = await page.request.get('api/products.json');
+  const products: Array<{ itemId: string; namespaceId: string; price: number }> =
+    await response.json();
+
+  await page.goto('');
+
+  for (let n = 1; n <= 6; n += 1) {
+    await page.getByRole('tab', { name: `Go to slide ${n}` }).click();
+    const slide = page.getByRole('group', { name: `${n} of 6` });
+    const href = await slide.getByRole('link', { name: /^Buy/ }).getAttribute('href');
+    const product = products.find(item => href?.endsWith(`/product/${item.itemId}`));
+    const lowest = Math.min(
+      ...products
+        .filter(item => item.namespaceId === product?.namespaceId)
+        .map(item => item.price),
+    );
+
+    await expect(slide).toContainText(`From $${lowest.toLocaleString('en-US')} `);
+  }
 });
 
 test.describe('favorites', () => {

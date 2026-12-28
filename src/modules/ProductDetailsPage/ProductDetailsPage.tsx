@@ -65,7 +65,10 @@ export const ProductDetailsPage = () => {
           return;
         }
 
-        if (namespaceRef.current !== details.namespaceId) {
+        if (
+          namespaceRef.current &&
+          namespaceRef.current !== details.namespaceId
+        ) {
           window.scrollTo({ top: 0, behavior: 'instant' });
         }
 
@@ -91,7 +94,11 @@ export const ProductDetailsPage = () => {
   // Switching colour/capacity keeps the current page on screen while the
   // next variant loads; the skeleton is only for a genuinely new product.
   const isSameModel =
-    !!product && !!productId && productId.startsWith(`${product.namespaceId}-`);
+    !!product &&
+    products.some(
+      item =>
+        item.itemId === productId && item.namespaceId === product.namespaceId,
+    );
 
   if (status === 'loading' && !isSameModel) {
     return (

@@ -10,7 +10,7 @@
 
 .slide {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   align-items: center;
   gap: 24px;
   min-height: 520px;
@@ -71,6 +71,10 @@
   width: 100%;
   max-width: 560px;
   height: auto;
+
+  // One square box for every photo keeps all slides the same height.
+  aspect-ratio: 1;
+  object-fit: contain;
   margin-inline: auto;
   mix-blend-mode: darken;
   user-select: none;
@@ -154,6 +158,12 @@
     text-align: left;
   }
 
+  // Room for the longest copy, so autoplay never moves the page below.
+  .copy {
+    align-content: start;
+    min-height: 320px;
+  }
+
   .image {
     max-width: 300px;
     order: 2;
@@ -161,6 +171,10 @@
 }
 
 @media (max-width: 480px) {
+  .copy {
+    min-height: 302px;
+  }
+
   .dots {
     gap: 6px;
   }

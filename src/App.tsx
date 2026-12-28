@@ -1,5 +1,5 @@
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { CartDrawer } from './components/CartDrawer';
 import { Footer } from './components/Footer';
@@ -7,6 +7,7 @@ import { Header } from './components/Header';
 import { Loader } from './components/Loader';
 import { CartProvider } from './contexts/CartContext';
 import { FavoritesProvider } from './contexts/FavoritesContext';
+import { useScrollRestoration } from './hooks/useScrollRestoration';
 import { HomePage } from './modules/HomePage';
 import { NotFoundPage } from './modules/NotFoundPage';
 import { PhonesPage } from './modules/PhonesPage';
@@ -56,24 +57,15 @@ const routerBasename =
 const getRouteKey = (pathname: string) =>
   pathname.startsWith('/product/') ? '/product' : pathname;
 
-const ScrollToTop = () => {
-  const { pathname } = useLocation();
-  const routeKey = getRouteKey(pathname);
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [routeKey]);
-
-  return null;
-};
-
 const AnimatedRoutes = () => {
   const location = useLocation();
+  const routeKey = getRouteKey(location.pathname);
+  const restoreScroll = useScrollRestoration(routeKey);
 
   return (
-    <AnimatePresence mode="wait" initial={false}>
+    <AnimatePresence mode="wait" initial={false} onExitComplete={restoreScroll}>
       <motion.div
-        key={getRouteKey(location.pathname)}
+        key={routeKey}
         initial={{ opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0 }}
@@ -113,7 +105,6 @@ export const App = () => (
     <CartProvider>
       <FavoritesProvider>
         <BrowserRouter basename={routerBasename}>
-          <ScrollToTop />
           <div className="App">
             <a href="#main" className="skip-link">
               Skip to content
