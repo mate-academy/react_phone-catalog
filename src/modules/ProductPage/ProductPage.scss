@@ -1,0 +1,104 @@
+@use '../../variables.scss' as *;
+
+.product-page {
+  min-height: 100vh;
+  padding: 0 0 64px;
+
+  &--state {
+    display: flex;
+    align-items: center;
+  }
+
+  &__state-content {
+    display: flex;
+    min-height: calc(100vh - 112px);
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__not-found {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__image {
+    display: block;
+    width: min(100%, 400px);
+    height: auto;
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    margin: 0 0 8px;
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  &__text {
+    margin: 0 0 24px;
+    color: $color-secondary;
+    font-size: 14px;
+  }
+
+  &__link {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+    background-color: $color-primary;
+    color: $color-white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: box-shadow 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 3px 13px #17203166;
+    }
+  }
+
+  &__back-button {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+
+    p {
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0%;
+      line-height: 100%;
+      color: $color-secondary;
+      padding-top: 2px;
+      transition: all 0.3s ease;
+    }
+
+    &:hover p {
+      color: $color-primary;
+    }
+
+    svg {
+      font-size: 16px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 0 0 48px;
+
+    &__state-content {
+      min-height: calc(100vh - 80px);
+    }
+
+    &__image {
+      width: min(100%, 300px);
+      margin-bottom: 16px;
+    }
+
+    &__title {
+      font-size: 24px;
+    }
+  }
+}

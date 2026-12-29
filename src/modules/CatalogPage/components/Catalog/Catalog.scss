@@ -1,0 +1,142 @@
+@use '../../../../variables.scss' as *;
+
+.catalog__error button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: 0;
+  background: $color-primary;
+  color: $color-white;
+  cursor: pointer;
+}
+
+.products-list {
+  padding-bottom: 80px;
+
+  &__controls {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  &__control {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: $color-secondary;
+
+    span {
+      color: $color-secondary;
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    select {
+      min-width: 128px;
+      height: 40px;
+      padding: 0 12px;
+      border: 1px solid $color-icons;
+      background: $color-white;
+      color: $color-primary;
+      cursor: pointer;
+
+      font-family: Mont, sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  &__pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+
+    button {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border: 1px solid #d8dadd;
+      background: $color-white;
+      color: $color-primary;
+      font-size: 14px;
+      cursor: pointer;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+      &:disabled {
+        color: $color-primary;
+        cursor: default;
+      }
+
+      &:hover:not(:disabled),
+      &.is-active {
+        border-color: $color-primary;
+      }
+
+      &.is-active {
+        background: $color-primary;
+        color: $color-white;
+      }
+    }
+
+    .products-list__page-arrow {
+      border-color: $color-icons;
+      font-size: 12px;
+
+      &:first-child {
+        margin-right: 10px;
+      }
+
+      &:last-child {
+        margin-left: 10px;
+      }
+    }
+  }
+
+  @media (max-width: 900px) {
+    &__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding-bottom: 56px;
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    &__controls {
+      gap: 12px;
+    }
+
+    &__control select {
+      min-width: 0;
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 450px) {
+    &__grid {
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 12px;
+    }
+  }
+}
+
+.catalog__empty,
+.catalog__error {
+  margin: 24px 0;
+  text-align: center;
+}
