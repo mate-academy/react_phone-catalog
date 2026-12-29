@@ -148,6 +148,25 @@ test.describe('product page', () => {
     await expect(page.getByRole('button', { name: /^512GB/ })).toHaveAttribute('aria-pressed', 'true');
   });
 
+  test('product photo scrolls with the page and does not follow the screen', async ({ page }) => {
+    await page.goto('product/apple-imac-24-m4-256gb-blue');
+    const photo = page.locator('main img').first();
+
+    await expect(photo).toBeVisible();
+    await page.waitForLoadState('networkidle');
+    await page.waitForTimeout(800);
+
+    const placeOnPage = () =>
+      photo.evaluate(el => Math.round(el.getBoundingClientRect().top + window.scrollY));
+    const before = await placeOnPage();
+
+    for (const y of [60, 150, 300]) {
+      await page.evaluate(top => window.scrollTo({ top, behavior: 'instant' }), y);
+      await expect.poll(() => page.evaluate(() => Math.round(window.scrollY))).toBe(y);
+      expect(Math.abs((await placeOnPage()) - before), `scroll ${y}`).toBeLessThanOrEqual(1);
+    }
+  });
+
   test('unknown product shows a friendly message', async ({ page }) => {
     await page.goto('product/does-not-exist');
     await expect(page.getByRole('heading', { name: 'Product was not found' })).toBeVisible();

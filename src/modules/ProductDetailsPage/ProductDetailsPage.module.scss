@@ -24,8 +24,6 @@
 }
 
 .gallery {
-  position: sticky;
-  top: calc(var(--header-height) + 24px);
   display: grid;
   gap: 16px;
 }
@@ -327,10 +325,6 @@
   .info {
     grid-template-columns: minmax(0, 1fr);
     gap: 32px;
-  }
-
-  .gallery {
-    position: static;
   }
 
   .info {
