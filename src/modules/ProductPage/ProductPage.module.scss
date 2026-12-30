@@ -2,7 +2,7 @@
 
 .product-page {
   min-height: 100vh;
-  padding: 0 0 64px;
+  padding-bottom: 64px;
 
   &--state {
     display: flex;
@@ -11,8 +11,6 @@
 
   &__state-content {
     display: flex;
-    min-height: calc(100vh - 112px);
-    align-items: center;
     justify-content: center;
   }
 
@@ -25,20 +23,32 @@
   }
 
   &__image {
-    display: block;
     width: min(100%, 400px);
-    height: auto;
     margin-bottom: 24px;
   }
 
   &__title {
-    margin: 0 0 8px;
+    margin-bottom: 40px;
+    margin-top: 16px;
+    font-weight: 800;
     font-size: 32px;
-    line-height: 1.25;
+    line-height: 41px;
+    letter-spacing: -1%;
+  }
+
+  &__top {
+    display: grid;
+    grid-template-columns: minmax(0, 560px) minmax(320px, 1fr);
+    gap: 64px;
+    margin-bottom: 80px;
+  }
+
+  &__suggested {
+    margin-top: 80px;
   }
 
   &__text {
-    margin: 0 0 24px;
+    margin-bottom: 24px;
     color: $color-secondary;
     font-size: 14px;
   }
@@ -66,17 +76,16 @@
     gap: 4px;
     cursor: pointer;
 
-    p {
-      font-weight: 700;
-      font-size: 12px;
-      letter-spacing: 0%;
-      line-height: 100%;
-      color: $color-secondary;
+    span {
       padding-top: 2px;
-      transition: all 0.3s ease;
+      color: $color-secondary;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1;
+      transition: color 0.3s ease;
     }
 
-    &:hover p {
+    &:hover span {
       color: $color-primary;
     }
 
@@ -85,12 +94,20 @@
     }
   }
 
-  @media (max-width: 640px) {
-    padding: 0 0 48px;
-
-    &__state-content {
-      min-height: calc(100vh - 80px);
+  @media (max-width: 900px) {
+    &__top {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+      margin-bottom: 56px;
     }
+
+    &__suggested {
+      margin-top: 56px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding-bottom: 48px;
 
     &__image {
       width: min(100%, 300px);

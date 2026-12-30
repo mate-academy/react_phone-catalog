@@ -1,12 +1,14 @@
 @use '../../../../variables.scss' as *;
 
 .product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   max-width: 400px;
   border: 1px solid $color-elements;
   padding: 32px;
   width: 100%;
   transition: all 0.3s ease;
-  cursor: pointer;
 
   &:hover {
     box-shadow: 0 2px 16px #0000001a;
@@ -23,6 +25,11 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.1);
     }
   }
 
@@ -90,39 +97,28 @@
   }
 
   &__buttons {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+    margin-top: auto;
   }
 
-  &__add-to-cart {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: $color-primary;
-    color: #fff;
-    width: 100%;
-    height: 40px;
-    font-size: 14px;
-
-    transition: box-shadow 0.3s ease-in-out;
-
-    &:hover {
-      box-shadow: 0 3px 13px #17203166;
+  @media (max-width: 640px) {
+    &--compact {
+      max-width: none;
+      padding: 16px;
     }
-  }
-  &__add-to-favorite {
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid $color-icons;
-    transition: border 0.3s ease-in-out;
 
-    &:hover {
-      border: 1px solid $color-primary;
+    &--compact &__img {
+      height: 144px;
+    }
+
+    &--compact &__title {
+      height: 36px;
+      margin-top: 16px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    &--compact &__price {
+      font-size: 18px;
     }
   }
 }

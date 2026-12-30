@@ -1,15 +1,6 @@
 @use '../../../../variables.scss' as *;
 
-.catalog__error button {
-  margin-top: 12px;
-  padding: 10px 20px;
-  border: 0;
-  background: $color-primary;
-  color: $color-white;
-  cursor: pointer;
-}
-
-.products-list {
+.catalog-list {
   padding-bottom: 80px;
 
   &__controls {
@@ -45,12 +36,6 @@
       line-height: 21px;
       letter-spacing: 0%;
     }
-  }
-
-  &__grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
   }
 
   &__pagination {
@@ -89,7 +74,7 @@
       }
     }
 
-    .products-list__page-arrow {
+    .catalog-list__page-arrow {
       border-color: $color-icons;
       font-size: 12px;
 
@@ -103,19 +88,8 @@
     }
   }
 
-  @media (max-width: 900px) {
-    &__grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
   @media (max-width: 640px) {
     padding-bottom: 56px;
-
-    &__grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
 
     &__controls {
       gap: 12px;
@@ -127,16 +101,8 @@
     }
   }
 
-  @media (max-width: 450px) {
-    &__grid {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-      gap: 12px;
-    }
+  &__empty {
+    margin: 24px 0;
+    text-align: center;
   }
-}
-
-.catalog__empty,
-.catalog__error {
-  margin: 24px 0;
-  text-align: center;
 }

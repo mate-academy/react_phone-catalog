@@ -1,9 +1,10 @@
+import classNames from 'classnames';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import type { Swiper as SwiperType } from 'swiper';
 import { LuChevronLeft, LuChevronRight } from 'react-icons/lu';
 // @ts-expect-error Swiper's CSS subpath isn't resolved by the current TypeScript moduleResolution.
 import 'swiper/css';
-import './SectionWithSlider.scss';
+import styles from './SectionWithSlider.module.scss';
 import { useState } from 'react';
 import type { Product } from '../../../../types/types';
 import { ProductCard } from '../../../shared/components/ProductCard';
@@ -24,15 +25,15 @@ export function SectionWithSlider({ title, products }: Props) {
   };
 
   return (
-    <section className="product-slider">
+    <section className={styles['product-slider']}>
       <div className="container">
-        <div className="product-slider__top">
-          <h2 className="product-slider__title">{title}</h2>
-          <div className="product-slider__buttons">
+        <div className={styles['product-slider__top']}>
+          <h2 className={styles['product-slider__title']}>{title}</h2>
+          <div className={styles['product-slider__buttons']}>
             <button
-              className={`product-slider__button ${
-                isBeginning ? 'product-slider__button--disabled' : ''
-              }`}
+              className={classNames(styles['product-slider__button'], {
+                [styles['product-slider__button--disabled']]: isBeginning,
+              })}
               onClick={() => swiper?.slidePrev()}
               disabled={isBeginning}
             >
@@ -40,9 +41,9 @@ export function SectionWithSlider({ title, products }: Props) {
             </button>
 
             <button
-              className={`product-slider__button ${
-                isEnd ? 'product-slider__button--disabled' : ''
-              }`}
+              className={classNames(styles['product-slider__button'], {
+                [styles['product-slider__button--disabled']]: isEnd,
+              })}
               onClick={() => swiper?.slideNext()}
               disabled={isEnd}
             >
@@ -52,7 +53,7 @@ export function SectionWithSlider({ title, products }: Props) {
         </div>
 
         <Swiper
-          className="product-slider__wrapper"
+          className={styles['product-slider__wrapper']}
           onSwiper={setSwiper}
           onSlideChange={handleSlideChange}
           spaceBetween={16}
@@ -70,7 +71,7 @@ export function SectionWithSlider({ title, products }: Props) {
         >
           {products.map(product => (
             <SwiperSlide key={product.id}>
-              <ProductCard product={product} />
+              <ProductCard product={product} isCompact />
             </SwiperSlide>
           ))}
         </Swiper>

@@ -1,0 +1,65 @@
+@use '../../../../variables.scss' as *;
+
+.product-view {
+  display: flex;
+  gap: 16px;
+  max-width: 560px;
+
+  &__sidebar {
+    flex-shrink: 0;
+    width: 80px;
+    height: 464px;
+    margin: 0;
+    overflow: clip;
+  }
+
+  &__sidebar__card {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+    border: 1px solid $color-elements;
+    background: $color-white;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+
+    &:hover,
+    &.is-active {
+      border-color: $color-primary;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__main-img {
+    flex: 1;
+    align-self: flex-start;
+    min-width: 0;
+    min-height: 0;
+    aspect-ratio: 1 / 1;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  @media (max-width: 640px) {
+    flex-direction: column-reverse;
+
+    &__sidebar {
+      width: 100%;
+      height: auto;
+    }
+
+    &__main-img {
+      flex: none;
+      width: 100%;
+    }
+  }
+}

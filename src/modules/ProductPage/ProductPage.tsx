@@ -1,16 +1,21 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { getProductById } from '../../api/products';
-import { Breadcrumbs } from '../shared/components/Breadcrumbs/Breadcrumbs';
+import { getProductById, getSuggestedProducts } from '../../api/products';
+import { Breadcrumbs } from '../shared/components/Breadcrumbs';
 import { Loader } from '../shared/components/Loader';
-import type { ProductDetails } from '../../types/types';
-import './ProductPage.scss';
+import type { Product, ProductDetails } from '../../types/types';
+import styles from './ProductPage.module.scss';
 import { LuChevronLeft } from 'react-icons/lu';
+import { ProductView } from './components/ProductView';
+import { ProductActions } from './components/ProductActions';
+import { ProductDescription } from './components/ProductDescription';
+import { SectionWithSlider } from '../HomePage/components/SectionWithSlider';
 
 export function ProductPage() {
   const { id } = useParams();
   const navigate = useNavigate();
   const [product, setProduct] = useState<ProductDetails | null>(null);
+  const [suggested, setSuggested] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
 
@@ -19,9 +24,9 @@ export function ProductPage() {
 
     setIsLoading(true);
     setHasError(false);
-    setProduct(null);
 
     if (!id) {
+      setProduct(null);
       setIsLoading(false);
 
       return () => {
@@ -51,10 +56,38 @@ export function ProductPage() {
     };
   }, [id]);
 
-  if (isLoading) {
+  const namespaceId = product?.namespaceId;
+
+  useEffect(() => {
+    if (!namespaceId) {
+      return undefined;
+    }
+
+    let isActive = true;
+
+    getSuggestedProducts(namespaceId)
+      .then(result => {
+        if (isActive) {
+          setSuggested(result);
+        }
+      })
+      .catch(() => {
+        if (isActive) {
+          setSuggested([]);
+        }
+      });
+
+    return () => {
+      isActive = false;
+    };
+  }, [namespaceId]);
+
+  if (isLoading && !product) {
     return (
-      <main className="product-page product-page--state">
-        <div className="container product-page__state-content">
+      <main
+        className={`${styles['product-page']} ${styles['product-page--state']}`}
+      >
+        <div className={`container ${styles['product-page__state-content']}`}>
           <Loader label="Loading product details" />
         </div>
       </main>
@@ -63,9 +96,11 @@ export function ProductPage() {
 
   if (hasError) {
     return (
-      <main className="product-page product-page--state">
-        <div className="container product-page__state-content">
-          <h1 className="product-page__title">
+      <main
+        className={`${styles['product-page']} ${styles['product-page--state']}`}
+      >
+        <div className={`container ${styles['product-page__state-content']}`}>
+          <h1 className={styles['product-page__title']}>
             Could not load product details.
           </h1>
         </div>
@@ -75,20 +110,24 @@ export function ProductPage() {
 
   if (!product) {
     return (
-      <main className="product-page product-page--state">
-        <div className="container product-page__state-content">
-          <div className="product-page__not-found">
+      <main
+        className={`${styles['product-page']} ${styles['product-page--state']}`}
+      >
+        <div className={`container ${styles['product-page__state-content']}`}>
+          <div className={styles['product-page__not-found']}>
             <img
               src="/img/page-not-found.png"
               alt=""
-              className="product-page__image"
+              className={styles['product-page__image']}
             />
-            <h1 className="product-page__title">Product was not found</h1>
-            <p className="product-page__text">
+            <h1 className={styles['product-page__title']}>
+              Product was not found
+            </h1>
+            <p className={styles['product-page__text']}>
               The product you are looking for doesn&apos;t exist or has been
               removed.
             </p>
-            <Link to="/" className="product-page__link">
+            <Link to="/" className={styles['product-page__link']}>
               Back to home
             </Link>
           </div>
@@ -98,7 +137,7 @@ export function ProductPage() {
   }
 
   return (
-    <main className="product-page">
+    <main className={styles['product-page']}>
       <div className="container">
         <Breadcrumbs
           productCategory={product.category}
@@ -106,13 +145,28 @@ export function ProductPage() {
         />
         <button
           type="button"
-          className="product-page__back-button"
+          className={styles['product-page__back-button']}
           onClick={() => navigate(-1)}
         >
           <LuChevronLeft />
-          <p>Back</p>
+          <span>Back</span>
         </button>
+
+        <h1 className={styles['product-page__title']}>{product.name}</h1>
+
+        <div className={styles['product-page__top']}>
+          <ProductView product={product} key={product.id} />
+          <ProductActions product={product} />
+        </div>
+
+        <ProductDescription product={product} />
       </div>
+
+      {suggested.length > 0 && (
+        <div className={styles['product-page__suggested']}>
+          <SectionWithSlider title="You may also like" products={suggested} />
+        </div>
+      )}
     </main>
   );
 }

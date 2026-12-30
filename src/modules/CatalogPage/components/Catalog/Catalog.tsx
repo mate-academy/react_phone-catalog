@@ -2,8 +2,8 @@ import { useMemo } from 'react';
 import { useLocation, useSearchParams } from 'react-router-dom';
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa6';
 import { Product } from '../../../../types/types';
-import { ProductCard } from '../../../shared/components/ProductCard';
-import './Catalog.scss';
+import { ProductsList } from '../../../shared/components/ProductsList';
+import styles from './Catalog.module.scss';
 
 type Props = {
   products: Product[];
@@ -15,7 +15,7 @@ type PerPage = '4' | '8' | '16' | 'all';
 const allowedSorts: SortBy[] = ['age', 'title', 'price'];
 const allowedPageSizes: PerPage[] = ['4', '8', '16', 'all'];
 
-export function ProductsList({ products }: Props) {
+export function Catalog({ products }: Props) {
   const [searchParams, setSearchParams] = useSearchParams();
   const { pathname } = useLocation();
   const sortParam = searchParams.get('sort');
@@ -79,13 +79,17 @@ export function ProductsList({ products }: Props) {
   if (products.length === 0) {
     const category = pathname.slice(1);
 
-    return <p className="catalog__empty">There are no {category} yet</p>;
+    return (
+      <p className={styles['catalog-list__empty']}>
+        There are no {category} yet
+      </p>
+    );
   }
 
   return (
-    <section className="products-list" aria-label="Products">
-      <div className="products-list__controls">
-        <label className="products-list__control">
+    <section className={styles['catalog-list']} aria-label="Products">
+      <div className={styles['catalog-list__controls']}>
+        <label className={styles['catalog-list__control']}>
           <span>Sort by</span>
           <select
             value={sortBy}
@@ -102,7 +106,7 @@ export function ProductsList({ products }: Props) {
           </select>
         </label>
 
-        <label className="products-list__control">
+        <label className={styles['catalog-list__control']}>
           <span>Items on page</span>
           <select
             value={perPage}
@@ -122,17 +126,16 @@ export function ProductsList({ products }: Props) {
         </label>
       </div>
 
-      <div className="products-list__grid">
-        {visibleProducts.map(product => (
-          <ProductCard product={product} key={product.id} />
-        ))}
-      </div>
+      <ProductsList products={visibleProducts} />
 
       {perPage !== 'all' && pageCount > 1 && (
-        <nav className="products-list__pagination" aria-label="Pagination">
+        <nav
+          className={styles['catalog-list__pagination']}
+          aria-label="Pagination"
+        >
           <button
             type="button"
-            className="products-list__page-arrow"
+            className={styles['catalog-list__page-arrow']}
             disabled={currentPage === 1}
             onClick={() => changePage(currentPage - 1)}
             aria-label="Previous page"
@@ -144,7 +147,9 @@ export function ProductsList({ products }: Props) {
               <button
                 type="button"
                 aria-current={currentPage === number ? 'page' : undefined}
-                className={currentPage === number ? 'is-active' : ''}
+                className={
+                  currentPage === number ? styles['is-active'] : undefined
+                }
                 key={number}
                 onClick={() => changePage(number)}
               >
@@ -154,7 +159,7 @@ export function ProductsList({ products }: Props) {
           )}
           <button
             type="button"
-            className="products-list__page-arrow"
+            className={styles['catalog-list__page-arrow']}
             disabled={currentPage === pageCount}
             onClick={() => changePage(currentPage + 1)}
             aria-label="Next page"
@@ -166,5 +171,3 @@ export function ProductsList({ products }: Props) {
     </section>
   );
 }
-
-export const Catalog = ProductsList;

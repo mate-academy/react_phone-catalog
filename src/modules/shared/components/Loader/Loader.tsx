@@ -1,4 +1,4 @@
-import './Loader.scss';
+import styles from './Loader.module.scss';
 
 type Props = {
   label?: string;
@@ -6,8 +6,8 @@ type Props = {
 
 export function Loader({ label = 'Loading' }: Props) {
   return (
-    <div className="loader" role="status" aria-label={label}>
-      <span className="loader__spinner" aria-hidden="true" />
+    <div className={styles.loader} role="status" aria-label={label}>
+      <span className={styles.loader__spinner} aria-hidden="true" />
     </div>
   );
 }

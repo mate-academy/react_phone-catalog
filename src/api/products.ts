@@ -1,5 +1,7 @@
 import type { Product, ProductDetails } from '../types/types';
 
+type ProductData = Omit<ProductDetails, 'catalogProduct'>;
+
 export const getProducts = () => {
   return fetch('/api/products.json').then(response => {
     if (!response.ok) {
@@ -26,7 +28,23 @@ export async function getProductById(
     throw new Error('Failed to fetch product');
   }
 
-  const details = (await response.json()) as ProductDetails[];
+  const details = (await response.json()) as ProductData[];
 
-  return details.find(product => product.id === itemId) ?? null;
+  const product = details.find(item => item.id === itemId);
+
+  return product ? { ...product, catalogProduct: cardProduct } : null;
+}
+
+export async function getSuggestedProducts(
+  namespaceId: string,
+  count = 12,
+): Promise<Product[]> {
+  const products = await getProducts();
+
+  return products
+    .filter(product => !product.itemId.startsWith(`${namespaceId}-`))
+    .map(product => ({ product, order: Math.random() }))
+    .sort((a, b) => a.order - b.order)
+    .slice(0, count)
+    .map(({ product }) => product);
 }

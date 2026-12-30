@@ -13,6 +13,12 @@ export type Product = {
   image: string;
 };
 
+export type CartItem = {
+  id: string;
+  quantity: number;
+  product: Product;
+};
+
 export type Category = 'phones' | 'tablets' | 'accessories';
 
 export type ProductDescription = {
@@ -22,6 +28,7 @@ export type ProductDescription = {
 
 export type ProductDetails = {
   id: string;
+  catalogProduct: Product;
   category: Category;
   namespaceId: string;
   name: string;
@@ -37,7 +44,7 @@ export type ProductDetails = {
   resolution: string;
   processor: string;
   ram: string;
-  camera: string;
+  camera?: string;
   zoom?: string;
   cell: string[];
 };

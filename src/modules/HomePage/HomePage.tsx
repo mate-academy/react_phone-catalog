@@ -17,8 +17,9 @@ export function HomePage() {
           .sort((a, b) => b.year - a.year)
           .slice(0, 16);
 
-        const hot = [...products]
-          .filter(el => el.fullPrice - el.price >= 80)
+        const hot = products
+          .filter(el => el.fullPrice > el.price)
+          .sort((a, b) => b.fullPrice - b.price - (a.fullPrice - a.price))
           .slice(0, 16);
 
         setNewModelsProducts(newModels);
@@ -32,6 +33,7 @@ export function HomePage() {
 
   return (
     <div>
+      <h1 className="visually-hidden">Product Catalog</h1>
       <Hero />
       <SectionWithSlider
         title={'Brand new models'}

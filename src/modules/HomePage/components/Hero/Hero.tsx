@@ -1,11 +1,13 @@
+import classNames from 'classnames';
 import { Link } from 'react-router-dom';
 import { useState } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import type { Swiper as SwiperType } from 'swiper';
+import { Autoplay } from 'swiper/modules';
 import { LuChevronLeft, LuChevronRight } from 'react-icons/lu';
 // @ts-expect-error Swiper's CSS subpath isn't resolved by the current TypeScript moduleResolution.
 import 'swiper/css';
-import './Hero.scss';
+import styles from './Hero.module.scss';
 
 type Slide = {
   id: number;
@@ -40,21 +42,23 @@ export function Hero() {
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
 
   return (
-    <section className="hero">
-      <div className="hero container">
-        <h1 className="hero__title">Welcome to Nice Gadgets store!</h1>
+    <section className={styles.hero}>
+      <div className={`${styles.hero} container`}>
+        <h2 className={styles.hero__title}>Welcome to Nice Gadgets store!</h2>
 
-        <div className="hero__banner">
+        <div className={styles.hero__banner}>
           <button
             type="button"
-            className="hero__arrow hero__arrow--prev"
+            className={styles.hero__arrow}
             onClick={() => swiper?.slidePrev()}
           >
             <LuChevronLeft />
           </button>
 
           <Swiper
-            className="hero__viewport"
+            className={styles.hero__viewport}
+            modules={[Autoplay]}
+            autoplay={{ delay: 5000, disableOnInteraction: false }}
             loop
             onSwiper={setSwiper}
             onSlideChange={({ realIndex }) => setCurrentSlideIndex(realIndex)}
@@ -63,7 +67,7 @@ export function Hero() {
               <SwiperSlide key={slide.id}>
                 <Link
                   to={slide.link}
-                  className="hero__slide"
+                  className={styles.hero__slide}
                   tabIndex={index === currentSlideIndex ? 0 : -1}
                   aria-hidden={index !== currentSlideIndex}
                 >
@@ -81,19 +85,21 @@ export function Hero() {
 
           <button
             type="button"
-            className="hero__arrow hero__arrow--next"
+            className={styles.hero__arrow}
             onClick={() => swiper?.slideNext()}
           >
             <LuChevronRight />
           </button>
         </div>
 
-        <div className="hero__dots">
+        <div className={styles.hero__dots}>
           {slides.map((slide, index) => (
             <button
               onClick={() => swiper?.slideToLoop(index)}
               type="button"
-              className={`hero__dot ${index === currentSlideIndex ? 'hero__dot--active' : ''}`}
+              className={classNames(styles.hero__dot, {
+                [styles['hero__dot--active']]: index === currentSlideIndex,
+              })}
               key={slide.id}
             />
           ))}

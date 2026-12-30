@@ -15,6 +15,14 @@
     justify-content: center;
 
     flex-shrink: 0;
+
+    img {
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.1);
+    }
   }
   &__item {
     display: flex;

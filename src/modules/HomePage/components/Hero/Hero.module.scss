@@ -46,6 +46,11 @@
     max-height: 400px;
     width: 100%;
     object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+
+  &__slide:hover img {
+    transform: scale(1.1);
   }
 
   &__dots {
@@ -84,7 +89,7 @@
     margin-top: 24px;
     margin-bottom: 56px;
 
-    &.container {
+    &:global(.container) {
       padding: 0 16px;
     }
 

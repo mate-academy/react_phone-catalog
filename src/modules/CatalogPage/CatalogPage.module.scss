@@ -1,0 +1,25 @@
+@use '../../variables.scss' as *;
+
+.catalog {
+  min-height: 100vh;
+
+  &__loader {
+    display: flex;
+    min-height: 400px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__error {
+    margin: 24px 0;
+    text-align: center;
+
+    button {
+      margin-top: 12px;
+      padding: 10px 20px;
+      background: $color-primary;
+      color: $color-white;
+      cursor: pointer;
+    }
+  }
+}

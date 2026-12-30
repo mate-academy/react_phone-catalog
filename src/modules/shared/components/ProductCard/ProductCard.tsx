@@ -1,49 +1,59 @@
-import { FaRegHeart } from 'react-icons/fa6';
+import classNames from 'classnames';
 import type { Product } from '../../../../types/types';
-import './ProductCard.scss';
+import styles from './ProductCard.module.scss';
 import { Link } from 'react-router-dom';
+import { ProductButtons } from '../ProductButtons';
 
 type Props = {
   product: Product;
+  isCompact?: boolean;
 };
 
-export function ProductCard({ product }: Props) {
+export function ProductCard({ product, isCompact = false }: Props) {
+  const productPath = `/product/${product.itemId}`;
+
   return (
-    <Link to={`/product/${product.itemId}`} className="product-card">
-      <div className="product-card__img">
-        <img src={product.image} alt={product.name} />
-      </div>
-      <h3 className="product-card__title">{product.name}</h3>
-      <span className="product-card__price">
+    <div
+      className={classNames(styles['product-card'], {
+        [styles['product-card--compact']]: isCompact,
+      })}
+    >
+      <Link to={productPath} className={styles['product-card__img']}>
+        <img src={`/${product.image}`} alt={product.name} />
+      </Link>
+      <h3 className={styles['product-card__title']}>
+        <Link to={productPath}>{product.name}</Link>
+      </h3>
+      <span className={styles['product-card__price']}>
         {product.price}${' '}
         {product.fullPrice !== product.price && (
-          <span className="product-card__price-discount">
+          <span className={styles['product-card__price-discount']}>
             {product.fullPrice}$
           </span>
         )}
       </span>
 
-      <div className="product-card__characteristics">
-        <div className="product-card__characteristic">
+      <div className={styles['product-card__characteristics']}>
+        <div className={styles['product-card__characteristic']}>
           <span>Screen</span>
           <p>{product.screen}</p>
         </div>
-        <div className="product-card__characteristic">
+        <div className={styles['product-card__characteristic']}>
           <span>Capacity</span>
           <p>{product.capacity}</p>
         </div>
-        <div className="product-card__characteristic">
+        <div className={styles['product-card__characteristic']}>
           <span>RAM</span>
           <p>{product.ram}</p>
         </div>
       </div>
 
-      <div className="product-card__buttons">
-        <button className="product-card__add-to-cart">Add to cart</button>
-        <button className="product-card__add-to-favorite">
-          <FaRegHeart />
-        </button>
+      <div className={styles['product-card__buttons']}>
+        <ProductButtons
+          product={product}
+          size={isCompact ? 'compact' : 'small'}
+        />
       </div>
-    </Link>
+    </div>
   );
 }

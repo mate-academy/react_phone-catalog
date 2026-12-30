@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Category, Product } from '../../types/types';
 import { getProducts } from '../../api/products';
-import { Breadcrumbs } from '../shared/components/Breadcrumbs/Breadcrumbs';
+import { Breadcrumbs } from '../shared/components/Breadcrumbs';
 import { CatalogTitle } from './components/CatalogTitle';
 import { Loader } from '../shared/components/Loader';
-import { ProductsList } from './components/Catalog/Catalog';
+import { Catalog } from './components/Catalog';
+import styles from './CatalogPage.module.scss';
 
 type Props = {
   category: Category;
@@ -40,24 +41,24 @@ export function CatalogPage({ category, title }: Props) {
   const reload = useCallback(() => setReloadKey(key => key + 1), []);
 
   return (
-    <section className="catalog">
+    <section className={styles.catalog}>
       <div className="container">
         <Breadcrumbs />
 
         <CatalogTitle title={title} count={products.length} />
         {isLoading ? (
-          <div className="loader-container">
+          <div className={styles.catalog__loader}>
             <Loader />
           </div>
         ) : loadingError ? (
-          <div className="catalog__error" role="alert">
+          <div className={styles.catalog__error} role="alert">
             <p>Something went wrong</p>
             <button type="button" onClick={reload}>
               Reload
             </button>
           </div>
         ) : (
-          <ProductsList products={products} />
+          <Catalog products={products} />
         )}
       </div>
     </section>

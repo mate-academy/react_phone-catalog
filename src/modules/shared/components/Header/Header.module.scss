@@ -41,6 +41,11 @@
 
     img {
       width: 100%;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.1);
     }
   }
 
@@ -65,7 +70,7 @@
     height: 100%;
     transition: color 0.3s ease;
 
-    &.active {
+    &:global(.active) {
       border-bottom: 3px solid $color-primary;
       color: $color-primary;
     }
@@ -102,6 +107,34 @@
       border-color: $color-primary;
       z-index: 1;
     }
+  }
+
+  &__button:global(.active) {
+    box-shadow: inset 0 -3px 0 $color-primary;
+  }
+
+  &__icon {
+    position: relative;
+    display: flex;
+  }
+
+  &__count {
+    position: absolute;
+    top: -8px;
+    left: 8px;
+    display: flex;
+    min-width: 16px;
+    height: 16px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 3px;
+    border: 1px solid $color-white;
+    border-radius: 8px;
+    background-color: $color-red;
+    color: $color-white;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
   }
 
   &__burger {
@@ -188,7 +221,7 @@
         color 0.3s ease,
         border-color 0.3s ease;
 
-      &.active {
+      &:global(.active) {
         color: $color-primary;
         border-bottom-color: $color-primary;
       }
