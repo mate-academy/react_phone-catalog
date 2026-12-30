@@ -1,0 +1,80 @@
+@use '../../../../variables.scss' as *;
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  margin-bottom: 40px;
+
+  &__home {
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    img {
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.1);
+    }
+  }
+  &__item {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 8px;
+
+    svg {
+      flex: 0 0 16px;
+      stroke: $color-icons;
+    }
+  }
+
+  &__item--category {
+    flex: 0 0 auto;
+  }
+
+  &__item--current {
+    flex: 1 1 0;
+    overflow: hidden;
+  }
+  &__link {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+    color: $color-secondary;
+    transition: all 0.3s ease;
+
+    &:hover {
+      color: $color-primary;
+    }
+
+    &.active {
+      color: $color-primary;
+    }
+  }
+
+  &__current {
+    display: block;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 320px;
+    overflow: hidden;
+    color: $color-secondary;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 640px) {
+    margin: 24px 0;
+  }
+}

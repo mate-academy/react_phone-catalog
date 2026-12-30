@@ -1,0 +1,33 @@
+@use '../../variables.scss' as *;
+
+.catalog {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+
+  & > :global(.container) {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  &__loader {
+    display: flex;
+    min-height: 400px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__error {
+    margin: 24px 0;
+    text-align: center;
+
+    button {
+      margin-top: 12px;
+      padding: 10px 20px;
+      background: $color-primary;
+      color: $color-white;
+      cursor: pointer;
+    }
+  }
+}

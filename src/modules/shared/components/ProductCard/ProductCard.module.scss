@@ -1,0 +1,124 @@
+@use '../../../../variables.scss' as *;
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-width: 400px;
+  border: 1px solid $color-elements;
+  padding: 32px;
+  width: 100%;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 2px 16px #0000001a;
+  }
+
+  &__img {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.1);
+    }
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    height: 42px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-box-pack: end;
+    -webkit-line-clamp: 2;
+  }
+
+  &__price {
+    display: block;
+    height: 31px;
+    white-space: nowrap;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 140%;
+    letter-spacing: 0%;
+
+    &-discount {
+      color: $color-secondary;
+      font-weight: 600;
+      text-decoration: line-through;
+    }
+  }
+
+  &__characteristics {
+    margin: 8px 0;
+    padding-top: 8px;
+    border-top: 1px solid $color-elements;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__characteristic {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    & span {
+      color: $color-secondary;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 100%;
+      letter-spacing: 0%;
+    }
+
+    & p {
+      color: $color-primary;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-align: right;
+    }
+  }
+
+  &__buttons {
+    margin-top: auto;
+  }
+
+  @media (max-width: 640px) {
+    &--compact {
+      max-width: none;
+      padding: 16px;
+    }
+
+    &--compact &__img {
+      height: 144px;
+    }
+
+    &--compact &__title {
+      height: 36px;
+      margin-top: 16px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    &--compact &__price {
+      font-size: 18px;
+    }
+  }
+}

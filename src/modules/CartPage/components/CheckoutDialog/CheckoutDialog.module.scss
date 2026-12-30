@@ -1,0 +1,46 @@
+@use '../../../../variables.scss' as *;
+
+.checkout-dialog {
+  width: min(100% - 32px, 400px);
+  margin: auto;
+  padding: 32px;
+  background-color: $color-white;
+
+  &::backdrop {
+    background-color: #31323799;
+  }
+
+  &__text {
+    margin-bottom: 24px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    text-align: center;
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__confirm,
+  &__cancel {
+    flex: 1;
+    height: 40px;
+    border: 1px solid $color-primary;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+  }
+
+  &__confirm {
+    background-color: $color-primary;
+    color: $color-white;
+  }
+
+  &__confirm:hover,
+  &__cancel:hover {
+    box-shadow: 0 3px 13px #17203166;
+  }
+}

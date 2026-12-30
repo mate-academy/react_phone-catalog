@@ -1,0 +1,147 @@
+@use '../../../../variables.scss' as *;
+
+.product-actions {
+  position: relative;
+
+  &__content {
+    max-width: 320px;
+  }
+
+  &__id {
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: $color-icons;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 15px;
+  }
+
+  &__group {
+    min-width: 0;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid $color-elements;
+  }
+
+  &__label {
+    margin-bottom: 8px;
+    color: $color-secondary;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 15px;
+  }
+
+  &__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__color,
+  &__capacity {
+    position: relative;
+    cursor: pointer;
+  }
+
+  &__input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &__swatch {
+    display: block;
+    width: 32px;
+    height: 32px;
+    border: 1px solid $color-elements;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 2px $color-white;
+    transition: border-color 0.3s ease;
+  }
+
+  &__capacity-text {
+    display: flex;
+    height: 32px;
+    align-items: center;
+    padding: 0 8px;
+    border: 1px solid $color-icons;
+    color: $color-primary;
+    font-size: 14px;
+    transition:
+      border-color 0.3s ease,
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  &__input:hover + &__swatch,
+  &__input:checked + &__swatch,
+  &__input:hover + &__capacity-text {
+    border-color: $color-primary;
+  }
+
+  &__input:checked + &__capacity-text {
+    border-color: $color-primary;
+    background-color: $color-primary;
+    color: $color-white;
+  }
+
+  &__input:focus-visible + &__swatch,
+  &__input:focus-visible + &__capacity-text {
+    outline: 2px solid $color-primary;
+    outline-offset: 2px;
+  }
+
+  &__prices {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 32px 0 16px;
+  }
+
+  &__price {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 41px;
+  }
+
+  &__old-price {
+    color: $color-secondary;
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  &__buttons {
+    margin-bottom: 32px;
+  }
+
+  &__specs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__spec {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 15px;
+
+    dt {
+      color: $color-secondary;
+    }
+
+    dd {
+      text-align: right;
+    }
+  }
+
+  @media (max-width: 900px) {
+    &__content {
+      max-width: none;
+    }
+  }
+}

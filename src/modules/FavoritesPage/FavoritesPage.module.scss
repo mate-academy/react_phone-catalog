@@ -1,0 +1,33 @@
+@use '../../variables.scss' as *;
+
+.favorites {
+  min-height: 100vh;
+  padding-bottom: 80px;
+
+  &__title {
+    margin-bottom: 8px;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 56px;
+  }
+
+  &__count,
+  &__empty {
+    color: $color-secondary;
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  &__count {
+    margin-bottom: 40px;
+  }
+
+  @media (max-width: 640px) {
+    padding-bottom: 56px;
+
+    &__title {
+      font-size: 32px;
+      line-height: 41px;
+    }
+  }
+}

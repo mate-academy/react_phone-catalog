@@ -1,0 +1,78 @@
+@use '../../../../variables.scss' as *;
+
+.product-buttons {
+  display: flex;
+  gap: 8px;
+
+  &__cart {
+    flex: 1;
+    height: 40px;
+    border: 1px solid $color-primary;
+    background-color: $color-primary;
+    color: $color-white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      box-shadow 0.3s ease,
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      color 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 3px 13px #17203166;
+    }
+
+    &.is-added {
+      border-color: $color-elements;
+      background-color: $color-white;
+      box-shadow: none;
+      color: $color-green;
+      cursor: default;
+    }
+  }
+
+  &__favorite {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid $color-icons;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &.is-active {
+      border-color: $color-elements;
+
+      svg path {
+        color: $color-red;
+      }
+    }
+  }
+
+  &--large &__cart {
+    height: 48px;
+  }
+
+  &--large &__favorite {
+    width: 48px;
+    height: 48px;
+  }
+
+  @media (max-width: 640px) {
+    &--compact &__cart {
+      height: 32px;
+    }
+
+    &--compact &__favorite {
+      width: 32px;
+      height: 32px;
+    }
+  }
+}

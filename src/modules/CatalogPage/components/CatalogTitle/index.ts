@@ -1,0 +1,1 @@
+export { CatalogTitle } from './CatalogTitle';

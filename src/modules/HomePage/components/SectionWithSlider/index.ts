@@ -1,0 +1,1 @@
+export { SectionWithSlider } from './SectionWithSlider';
