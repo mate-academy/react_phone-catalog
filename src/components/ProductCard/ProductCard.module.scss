@@ -1,0 +1,164 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  height: var(--product-card-height, 506px);
+  padding: 32px;
+  border: 1px solid #e2e6e9;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.name {
+  margin: 0;
+  padding-top: 16px;
+  min-height: 58px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  color: #313237;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 31px;
+  color: #313237;
+}
+
+.fullPrice {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #89939a;
+}
+
+.specs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding-block: 16px;
+  border-top: 1px solid #e2e6e9;
+  font-size: 12px;
+  line-height: 15px;
+
+  div {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  dt {
+    font-weight: 600;
+    color: #89939a;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 700;
+    text-align: right;
+    color: #313237;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.addToCart {
+  flex: 1;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: #313237;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    box-shadow 0.3s;
+
+  &:disabled {
+    border: 1px solid #e2e6e9;
+    background-color: #fff;
+    color: #27ae60;
+    cursor: default;
+  }
+
+  &:hover:not(:disabled) {
+    box-shadow: 0 3px 13px #17203142;
+  }
+}
+
+.favorite {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid #b4bdc3;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.3s;
+
+  &:hover {
+    border-color: #313237;
+  }
+}
+
+.imageLink {
+  display: block;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+
+  &:hover .image {
+    transform: scale(1.1);
+  }
+}
+
+.name,
+.prices,
+.specs,
+.actions {
+  flex-shrink: 0;
+}
+
+@media (max-width: 639px) {
+  .card {
+    height: 440px;
+  }
+}
+
+.favorite[aria-pressed='true'] {
+  border-color: #e2e6e9;
+  background-color: #fff;
+}

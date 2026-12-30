@@ -1,0 +1,188 @@
+.page {
+  max-width: 1136px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding-inline: 24px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page {
+    padding-inline: 0;
+  }
+}
+
+.title {
+  margin: 0;
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: -0.01em;
+  color: #313237;
+}
+
+.count {
+  margin: 8px 0 0;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  color: #89939a;
+}
+
+.products {
+  margin-top: 24px;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  &:first-child {
+    width: 176px;
+  }
+
+  &:last-child {
+    width: 128px;
+  }
+
+  span {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 15px;
+    color: #89939a;
+  }
+
+  select {
+    width: 100%;
+    height: 40px;
+    padding-inline: 12px 32px;
+    border: 1px solid #b4bdc3;
+    border-radius: 0;
+    background-color: #fff;
+    color: #313237;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    line-height: 21px;
+    letter-spacing: 0;
+    appearance: none;
+    background-image: url('/img/icons/chevron-down.svg');
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px 16px;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-block: 40px 80px;
+
+  button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid #e2e6e9;
+    background: #fff;
+    color: #313237;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.3s, background-color 0.3s;
+
+    &:first-child {
+      margin-right: 8px;
+      border-color: #b4bdc3;
+    }
+
+    &:last-child {
+      margin-left: 8px;
+      border-color: #b4bdc3;
+    }
+
+    &:disabled {
+      cursor: default;
+
+      img {
+        opacity: 0.4;
+      }
+    }
+
+    &[aria-current='page'] {
+      border-color: #313237;
+      background: #313237;
+      color: #fff;
+    }
+
+    &:hover:not(:disabled) {
+      border-color: #313237;
+    }
+  }
+}
+
+.previousIcon {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 639px) {
+  .controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 32px;
+  }
+
+  .control {
+    min-width: 0;
+
+    &:first-child,
+    &:last-child {
+      width: auto;
+    }
+  }
+
+  .title {
+    font-size: 32px;
+    line-height: 41px;
+  }
+}
+
+
+@media (hover: hover) and (pointer: fine) {
+  .control select {
+    transition: border-color 0.3s;
+
+    &:hover {
+      border-color: #89939a;
+    }
+  }
+
+  .pagination button {
+    transition:
+      border-color 0.3s,
+      background-color 0.3s,
+      color 0.3s;
+  }
+}
+
+.control select:focus-visible {
+  border-color: #313237;
+  outline: 2px solid #313237;
+  outline-offset: 2px;
+}

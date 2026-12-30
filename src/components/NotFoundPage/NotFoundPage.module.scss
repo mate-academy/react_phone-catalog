@@ -1,0 +1,40 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 1136px;
+  margin-inline: auto;
+  padding: 56px 16px 80px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  color: #313237;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 41px;
+  letter-spacing: -0.01em;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+}
+
+.homeLink {
+  color: #313237;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 639px) {
+  .page {
+    padding-block: 24px 56px;
+  }
+}
