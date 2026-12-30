@@ -1,5 +1,6 @@
 import classNames from 'classnames';
 import { Link } from 'react-router-dom';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './ShopByCategory.module.scss';
 import phones from '../../../../../public/api/phones.json';
 import tablets from '../../../../../public/api/tablets.json';
@@ -10,7 +11,7 @@ const CATEGORIES = [
     id: 'phones',
     title: 'Mobile phones',
     href: '/phones',
-    image: '/img/category-phones.webp',
+    image: getAssetUrl('img/category-phones.webp'),
     bgColor: '#6d6474',
     modelsCount: phones.length,
   },
@@ -18,7 +19,7 @@ const CATEGORIES = [
     id: 'tablets',
     title: 'Tablets',
     href: '/tablets',
-    image: '/img/category-tablets.png',
+    image: getAssetUrl('img/category-tablets.png'),
     bgColor: '#8d8d92',
     modelsCount: tablets.length,
   },
@@ -26,7 +27,7 @@ const CATEGORIES = [
     id: 'accessories',
     title: 'Accessories',
     href: '/accessories',
-    image: '/img/category-accessories.png',
+    image: getAssetUrl('img/category-accessories.png'),
     bgColor: '#973d5f',
     modelsCount: accessories.length,
   },

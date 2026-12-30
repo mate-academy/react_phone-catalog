@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { useCart } from '../../context/CartContext';
 import { CartItem } from './components/CartItem';
 import { CheckoutDialog } from './components/CheckoutDialog';
+import { getAssetUrl } from '../../utils/getAssetUrl';
 import styles from './CartPage.module.scss';
 
 export function CartPage() {
@@ -33,7 +34,7 @@ export function CartPage() {
         {items.length === 0 ? (
           <div className={styles.cart__empty}>
             <p>Your cart is empty</p>
-            <img src="/img/cart-is-empty.png" alt="" />
+            <img src={getAssetUrl('img/cart-is-empty.png')} alt="" />
           </div>
         ) : (
           <div className={styles.cart__content}>

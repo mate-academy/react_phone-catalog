@@ -2,6 +2,7 @@ import { LuMinus, LuPlus, LuX } from 'react-icons/lu';
 import { Link } from 'react-router-dom';
 import { useCart } from '../../../../context/CartContext';
 import type { CartItem as CartItemType } from '../../../../types/types';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './CartItem.module.scss';
 
 type Props = {
@@ -25,7 +26,7 @@ export function CartItem({ item }: Props) {
           <LuX />
         </button>
         <Link to={productPath} className={styles['cart-item__image']}>
-          <img src={`/${product.image}`} alt={product.name} />
+          <img src={getAssetUrl(product.image)} alt={product.name} />
         </Link>
         <Link to={productPath} className={styles['cart-item__name']}>
           {product.name}

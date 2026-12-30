@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { getAssetUrl } from '../../utils/getAssetUrl';
 import styles from './NotFoundPage.module.scss';
 
 export function NotFoundPage() {
@@ -8,7 +9,7 @@ export function NotFoundPage() {
         <div className={styles['not-found__content']}>
           <img
             className={styles['not-found__image']}
-            src="/img/page-not-found.png"
+            src={getAssetUrl('img/page-not-found.png')}
             alt="404 — page not found"
           />
 

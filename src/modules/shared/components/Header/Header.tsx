@@ -1,4 +1,5 @@
 import classNames from 'classnames';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './Header.module.scss';
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
@@ -18,7 +19,7 @@ export function Header() {
         <div className={styles.header__container}>
           <div className={styles.header__start}>
             <NavLink to="/" className={styles.header__logo} onClick={closeMenu}>
-              <img src="/img/logo.png" alt="" />
+              <img src={getAssetUrl('img/logo.png')} alt="" />
             </NavLink>
             <nav className={styles.header__nav}>
               <NavLink to="/" className={styles.header__link}>

@@ -6,6 +6,7 @@ import { Mousewheel } from 'swiper/modules';
 // @ts-expect-error Swiper's CSS subpath isn't resolved by the current TypeScript moduleResolution.
 import 'swiper/css';
 import type { ProductDetails } from '../../../../types/types';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './ProductView.module.scss';
 
 type Props = {
@@ -41,13 +42,13 @@ export function ProductView({ product }: Props) {
                 setCurrentImg(img);
               }}
             >
-              <img src={`/${img}`} alt="" />
+              <img src={getAssetUrl(img)} alt="" />
             </button>
           </SwiperSlide>
         ))}
       </Swiper>
       <div className={styles['product-view__main-img']}>
-        <img src={`/${currentImg}`} alt={product.name} />
+        <img src={getAssetUrl(currentImg)} alt={product.name} />
       </div>
     </div>
   );

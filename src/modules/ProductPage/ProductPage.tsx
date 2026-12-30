@@ -4,6 +4,7 @@ import { getProductById, getSuggestedProducts } from '../../api/products';
 import { Breadcrumbs } from '../shared/components/Breadcrumbs';
 import { Loader } from '../shared/components/Loader';
 import type { Product, ProductDetails } from '../../types/types';
+import { getAssetUrl } from '../../utils/getAssetUrl';
 import styles from './ProductPage.module.scss';
 import { LuChevronLeft } from 'react-icons/lu';
 import { ProductView } from './components/ProductView';
@@ -116,7 +117,7 @@ export function ProductPage() {
         <div className={`container ${styles['product-page__state-content']}`}>
           <div className={styles['product-page__not-found']}>
             <img
-              src="/img/page-not-found.png"
+              src={getAssetUrl('img/page-not-found.png')}
               alt=""
               className={styles['product-page__image']}
             />

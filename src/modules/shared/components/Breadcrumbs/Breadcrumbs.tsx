@@ -1,4 +1,5 @@
 import classNames from 'classnames';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './Breadcrumbs.module.scss';
 import { LuChevronRight } from 'react-icons/lu';
 import { Link, useLocation } from 'react-router-dom';
@@ -22,7 +23,7 @@ export function Breadcrumbs({ productCategory, productName }: Props) {
     return (
       <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
         <Link to="/" className={styles.breadcrumbs__home} aria-label="Home">
-          <img src="/img/icons/Home.svg" alt="" />
+          <img src={getAssetUrl('img/icons/Home.svg')} alt="" />
         </Link>
         <div
           className={`${styles.breadcrumbs__item} ${styles['breadcrumbs__item--category']}`}
@@ -51,7 +52,7 @@ export function Breadcrumbs({ productCategory, productName }: Props) {
   return (
     <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
       <Link to="/" className={styles.breadcrumbs__home}>
-        <img src="/img/icons/Home.svg" alt="" />
+        <img src={getAssetUrl('img/icons/Home.svg')} alt="" />
       </Link>
 
       {paths.map((path, index) => (

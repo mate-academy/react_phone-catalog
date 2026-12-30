@@ -1,5 +1,6 @@
 import classNames from 'classnames';
 import type { Product } from '../../../../types/types';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './ProductCard.module.scss';
 import { Link } from 'react-router-dom';
 import { ProductButtons } from '../ProductButtons';
@@ -19,7 +20,7 @@ export function ProductCard({ product, isCompact = false }: Props) {
       })}
     >
       <Link to={productPath} className={styles['product-card__img']}>
-        <img src={`/${product.image}`} alt={product.name} />
+        <img src={getAssetUrl(product.image)} alt={product.name} />
       </Link>
       <h3 className={styles['product-card__title']}>
         <Link to={productPath}>{product.name}</Link>

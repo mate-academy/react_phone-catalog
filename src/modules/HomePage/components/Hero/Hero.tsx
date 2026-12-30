@@ -7,6 +7,7 @@ import { Autoplay } from 'swiper/modules';
 import { LuChevronLeft, LuChevronRight } from 'react-icons/lu';
 // @ts-expect-error Swiper's CSS subpath isn't resolved by the current TypeScript moduleResolution.
 import 'swiper/css';
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './Hero.module.scss';
 
 type Slide = {
@@ -19,20 +20,20 @@ type Slide = {
 const slides: Slide[] = [
   {
     id: 1,
-    image: '/img/banners/banner-1.png',
-    imageMobile: '/img/banners/banner-mobile1.png',
+    image: getAssetUrl('img/banners/banner-1.png'),
+    imageMobile: getAssetUrl('img/banners/banner-mobile1.png'),
     link: '/phones',
   },
   {
     id: 2,
-    image: '/img/banners/banner-2.png',
-    imageMobile: '/img/banners/banner-mobile2.png',
+    image: getAssetUrl('img/banners/banner-2.png'),
+    imageMobile: getAssetUrl('img/banners/banner-mobile2.png'),
     link: '/tablets',
   },
   {
     id: 3,
-    image: '/img/banners/banner-3.png',
-    imageMobile: '/img/banners/banner-mobile3.png',
+    image: getAssetUrl('img/banners/banner-3.png'),
+    imageMobile: getAssetUrl('img/banners/banner-mobile3.png'),
     link: '/accessories',
   },
 ];

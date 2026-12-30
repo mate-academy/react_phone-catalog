@@ -1,9 +1,10 @@
 import type { Product, ProductDetails } from '../types/types';
+import { getAssetUrl } from '../utils/getAssetUrl';
 
 type ProductData = Omit<ProductDetails, 'catalogProduct'>;
 
 export const getProducts = () => {
-  return fetch('/api/products.json').then(response => {
+  return fetch(getAssetUrl('api/products.json')).then(response => {
     if (!response.ok) {
       throw new Error('Failed to fetch products');
     }
@@ -22,7 +23,7 @@ export async function getProductById(
     return null;
   }
 
-  const response = await fetch(`/api/${cardProduct.category}.json`);
+  const response = await fetch(getAssetUrl(`api/${cardProduct.category}.json`));
 
   if (!response.ok) {
     throw new Error('Failed to fetch product');

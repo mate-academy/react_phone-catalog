@@ -1,3 +1,4 @@
+import { getAssetUrl } from '../../../../utils/getAssetUrl';
 import styles from './Footer.module.scss';
 import { LuChevronUp } from 'react-icons/lu';
 
@@ -8,7 +9,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.footer__logo}>
-          <img src="/img/logo.png" alt="" />
+          <img src={getAssetUrl('img/logo.png')} alt="" />
         </div>
 
         <div className={styles.footer__nav}>
