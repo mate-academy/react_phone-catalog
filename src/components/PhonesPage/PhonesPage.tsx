@@ -1,3 +1,9 @@
-export const PhonesPage = () => {
-  return <h1>Phones page</h1>;
-};
+import { ProductsPage } from '../ProductsPage';
+
+export const PhonesPage = () => (
+  <ProductsPage
+    category="phones"
+    title="Mobile phones"
+    breadcrumbTitle="Phones"
+  />
+);

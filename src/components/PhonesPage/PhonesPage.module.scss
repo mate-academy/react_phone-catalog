@@ -1,0 +1,84 @@
+.page {
+  max-width: 1136px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding-inline: 24px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page {
+    padding-inline: 0;
+  }
+}
+
+.title {
+  margin: 0;
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: -0.01em;
+  color: #313237;
+}
+
+.count {
+  margin: 8px 0 0;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  color: #89939a;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+  gap: 40px 16px;
+  margin-top: 24px;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  &:first-child {
+    width: 176px;
+  }
+
+  &:last-child {
+    width: 128px;
+  }
+
+  span {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 15px;
+    color: #89939a;
+  }
+
+  select {
+    width: 100%;
+    height: 40px;
+    padding-inline: 12px 32px;
+    border: 1px solid #b4bdc3;
+    border-radius: 0;
+    background-color: #fff;
+    color: #313237;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    line-height: 21px;
+    letter-spacing: 0;
+  }
+}
