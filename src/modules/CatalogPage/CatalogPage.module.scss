@@ -1,7 +1,15 @@
 @use '../../variables.scss' as *;
 
 .catalog {
+  display: flex;
   min-height: 100vh;
+  flex-direction: column;
+
+  & > :global(.container) {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
 
   &__loader {
     display: flex;

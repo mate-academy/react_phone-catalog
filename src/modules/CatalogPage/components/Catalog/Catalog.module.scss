@@ -1,6 +1,9 @@
 @use '../../../../variables.scss' as *;
 
 .catalog-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   padding-bottom: 80px;
 
   &__controls {
@@ -24,9 +27,14 @@
     select {
       min-width: 128px;
       height: 40px;
-      padding: 0 12px;
+      padding: 0 40px 0 12px;
       border: 1px solid $color-icons;
-      background: $color-white;
+      appearance: none;
+      background-color: $color-white;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2389939a' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+      background-position: right 12px center;
+      background-repeat: no-repeat;
+      background-size: 16px;
       color: $color-primary;
       cursor: pointer;
 
@@ -43,7 +51,12 @@
     justify-content: center;
     align-items: center;
     gap: 8px;
-    margin-top: 40px;
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    margin-top: auto;
+    padding: 24px 0 16px;
+    background-color: $color-white;
 
     button {
       width: 36px;
@@ -98,6 +111,29 @@
     &__control select {
       min-width: 0;
       width: 100%;
+    }
+
+    &__pagination {
+      justify-content: safe center;
+      overflow-x: auto;
+      scrollbar-width: none;
+
+      button {
+        flex-shrink: 0;
+      }
+
+      .catalog-list__page-arrow {
+        position: sticky;
+        z-index: 1;
+
+        &:first-child {
+          left: 0;
+        }
+
+        &:last-child {
+          right: 0;
+        }
+      }
     }
   }
 

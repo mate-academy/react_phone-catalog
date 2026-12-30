@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { useLocation, useSearchParams } from 'react-router-dom';
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa6';
 import { Product } from '../../../../types/types';
@@ -18,6 +18,7 @@ const allowedPageSizes: PerPage[] = ['4', '8', '16', 'all'];
 export function Catalog({ products }: Props) {
   const [searchParams, setSearchParams] = useSearchParams();
   const { pathname } = useLocation();
+  const paginationRef = useRef<HTMLElement>(null);
   const sortParam = searchParams.get('sort');
   const sortBy: SortBy = allowedSorts.includes(sortParam as SortBy)
     ? (sortParam as SortBy)
@@ -53,6 +54,19 @@ export function Catalog({ products }: Props) {
     startIndex,
     startIndex + pageSize,
   );
+
+  useEffect(() => {
+    const pagination = paginationRef.current;
+    const activeButton = pagination?.querySelector<HTMLElement>(
+      '[aria-current="page"]',
+    );
+
+    if (pagination && activeButton) {
+      pagination.scrollLeft =
+        activeButton.offsetLeft -
+        (pagination.clientWidth - activeButton.offsetWidth) / 2;
+    }
+  }, [currentPage, pageCount]);
 
   const updateParams = (updates: Record<string, string | null>) => {
     const nextParams = new URLSearchParams(searchParams);
@@ -130,6 +144,7 @@ export function Catalog({ products }: Props) {
 
       {perPage !== 'all' && pageCount > 1 && (
         <nav
+          ref={paginationRef}
           className={styles['catalog-list__pagination']}
           aria-label="Pagination"
         >

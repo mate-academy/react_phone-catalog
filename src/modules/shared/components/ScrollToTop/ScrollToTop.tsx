@@ -1,6 +1,8 @@
 import { useLayoutEffect, useRef } from 'react';
 import { useLocation, useNavigationType } from 'react-router-dom';
 
+const isProductPath = (path: string) => path.startsWith('/product/');
+
 export function ScrollToTop() {
   const { pathname, state } = useLocation();
   const navigationType = useNavigationType();
@@ -11,10 +13,16 @@ export function ScrollToTop() {
       return;
     }
 
+    const isProductChange =
+      isProductPath(previousPathname.current) && isProductPath(pathname);
+
     previousPathname.current = pathname;
 
     if (navigationType !== 'POP' && !state?.keepScroll) {
-      window.scrollTo(0, 0);
+      window.scrollTo({
+        top: 0,
+        behavior: isProductChange ? 'smooth' : 'auto',
+      });
     }
   }, [pathname, navigationType, state]);
 

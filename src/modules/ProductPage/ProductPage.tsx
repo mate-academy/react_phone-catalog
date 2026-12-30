@@ -147,7 +147,7 @@ export function ProductPage() {
         <button
           type="button"
           className={styles['product-page__back-button']}
-          onClick={() => navigate(-1)}
+          onClick={() => navigate(`/${product.category}`)}
         >
           <LuChevronLeft />
           <span>Back</span>
